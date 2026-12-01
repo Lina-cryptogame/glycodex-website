@@ -316,3 +316,6 @@ body:has(.gx[data-theme="dark"]){background:#000000}
 .quote{padding:20px}
 .kstage{padding:32px 20px}
 }
+
+/* Laufzeit gx.js: ausgeblendete Bereiche (data-if) immer verbergen, auch bei eigener display-Regel */
+[hidden]{display:none!important}
