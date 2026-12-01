@@ -1,0 +1,1196 @@
+{
+ "start.001": {
+  "de": "de",
+  "en": "en",
+  "fr": "fr",
+  "uk": "uk"
+ },
+ "start.002": {
+  "de": "Glycodex – Privates Diabetes-Tagebuch",
+  "en": "Glycodex – Private diabetes diary",
+  "fr": "Glycodex – Journal privé du diabète",
+  "uk": "Glycodex – Приватний щоденник діабету"
+ },
+ "start.003": {
+  "de": "Glycodex macht aus den Daten von Pumpe und Sensor eine ruhige Übersicht, ein Tagebuch und persönliche Muster. Ein privates Diabetes-Tagebuch, entwickelt von einer Patientin mit Typ-1-Diabetes.",
+  "en": "Glycodex turns pump and sensor data into a calm overview, a diary and personal patterns. A private diabetes diary developed by a patient with type 1 diabetes.",
+  "fr": "Glycodex transforme les données de la pompe et du capteur en une vue d’ensemble apaisée, un journal et des schémas personnels. Un journal privé du diabète créé par une patiente atteinte de diabète de type 1.",
+  "uk": "Glycodex перетворює дані з помпи та сенсора на спокійний огляд, щоденник і персональні закономірності. Приватний щоденник діабету, створений пацієнткою з діабетом 1 типу."
+ },
+ "start.004": {
+  "de": "https://glycodex.de/",
+  "en": "https://glycodex.de/en/",
+  "fr": "https://glycodex.de/fr/",
+  "uk": "https://glycodex.de/uk/"
+ },
+ "start.005": {
+  "de": "Direkt zum Inhalt springen",
+  "en": "Skip to content",
+  "fr": "Aller au contenu",
+  "uk": "Перейти до вмісту"
+ },
+ "start.006": {
+  "de": "Glycodex Startseite",
+  "en": "Glycodex home",
+  "fr": "Accueil Glycodex",
+  "uk": "Головна сторінка Glycodex"
+ },
+ "start.007": {
+  "de": "Hauptnavigation",
+  "en": "Main navigation",
+  "fr": "Navigation principale",
+  "uk": "Головна навігація"
+ },
+ "start.008": {
+  "de": "Funktionen",
+  "en": "Features",
+  "fr": "Fonctions",
+  "uk": "Можливості"
+ },
+ "start.009": {
+  "de": "So funktioniert's",
+  "en": "How it works",
+  "fr": "Comment ça marche",
+  "uk": "Як це працює"
+ },
+ "start.010": {
+  "de": "/diabetes-teams/",
+  "en": "/en/diabetes-teams/",
+  "fr": "/fr/diabetes-teams/",
+  "uk": "/uk/diabetes-teams/"
+ },
+ "start.011": {
+  "de": "Für Diabetes-Teams",
+  "en": "For diabetes care teams",
+  "fr": "Pour les équipes soignantes",
+  "uk": "Для лікувальних команд"
+ },
+ "start.012": {
+  "de": "/partnerschaften/",
+  "en": "/en/partnerships/",
+  "fr": "/fr/partnerships/",
+  "uk": "/uk/partnerships/"
+ },
+ "start.013": {
+  "de": "Für Partnerschaften",
+  "en": "Partnerships",
+  "fr": "Partenariats",
+  "uk": "Партнерство"
+ },
+ "start.014": {
+  "de": "Sprache wählen",
+  "en": "Choose language",
+  "fr": "Choisir la langue",
+  "uk": "Вибрати мову"
+ },
+ "start.015": {
+  "de": "DE",
+  "en": "EN",
+  "fr": "FR",
+  "uk": "УКР"
+ },
+ "start.016": {
+  "de": " aria-current=\"true\"",
+  "en": "",
+  "fr": "",
+  "uk": ""
+ },
+ "start.017": {
+  "de": "",
+  "en": " aria-current=\"true\"",
+  "fr": "",
+  "uk": ""
+ },
+ "start.018": {
+  "de": "",
+  "en": "",
+  "fr": " aria-current=\"true\"",
+  "uk": ""
+ },
+ "start.019": {
+  "de": "",
+  "en": "",
+  "fr": "",
+  "uk": " aria-current=\"true\""
+ },
+ "start.020": {
+  "de": "Farbschema wechseln",
+  "en": "Change colour scheme",
+  "fr": "Changer le thème de couleurs",
+  "uk": "Змінити колірну схему"
+ },
+ "start.021": {
+  "de": "Farbschema wechseln",
+  "en": "Change colour scheme",
+  "fr": "Changer le thème de couleurs",
+  "uk": "Змінити колірну схему"
+ },
+ "start.022": {
+  "de": "Kontakt",
+  "en": "Contact",
+  "fr": "Contact",
+  "uk": "Контакт"
+ },
+ "start.023": {
+  "de": "Menü",
+  "en": "Menu",
+  "fr": "Menu",
+  "uk": "Меню"
+ },
+ "start.024": {
+  "de": "Menü",
+  "en": "Menu",
+  "fr": "Menu",
+  "uk": "Меню"
+ },
+ "start.025": {
+  "de": "Funktionen",
+  "en": "Features",
+  "fr": "Fonctions",
+  "uk": "Можливості"
+ },
+ "start.026": {
+  "de": "So funktioniert's",
+  "en": "How it works",
+  "fr": "Comment ça marche",
+  "uk": "Як це працює"
+ },
+ "start.027": {
+  "de": "/diabetes-teams/",
+  "en": "/en/diabetes-teams/",
+  "fr": "/fr/diabetes-teams/",
+  "uk": "/uk/diabetes-teams/"
+ },
+ "start.028": {
+  "de": "Für Diabetes-Teams",
+  "en": "For diabetes care teams",
+  "fr": "Pour les équipes soignantes",
+  "uk": "Для лікувальних команд"
+ },
+ "start.029": {
+  "de": "/partnerschaften/",
+  "en": "/en/partnerships/",
+  "fr": "/fr/partnerships/",
+  "uk": "/uk/partnerships/"
+ },
+ "start.030": {
+  "de": "Für Partnerschaften",
+  "en": "Partnerships",
+  "fr": "Partenariats",
+  "uk": "Партнерство"
+ },
+ "start.031": {
+  "de": "Kontakt",
+  "en": "Contact",
+  "fr": "Contact",
+  "uk": "Контакт"
+ },
+ "start.032": {
+  "de": "Privates Diabetes-Tagebuch",
+  "en": "Private diabetes diary",
+  "fr": "Journal privé du diabète",
+  "uk": "Приватний щоденник діабету"
+ },
+ "start.033": {
+  "de": "Deine Diabetes&shy;daten. Endlich verständlich.",
+  "en": "Your diabetes data. Finally clear.",
+  "fr": "Vos données de diabète. Enfin compréhensibles.",
+  "uk": "Ваші дані про діабет. Нарешті зрозуміло."
+ },
+ "start.034": {
+  "de": "Glycodex macht aus den Daten von Pumpe und Sensor eine ruhige Übersicht, ein Tagebuch und persönliche Muster. Entwickelt von einer Patientin mit Typ-1-Diabetes, für den Alltag mit Closed Loop.",
+  "en": "Glycodex turns the data from your pump and sensor into a calm overview, a diary and personal patterns. Developed by a patient with type 1 diabetes, for everyday life with a closed loop.",
+  "fr": "Glycodex transforme les données de la pompe et du capteur en une vue d’ensemble apaisée, un journal et des schémas personnels. Développé par une patiente atteinte de diabète de type 1, pour le quotidien en boucle fermée.",
+  "uk": "Glycodex перетворює дані з помпи та сенсора на спокійний огляд, щоденник і персональні закономірності. Створено пацієнткою з діабетом 1 типу для повсякденного життя із замкненим циклом."
+ },
+ "start.035": {
+  "de": "Glycodex entdecken",
+  "en": "Discover Glycodex",
+  "fr": "Découvrir Glycodex",
+  "uk": "Відкрити Glycodex"
+ },
+ "start.036": {
+  "de": "Kontakt aufnehmen",
+  "en": "Get in touch",
+  "fr": "Prendre contact",
+  "uk": "Зв’язатися"
+ },
+ "start.037": {
+  "de": "Sensorwerte am Tag, geordnet",
+  "en": "sensor readings a day, in order",
+  "fr": "valeurs du capteur par jour, triées",
+  "uk": "значення сенсора на день, упорядковані"
+ },
+ "start.038": {
+  "de": "Bereiche nach internationalem Konsens",
+  "en": "ranges based on international consensus",
+  "fr": "plages selon le consensus international",
+  "uk": "діапазонів за міжнародним консенсусом"
+ },
+ "start.039": {
+  "de": "Dosistipps, versprochen",
+  "en": "dosing tips, promised",
+  "fr": "conseil de dose, promis",
+  "uk": "порад щодо доз, обіцяю"
+ },
+ "start.040": {
+  "de": "Übersicht von Glycodex mit Zeit im Zielbereich",
+  "en": "Glycodex overview with time in range",
+  "fr": "Vue d’ensemble de Glycodex avec le temps dans la cible",
+  "uk": "Огляд Glycodex із часом у цільовому діапазоні"
+ },
+ "start.041": {
+  "de": "Tagesverlauf mit Glukose, Insulin und Bewegung",
+  "en": "Daily curve with glucose, insulin and activity",
+  "fr": "Courbe de la journée avec glucose, insuline et activité",
+  "uk": "Графік дня з глюкозою, інсуліном і рухом"
+ },
+ "start.042": {
+  "de": "5 Bereiche nach internationalem Konsens",
+  "en": "5 ranges based on international consensus",
+  "fr": "5 plages selon le consensus international",
+  "uk": "5 діапазонів за міжнародним консенсусом"
+ },
+ "start.043": {
+  "de": "Zeit im Zielbereich, Glukoseprofil und Kennzahlen. Mit deinem persönlichen Zielbereich daneben.",
+  "en": "Time in range, glucose profile and key metrics. With your personal target range alongside.",
+  "fr": "Temps dans la cible, profil glycémique et indicateurs clés. Avec votre plage cible personnelle à côté.",
+  "uk": "Час у цільовому діапазоні, профіль глюкози та ключові показники. Поруч — ваш персональний цільовий діапазон."
+ },
+ "start.044": {
+  "de": "Gefühl trifft Werte",
+  "en": "Feelings meet data",
+  "fr": "Le ressenti rencontre les valeurs",
+  "uk": "Самопочуття поруч із показниками"
+ },
+ "start.045": {
+  "de": "Stimmung, Tags und Notizen stehen direkt neben dem Tagesverlauf.",
+  "en": "Mood, tags and notes sit right next to the daily curve.",
+  "fr": "Humeur, étiquettes et notes se trouvent juste à côté de la courbe de la journée.",
+  "uk": "Настрій, теги й нотатки стоять поруч із графіком дня."
+ },
+ "start.046": {
+  "de": "Alle Abbildungen zeigen erfundene Testdaten.",
+  "en": "All images show made-up test data.",
+  "fr": "Toutes les images montrent des données de test fictives.",
+  "uk": "Усі зображення містять вигадані тестові дані."
+ },
+ "start.047": {
+  "de": "Warum Glycodex",
+  "en": "Why Glycodex",
+  "fr": "Pourquoi Glycodex",
+  "uk": "Чому Glycodex"
+ },
+ "start.048": {
+  "de": "Rund 26.000 Werte in drei Monaten. Und kaum Antworten.",
+  "en": "About 26,000 readings in three months. And hardly any answers.",
+  "fr": "Environ 26 000 valeurs en trois mois. Et presque aucune réponse.",
+  "uk": "Близько 26 000 значень за три місяці. І майже жодних відповідей."
+ },
+ "start.049": {
+  "de": "Viele Daten, wenig Verständnis",
+  "en": "Lots of data, little understanding",
+  "fr": "Beaucoup de données, peu de compréhension",
+  "uk": "Багато даних, мало розуміння"
+ },
+ "start.050": {
+  "de": "Portale zeigen die Werte. Was sie über deinen Alltag sagen, bleibt oft offen.",
+  "en": "Portals show the numbers. What they say about your everyday life often stays unclear.",
+  "fr": "Les portails affichent les valeurs. Ce qu’elles disent de votre quotidien reste souvent flou.",
+  "uk": "Портали показують значення. Що вони кажуть про ваше повсякдення, часто лишається незрозумілим."
+ },
+ "start.051": {
+  "de": "Der Closed Loop arbeitet unsichtbar",
+  "en": "The closed loop works out of sight",
+  "fr": "La boucle fermée agit dans l’ombre",
+  "uk": "Замкнений цикл працює непомітно"
+ },
+ "start.052": {
+  "de": "Wann der Algorithmus eingreift und was danach passiert, ist im Alltag kaum nachzuvollziehen.",
+  "en": "When the algorithm steps in and what happens next is hard to follow in everyday life.",
+  "fr": "Quand l’algorithme intervient et ce qui se passe ensuite est difficile à suivre au quotidien.",
+  "uk": "Коли втручається алгоритм і що відбувається потім, у повсякденні важко простежити."
+ },
+ "start.053": {
+  "de": "Gefühl und Werte getrennt",
+  "en": "Feelings and data kept apart",
+  "fr": "Ressenti et valeurs séparés",
+  "uk": "Самопочуття і показники окремо"
+ },
+ "start.054": {
+  "de": "Wie sich ein Tag angefühlt hat, steht nirgends neben dem, was der Sensor gemessen hat.",
+  "en": "How a day felt is never shown next to what the sensor measured.",
+  "fr": "Le ressenti d’une journée n’apparaît jamais à côté de ce que le capteur a mesuré.",
+  "uk": "Як минув день, ніде не показано поруч із тим, що виміряв сенсор."
+ },
+ "start.055": {
+  "de": "Was Glycodex kann",
+  "en": "What Glycodex does",
+  "fr": "Ce que fait Glycodex",
+  "uk": "Що вміє Glycodex"
+ },
+ "start.056": {
+  "de": "Alles, was du über deine Werte wissen willst. Ruhig erzählt.",
+  "en": "Everything you want to know about your numbers. Told calmly.",
+  "fr": "Tout ce que vous voulez savoir sur vos valeurs. Raconté avec calme.",
+  "uk": "Усе, що ви хочете знати про свої показники. Спокійно розказано."
+ },
+ "start.057": {
+  "de": "Ruhige Übersicht",
+  "en": "Calm overview",
+  "fr": "Vue d’ensemble apaisée",
+  "uk": "Спокійний огляд"
+ },
+ "start.058": {
+  "de": "Zeit im Zielbereich, Glukoseprofil und Kennzahlen nach dem internationalen Konsens. Mit deinem persönlichen Zielbereich daneben.",
+  "en": "Time in range, glucose profile and key metrics based on international consensus. With your personal target range alongside.",
+  "fr": "Temps dans la cible, profil glycémique et indicateurs clés selon le consensus international. Avec votre plage cible personnelle à côté.",
+  "uk": "Час у цільовому діапазоні, профіль глюкози та ключові показники за міжнародним консенсусом. Поруч — ваш персональний цільовий діапазон."
+ },
+ "start.059": {
+  "de": "Zeit im Zielbereich in der Übersicht von Glycodex",
+  "en": "Time in range in the Glycodex overview",
+  "fr": "Temps dans la cible dans la vue d’ensemble de Glycodex",
+  "uk": "Час у цільовому діапазоні в огляді Glycodex"
+ },
+ "start.060": {
+  "de": "Auto-Modus sichtbar",
+  "en": "Auto mode made visible",
+  "fr": "Le mode Auto rendu visible",
+  "uk": "Автоматичний режим на виду"
+ },
+ "start.061": {
+  "de": "Glycodex zeigt, wann der Closed Loop die Abgabe erhöht oder pausiert hat und was danach passiert ist. Beschrieben, nicht bewertet.",
+  "en": "Glycodex shows when the closed loop increased or paused delivery and what happened next. Described, not judged.",
+  "fr": "Glycodex montre quand la boucle fermée a augmenté ou suspendu l’administration et ce qui s’est passé ensuite. Décrit, sans jugement.",
+  "uk": "Glycodex показує, коли замкнений цикл збільшив або призупинив подачу інсуліну і що сталося після цього. Описано, а не оцінено."
+ },
+ "start.062": {
+  "de": "Auswertung des Auto-Modus in Glycodex",
+  "en": "Auto mode analysis in Glycodex",
+  "fr": "Analyse du mode Auto dans Glycodex",
+  "uk": "Аналіз автоматичного режиму в Glycodex"
+ },
+ "start.063": {
+  "de": "Gefühl trifft Werte",
+  "en": "Feelings meet data",
+  "fr": "Le ressenti rencontre les valeurs",
+  "uk": "Самопочуття поруч із показниками"
+ },
+ "start.064": {
+  "de": "Stimmung, Tags und Notizen stehen im Tagebuch direkt neben dem Tagesverlauf von Glukose, Insulin, Essen und Bewegung.",
+  "en": "Mood, tags and notes sit in the diary right next to the daily curve of glucose, insulin, meals and activity.",
+  "fr": "Humeur, étiquettes et notes figurent dans le journal, juste à côté de la courbe de glucose, d’insuline, des repas et de l’activité.",
+  "uk": "Настрій, теги й нотатки стоять у щоденнику поруч із графіком глюкози, інсуліну, їжі та руху за день."
+ },
+ "start.065": {
+  "de": "Dein Codex",
+  "en": "Your Codex",
+  "fr": "Votre Codex",
+  "uk": "Ваш Codex"
+ },
+ "start.066": {
+  "de": "Persönliche Muster als nummerierte Seiten, jeweils mit der Angabe, wie gefestigt sie sind. Ein Nachschlagewerk über dich.",
+  "en": "Personal patterns as numbered pages, each showing how well established it is. A reference book about you.",
+  "fr": "Des schémas personnels sous forme de pages numérotées, avec pour chacun son degré de fiabilité. Un ouvrage de référence sur vous.",
+  "uk": "Персональні закономірності як пронумеровані сторінки, для кожної вказано, наскільки вона підтверджена. Довідник про вас."
+ },
+ "start.067": {
+  "de": "Dextro, dein Begleiter",
+  "en": "Dextro, your companion",
+  "fr": "Dextro, votre compagnon",
+  "uk": "Dextro, ваш помічник"
+ },
+ "start.068": {
+  "de": "Ein KI-Begleiter, der deine Daten kennt und in normaler Sprache antwortet. Ohne Dosis- oder Therapieempfehlungen.",
+  "en": "An AI companion that knows your data and answers in plain language. No dosing or therapy recommendations.",
+  "fr": "Un compagnon IA qui connaît vos données et répond dans un langage simple. Sans recommandation de dose ni de traitement.",
+  "uk": "ШІ-помічник, який знає ваші дані й відповідає звичайною мовою. Без рекомендацій щодо доз чи терапії."
+ },
+ "start.069": {
+  "de": "Für dein Diabetes-Team",
+  "en": "For your diabetes care team",
+  "fr": "Pour votre équipe soignante",
+  "uk": "Для вашої лікувальної команди"
+ },
+ "start.070": {
+  "de": "Ein Report als PDF und Lesezugänge, auch als Einmal-Link für einen Termin. Du entscheidest, wer was sieht.",
+  "en": "A report as a PDF and read-only access, also as a one-time link for an appointment. You decide who sees what.",
+  "fr": "Un rapport en PDF et des accès en lecture, aussi sous forme de lien à usage unique pour un rendez-vous. Vous décidez qui voit quoi.",
+  "uk": "Звіт у PDF і доступ для перегляду, також як одноразове посилання для прийому. Ви вирішуєте, хто що бачить."
+ },
+ "start.071": {
+  "de": "Körperkarte",
+  "en": "Body map",
+  "fr": "Carte du corps",
+  "uk": "Карта тіла"
+ },
+ "start.072": {
+  "de": "Wechsel von Katheter und Schlauch mit Einstichstelle auf einer drehbaren Körperkarte, mit Erinnerung an frühere Stellen und Abstandswarnung.",
+  "en": "Change your infusion set and tubing with the insertion site marked on a rotatable body map, with a memory of earlier sites and a distance warning.",
+  "fr": "Changement de cathéter et de tubulure avec le site d’insertion sur une carte du corps orientable, avec mémoire des sites précédents et alerte de distance.",
+  "uk": "Заміна катетера й трубки з місцем введення на карті тіла, яку можна обертати, з пам’яттю попередніх місць і попередженням про відстань."
+ },
+ "start.073": {
+  "de": "Probier es selbst: Dreh den Körper und tipp auf eine Stelle.",
+  "en": "Try it yourself: turn the body and tap a spot.",
+  "fr": "Essayez vous-même : faites tourner le corps et touchez un endroit.",
+  "uk": "Спробуйте самі: поверніть тіло й торкніться місця."
+ },
+ "start.074": {
+  "de": "So funktioniert's",
+  "en": "How it works",
+  "fr": "Comment ça marche",
+  "uk": "Як це працює"
+ },
+ "start.075": {
+  "de": "Vom Export zur Übersicht in drei Schritten.",
+  "en": "From export to overview in three steps.",
+  "fr": "De l’export à la vue d’ensemble en trois étapes.",
+  "uk": "Від експорту до огляду за три кроки."
+ },
+ "start.076": {
+  "de": "Exportieren",
+  "en": "Export",
+  "fr": "Exporter",
+  "uk": "Експортувати"
+ },
+ "start.077": {
+  "de": "Die Daten von Pumpe und Sensor laufen in Glooko zusammen. Von dort kommt der Export, als Datei zum Herunterladen.",
+  "en": "The data from your pump and sensor come together in Glooko. That is where the export comes from, as a file to download.",
+  "fr": "Les données de la pompe et du capteur sont réunies dans Glooko. C’est de là que vient l’export, sous forme de fichier à télécharger.",
+  "uk": "Дані з помпи та сенсора збираються в Glooko. Звідти береться експорт — файл для завантаження."
+ },
+ "start.078": {
+  "de": "Hochladen und ergänzen",
+  "en": "Upload and add",
+  "fr": "Importer et compléter",
+  "uk": "Завантажити й доповнити"
+ },
+ "start.079": {
+  "de": "Glycodex liest den Export ein und ordnet die Werte. Dazu kommen eigene Einträge wie Stimmung, Notizen, Bewegung und Blutdruck.",
+  "en": "Glycodex reads the export and organises the readings. You can add your own entries such as mood, notes, activity and blood pressure.",
+  "fr": "Glycodex lit l’export et classe les valeurs. S’y ajoutent vos propres saisies : humeur, notes, activité et tension artérielle.",
+  "uk": "Glycodex зчитує експорт і впорядковує значення. До них додаються власні записи: настрій, нотатки, рух і артеріальний тиск."
+ },
+ "start.080": {
+  "de": "Verstehen",
+  "en": "Understand",
+  "fr": "Comprendre",
+  "uk": "Зрозуміти"
+ },
+ "start.081": {
+  "de": "Übersicht, Tagebuch, Muster und Codex zeigen, was in den Daten steckt. Für den nächsten Termin gibt es den Report als PDF.",
+  "en": "Overview, diary, patterns and Codex show what is in your data. For your next appointment there is the report as a PDF.",
+  "fr": "Vue d’ensemble, journal, schémas et Codex montrent ce que contiennent les données. Pour le prochain rendez-vous, il y a le rapport en PDF.",
+  "uk": "Огляд, щоденник, закономірності й Codex показують, що є в даних. До наступного прийому є звіт у PDF."
+ },
+ "start.082": {
+  "de": "Warum ein Export? Für Privatpersonen gibt es bei Glooko keine öffentliche Schnittstelle. Glycodex arbeitet deshalb mit dem manuellen Export und zeigt keine Echtzeitdaten.",
+  "en": "Why an export? Glooko offers no public interface for private individuals. That is why Glycodex works with the manual export and shows no real-time data.",
+  "fr": "Pourquoi un export ? Glooko ne propose pas d’interface publique aux particuliers. C’est pourquoi Glycodex fonctionne avec l’export manuel et n’affiche pas de données en temps réel.",
+  "uk": "Чому експорт? Glooko не має публічного інтерфейсу для приватних осіб. Тому Glycodex працює з ручним експортом і не показує дані в реальному часі."
+ },
+ "start.083": {
+  "de": "Einblick",
+  "en": "A closer look",
+  "fr": "Aperçu",
+  "uk": "Погляд зсередини"
+ },
+ "start.084": {
+  "de": "So sieht dein Alltag in Glycodex aus.",
+  "en": "This is what everyday life looks like in Glycodex.",
+  "fr": "Voici à quoi ressemble votre quotidien dans Glycodex.",
+  "uk": "Ось як виглядає ваше повсякдення в Glycodex."
+ },
+ "start.085": {
+  "de": "Abbildungen mit erfundenen Testdaten",
+  "en": "Images with made-up test data. The app itself is currently in German.",
+  "fr": "Images avec des données de test fictives. L’application est pour l’instant en allemand.",
+  "uk": "Зображення з вигаданими тестовими даними. Сам застосунок поки що німецькою мовою."
+ },
+ "start.086": {
+  "de": "Zeit im Zielbereich mit Zielmarkern",
+  "en": "Time in range with target markers",
+  "fr": "Temps dans la cible avec repères de cible",
+  "uk": "Час у цільовому діапазоні з цільовими позначками"
+ },
+ "start.087": {
+  "de": "Zeit im Zielbereich",
+  "en": "Time in range",
+  "fr": "Temps dans la cible",
+  "uk": "Час у цільовому діапазоні"
+ },
+ "start.088": {
+  "de": "Nach Konsens, mit deinem persönlichen Zielbereich daneben.",
+  "en": "Based on consensus, with your personal target range alongside.",
+  "fr": "Selon le consensus, avec votre plage cible personnelle à côté.",
+  "uk": "За консенсусом, поруч — ваш персональний цільовий діапазон."
+ },
+ "start.089": {
+  "de": "Tagesverlauf mit Glukose, Insulin und Bewegung",
+  "en": "Daily curve with glucose, insulin and activity",
+  "fr": "Courbe de la journée avec glucose, insuline et activité",
+  "uk": "Графік дня з глюкозою, інсуліном і рухом"
+ },
+ "start.090": {
+  "de": "Tagesverlauf",
+  "en": "Daily curve",
+  "fr": "Courbe de la journée",
+  "uk": "Графік дня"
+ },
+ "start.091": {
+  "de": "Glukose, Insulin, Essen und Bewegung in einem Verlauf, daneben Stimmung und Notizen.",
+  "en": "Glucose, insulin, meals and activity in one curve, with mood and notes alongside.",
+  "fr": "Glucose, insuline, repas et activité sur une même courbe, avec l’humeur et les notes à côté.",
+  "uk": "Глюкоза, інсулін, їжа й рух на одному графіку, поруч — настрій і нотатки."
+ },
+ "start.092": {
+  "de": "Seiten im persönlichen Codex",
+  "en": "Pages in the personal Codex",
+  "fr": "Pages du Codex personnel",
+  "uk": "Сторінки персонального Codex"
+ },
+ "start.093": {
+  "de": "Dein Codex",
+  "en": "Your Codex",
+  "fr": "Votre Codex",
+  "uk": "Ваш Codex"
+ },
+ "start.094": {
+  "de": "Persönliche Muster als nummerierte Seiten, jeweils mit der Angabe, wie gefestigt sie sind.",
+  "en": "Personal patterns as numbered pages, each showing how well established it is.",
+  "fr": "Des schémas personnels sous forme de pages numérotées, avec pour chacun son degré de fiabilité.",
+  "uk": "Персональні закономірності як пронумеровані сторінки, для кожної вказано, наскільки вона підтверджена."
+ },
+ "start.095": {
+  "de": "Dextro mit Vorschlägen für Fragen",
+  "en": "Dextro with suggested questions",
+  "fr": "Dextro avec des suggestions de questions",
+  "uk": "Dextro із запропонованими запитаннями"
+ },
+ "start.096": {
+  "de": "Antwortet in normaler Sprache. Ohne Dosis- oder Therapieempfehlungen.",
+  "en": "Answers in plain language. No dosing or therapy recommendations.",
+  "fr": "Répond dans un langage simple. Sans recommandation de dose ni de traitement.",
+  "uk": "Відповідає звичайною мовою. Без рекомендацій щодо доз чи терапії."
+ },
+ "start.097": {
+  "de": "Haltung",
+  "en": "Our stance",
+  "fr": "Notre approche",
+  "uk": "Принципи"
+ },
+ "start.098": {
+  "de": "Gebaut von jemandem, der weiß, wie sich ein holpriger Tag anfühlt.",
+  "en": "Built by someone who knows what a bumpy day feels like.",
+  "fr": "Conçu par quelqu’un qui sait ce que l’on ressent lors d’une journée difficile.",
+  "uk": "Створено людиною, яка знає, який вигляд має важкий день."
+ },
+ "start.099": {
+  "de": "Beschreiben statt bewerten",
+  "en": "Describe, don't judge",
+  "fr": "Décrire plutôt que juger",
+  "uk": "Описувати, а не оцінювати"
+ },
+ "start.100": {
+  "de": "Ein Tag ist holprig, nie schlecht. Glycodex sagt, was in den Daten steht, und sucht keine Schuld.",
+  "en": "A day is bumpy, never bad. Glycodex says what is in the data and never looks for blame.",
+  "fr": "Une journée peut être difficile, jamais mauvaise. Glycodex dit ce que contiennent les données et ne cherche pas de coupable.",
+  "uk": "День буває важким, але ніколи не поганим. Glycodex каже, що є в даних, і не шукає винних."
+ },
+ "start.101": {
+  "de": "Dranbleiben zählt",
+  "en": "Sticking with it counts",
+  "fr": "La régularité compte",
+  "uk": "Головне — не зупинятися"
+ },
+ "start.102": {
+  "de": "XP gibt es fürs Eintragen und Dabeibleiben, nicht für Werte. Abzeichen feiern die guten Tage.",
+  "en": "XP is earned for logging and staying with it, not for numbers. Badges celebrate the good days.",
+  "fr": "Les XP récompensent la saisie et la persévérance, pas les valeurs. Les badges célèbrent les bonnes journées.",
+  "uk": "XP нараховуються за записи й регулярність, а не за показники. Значки святкують добрі дні."
+ },
+ "start.103": {
+  "de": "Deine Daten gehören dir",
+  "en": "Your data belongs to you",
+  "fr": "Vos données vous appartiennent",
+  "uk": "Ваші дані належать вам"
+ },
+ "start.104": {
+  "de": "Verschlüsselt auf einem eigenen Server, ohne Werbung. Wer Zugang bekommt, entscheidest du.",
+  "en": "Encrypted on a private server, with no ads. You decide who gets access.",
+  "fr": "Chiffrées sur un serveur privé, sans publicité. Vous décidez qui y a accès.",
+  "uk": "Зашифровано на власному сервері, без реклами. Ви вирішуєте, хто отримає доступ."
+ },
+ "start.105": {
+  "de": "Klinisch sauber",
+  "en": "Clinically sound",
+  "fr": "Rigueur clinique",
+  "uk": "Клінічна точність"
+ },
+ "start.106": {
+  "de": "Bereiche, Zielwerte und Kennzahlen folgen internationalen Empfehlungen. Reichen die Daten nicht, sagt Glycodex das offen.",
+  "en": "Ranges, targets and key metrics follow international recommendations. If there is not enough data, Glycodex says so openly.",
+  "fr": "Plages, valeurs cibles et indicateurs suivent les recommandations internationales. Si les données ne suffisent pas, Glycodex le dit clairement.",
+  "uk": "Діапазони, цільові значення й показники відповідають міжнародним рекомендаціям. Якщо даних недостатньо, Glycodex прямо про це каже."
+ },
+ "start.107": {
+  "de": "Für wen",
+  "en": "Who it is for",
+  "fr": "Pour qui",
+  "uk": "Для кого"
+ },
+ "start.108": {
+  "de": "Heute mein Tagebuch. Gedacht für viele.",
+  "en": "My diary today. Meant for many.",
+  "fr": "Aujourd’hui mon journal. Pensé pour beaucoup.",
+  "uk": "Сьогодні — мій щоденник. Задуманий для багатьох."
+ },
+ "start.109": {
+  "de": "Glycodex ist aus meinem eigenen Alltag entstanden. Die Fragen, die es beantwortet, haben viele Menschen mit Diabetes.",
+  "en": "Glycodex grew out of my own everyday life. Many people with diabetes ask the questions it answers.",
+  "fr": "Glycodex est né de mon propre quotidien. Les questions auxquelles il répond, beaucoup de personnes diabétiques se les posent.",
+  "uk": "Glycodex виріс із мого власного повсякдення. Питання, на які він відповідає, мають багато людей із діабетом."
+ },
+ "start.110": {
+  "de": "Menschen mit Sensor und Pumpe",
+  "en": "People with a sensor and pump",
+  "fr": "Personnes avec capteur et pompe",
+  "uk": "Люди із сенсором і помпою"
+ },
+ "start.111": {
+  "de": "Getestet mit YpsoPump, CamAPS FX und Dexcom G7. Die Daten kommen aus dem Glooko-Export.",
+  "en": "Tested with YpsoPump, CamAPS FX and Dexcom G7. The data comes from the Glooko export.",
+  "fr": "Testé avec YpsoPump, CamAPS FX et Dexcom G7. Les données proviennent de l’export Glooko.",
+  "uk": "Перевірено з YpsoPump, CamAPS FX і Dexcom G7. Дані надходять з експорту Glooko."
+ },
+ "start.112": {
+  "de": "Alle, die ihren Closed Loop verstehen wollen",
+  "en": "Anyone who wants to understand their closed loop",
+  "fr": "Toutes les personnes qui veulent comprendre leur boucle fermée",
+  "uk": "Усі, хто хоче зрозуміти свій замкнений цикл"
+ },
+ "start.113": {
+  "de": "Was tut der Algorithmus, und was kann ich selbst noch verbessern?",
+  "en": "What does the algorithm do, and what can I still improve myself?",
+  "fr": "Que fait l’algorithme, et que puis-je encore améliorer moi-même ?",
+  "uk": "Що робить алгоритм і що я ще можу покращити самостійно?"
+ },
+ "start.114": {
+  "de": "Offener Stand",
+  "en": "Current status",
+  "fr": "État actuel",
+  "uk": "Чесний статус"
+ },
+ "start.115": {
+  "de": "Ehrlich gesagt",
+  "en": "To be honest",
+  "fr": "En toute honnêteté",
+  "uk": "Чесно кажучи"
+ },
+ "start.116": {
+  "de": "Glycodex ist heute ein privates Projekt, das ich selbst jeden Tag nutze. Es ist kein Medizinprodukt und wird nicht zum Download angeboten. Damit es vielen helfen kann, suche ich Partnerschaften in Medizintechnik und Community.",
+  "en": "Today, Glycodex is a private project that I use every day. It is not a medical device and is not available for download. So that it can help many people, I am looking for partnerships in medical technology and the community.",
+  "fr": "Aujourd’hui, Glycodex est un projet privé que j’utilise moi-même chaque jour. Ce n’est pas un dispositif médical et il n’est pas proposé au téléchargement. Pour qu’il puisse aider beaucoup de monde, je cherche des partenariats dans les technologies médicales et la communauté.",
+  "uk": "Сьогодні Glycodex — приватний проєкт, яким я щодня користуюся сама. Це не медичний виріб, і його не можна завантажити. Щоб він міг допомогти багатьом, я шукаю партнерства в медичних технологіях і спільноті."
+ },
+ "start.117": {
+  "de": "Diabetes-Teams",
+  "en": "Diabetes care teams",
+  "fr": "Équipes soignantes",
+  "uk": "Лікувальні команди"
+ },
+ "start.118": {
+  "de": "Ein klarer Report vor dem Termin, ein Lesezugang statt Zettelwirtschaft.",
+  "en": "A clear report before the appointment, read-only access instead of piles of paper.",
+  "fr": "Un rapport clair avant le rendez-vous, un accès en lecture au lieu d’une pile de papiers.",
+  "uk": "Зрозумілий звіт перед прийомом, доступ для перегляду замість купи паперів."
+ },
+ "start.119": {
+  "de": "/diabetes-teams/",
+  "en": "/en/diabetes-teams/",
+  "fr": "/fr/diabetes-teams/",
+  "uk": "/uk/diabetes-teams/"
+ },
+ "start.120": {
+  "de": "Mehr für Diabetes-Teams",
+  "en": "More for diabetes care teams",
+  "fr": "Plus pour les équipes soignantes",
+  "uk": "Більше для лікувальних команд"
+ },
+ "start.121": {
+  "de": "Unternehmen der Medizintechnik",
+  "en": "Medical technology companies",
+  "fr": "Entreprises de technologies médicales",
+  "uk": "Компанії медичних технологій"
+ },
+ "start.122": {
+  "de": "Konzept, Prototyp und die Sicht einer Patientin.",
+  "en": "Concept, prototype and a patient's perspective.",
+  "fr": "Concept, prototype et le regard d’une patiente.",
+  "uk": "Концепція, прототип і погляд пацієнтки."
+ },
+ "start.123": {
+  "de": "/partnerschaften/",
+  "en": "/en/partnerships/",
+  "fr": "/fr/partnerships/",
+  "uk": "/uk/partnerships/"
+ },
+ "start.124": {
+  "de": "Mehr zu Partnerschaften",
+  "en": "More on partnerships",
+  "fr": "En savoir plus sur les partenariats",
+  "uk": "Більше про партнерство"
+ },
+ "start.125": {
+  "de": "Über mich",
+  "en": "About me",
+  "fr": "À propos",
+  "uk": "Про мене"
+ },
+ "start.126": {
+  "de": "Ich bin Lina.",
+  "en": "I'm Lina.",
+  "fr": "Je m’appelle Lina.",
+  "uk": "Я Ліна."
+ },
+ "start.127": {
+  "de": "Ich lebe seit 2013 mit Typ-1-Diabetes. Nach Jahren mit Pen, hohen Werten und viel Müdigkeit nutze ich seit September 2026 einen Closed Loop. Glycodex habe ich in Eigenregie konzipiert, gestaltet und KI-gestützt umgesetzt. Neben meiner Arbeit in einer Kommunalverwaltung beschäftige ich mich intensiv mit KI, Webdesign und App-Entwicklung.",
+  "en": "I have lived with type 1 diabetes since 2013. After years of pens, high readings and a lot of fatigue, I have been using a closed loop since September 2026. I designed, shaped and built Glycodex on my own, with the help of AI. Alongside my job in a municipal administration, I work intensively with AI, web design and app development.",
+  "fr": "Je vis avec un diabète de type 1 depuis 2013. Après des années de stylo, de glycémies élevées et de grande fatigue, j’utilise une boucle fermée depuis septembre 2026. J’ai conçu, mis en forme et réalisé Glycodex moi-même, avec l’aide de l’IA. À côté de mon travail dans une administration municipale, je m’intéresse de près à l’IA, au web design et au développement d’applications.",
+  "uk": "Я живу з діабетом 1 типу з 2013 року. Після років із шприц-ручкою, високими показниками й постійною втомою я з вересня 2026 року користуюся замкненим циклом. Glycodex я самостійно задумала, оформила й реалізувала за допомогою ШІ. Окрім роботи в муніципальній адміністрації, я активно займаюся ШІ, вебдизайном і розробкою застосунків."
+ },
+ "start.128": {
+  "de": "„Ich wollte den 26.000 Sensorwerten eine Darstellung bieten. Sichtbar machen, was die Krankheit in mir so treibt.“",
+  "en": "“I wanted to give those 26,000 sensor readings a form. To make visible what the condition is doing inside me.”",
+  "fr": "« Je voulais donner une forme à ces 26 000 valeurs du capteur. Rendre visible ce que la maladie fait en moi. »",
+  "uk": "«Я хотіла дати цим 26 000 значень сенсора наочну форму. Показати, що хвороба робить у мені.»"
+ },
+ "start.129": {
+  "de": "Stand des Projekts",
+  "en": "Project status",
+  "fr": "Avancement du projet",
+  "uk": "Стан проєкту"
+ },
+ "start.130": {
+  "de": "Aus dem Alltag entstanden. Im Alltag geprüft.",
+  "en": "Born from everyday life. Tested in everyday life.",
+  "fr": "Né du quotidien. Éprouvé au quotidien.",
+  "uk": "Народжено з повсякдення. Перевірено в повсякденні."
+ },
+ "start.131": {
+  "de": "September 2026",
+  "en": "September 2026",
+  "fr": "Septembre 2026",
+  "uk": "Вересень 2026"
+ },
+ "start.132": {
+  "de": "Der Anstoß",
+  "en": "The trigger",
+  "fr": "Le déclic",
+  "uk": "Поштовх"
+ },
+ "start.133": {
+  "de": "Mit dem Closed Loop kommt die Frage, was der Algorithmus eigentlich tut.",
+  "en": "With the closed loop came the question of what the algorithm actually does.",
+  "fr": "Avec la boucle fermée vient la question de ce que fait réellement l’algorithme.",
+  "uk": "Із замкненим циклом з’являється питання, що ж насправді робить алгоритм."
+ },
+ "start.134": {
+  "de": "Vor dem Bau",
+  "en": "Before building",
+  "fr": "Avant la réalisation",
+  "uk": "До розробки"
+ },
+ "start.135": {
+  "de": "Recherche und Leitlinien",
+  "en": "Research and principles",
+  "fr": "Recherche et principes",
+  "uk": "Дослідження й принципи"
+ },
+ "start.136": {
+  "de": "Vorhandene Apps, Medizinprodukterecht, KI-Verordnung und Datenschutz. Dazu klare Regeln, was Glycodex nie tut.",
+  "en": "Existing apps, medical device law, the EU AI Act and data protection. Plus clear rules on what Glycodex never does.",
+  "fr": "Applications existantes, réglementation des dispositifs médicaux, règlement européen sur l’IA et protection des données. Et des règles claires sur ce que Glycodex ne fait jamais.",
+  "uk": "Наявні застосунки, законодавство про медичні вироби, Регламент ЄС про ШІ та захист даних. А також чіткі правила, чого Glycodex ніколи не робить."
+ },
+ "start.137": {
+  "de": "Anfang November 2026",
+  "en": "Early November 2026",
+  "fr": "Début novembre 2026",
+  "uk": "Початок листопада 2026"
+ },
+ "start.138": {
+  "de": "Erste Version",
+  "en": "First version",
+  "fr": "Première version",
+  "uk": "Перша версія"
+ },
+ "start.139": {
+  "de": "Übersicht, Tagebuch und Muster laufen mit meinen echten Daten.",
+  "en": "Overview, diary and patterns run with my real data.",
+  "fr": "Vue d’ensemble, journal et schémas fonctionnent avec mes vraies données.",
+  "uk": "Огляд, щоденник і закономірності працюють з моїми реальними даними."
+ },
+ "start.140": {
+  "de": "11. November 2026",
+  "en": "11 November 2026",
+  "fr": "11 novembre 2026",
+  "uk": "11 листопада 2026"
+ },
+ "start.141": {
+  "de": "Live auf eigenem Server",
+  "en": "Live on a private server",
+  "fr": "En ligne sur un serveur privé",
+  "uk": "Онлайн на власному сервері"
+ },
+ "start.142": {
+  "de": "Mit Anmeldung, verschlüsselter Speicherung und Lesezugang für mein Diabetes-Team.",
+  "en": "With sign-in, encrypted storage and read-only access for my diabetes care team.",
+  "fr": "Avec connexion, stockage chiffré et accès en lecture pour mon équipe soignante.",
+  "uk": "З входом, зашифрованим зберіганням і доступом для перегляду для моєї лікувальної команди."
+ },
+ "start.143": {
+  "de": "Als Nächstes",
+  "en": "Next up",
+  "fr": "Prochaine étape",
+  "uk": "Далі"
+ },
+ "start.144": {
+  "de": "Partnerschaften und Community",
+  "en": "Partnerships and community",
+  "fr": "Partenariats et communauté",
+  "uk": "Партнерство і спільнота"
+ },
+ "start.145": {
+  "de": "Gespräche mit der Medizintechnik und der Austausch mit der Diabetes-Community auf Social Media.",
+  "en": "Conversations with medical technology companies and exchange with the diabetes community on social media.",
+  "fr": "Échanges avec les technologies médicales et avec la communauté diabète sur les réseaux sociaux.",
+  "uk": "Розмови з компаніями медичних технологій і обмін зі спільнотою людей із діабетом у соцмережах."
+ },
+ "start.146": {
+  "de": "Häufige Fragen",
+  "en": "Frequently asked questions",
+  "fr": "Questions fréquentes",
+  "uk": "Часті запитання"
+ },
+ "start.147": {
+  "de": "Kurz beantwortet.",
+  "en": "Answered briefly.",
+  "fr": "En bref.",
+  "uk": "Коротко."
+ },
+ "start.148": {
+  "de": "Deine Frage fehlt? ",
+  "en": "Your question is missing? ",
+  "fr": "Votre question n’y est pas ? ",
+  "uk": "Не знайшли свого запитання? "
+ },
+ "start.149": {
+  "de": "Schreib mir.",
+  "en": "Write to me.",
+  "fr": "Écrivez-moi.",
+  "uk": "Напишіть мені."
+ },
+ "start.150": {
+  "de": "Kann ich Glycodex nutzen?",
+  "en": "Can I use Glycodex?",
+  "fr": "Puis-je utiliser Glycodex ?",
+  "uk": "Чи можу я користуватися Glycodex?"
+ },
+ "start.151": {
+  "de": "Noch nicht. Glycodex ist ein privates Projekt, das nur ich nutze. Würde ich es an andere weitergeben, wäre es sehr wahrscheinlich ein Medizinprodukt. Dafür braucht es ein Unternehmen mit Qualitätsmanagement und Zulassung. Genau deshalb suche ich Partnerschaften.",
+  "en": "Not yet. Glycodex is a private project that only I use. If I passed it on to others, it would very likely be a medical device. That requires a company with quality management and regulatory approval. That is exactly why I am looking for partnerships.",
+  "fr": "Pas encore. Glycodex est un projet privé que je suis seule à utiliser. Si je le diffusais, il s’agirait très probablement d’un dispositif médical. Cela nécessite une entreprise disposant d’un système de management de la qualité et d’une certification. C’est précisément pour cela que je cherche des partenariats.",
+  "uk": "Поки що ні. Glycodex — приватний проєкт, яким користуюся лише я. Якби я передала його іншим, він дуже ймовірно був би медичним виробом. Для цього потрібна компанія із системою управління якістю та сертифікацією. Саме тому я шукаю партнерства."
+ },
+ "start.152": {
+  "de": "Gibt Glycodex Empfehlungen zur Insulindosis?",
+  "en": "Does Glycodex give insulin dosing recommendations?",
+  "fr": "Glycodex donne-t-il des recommandations de dose d’insuline ?",
+  "uk": "Чи дає Glycodex рекомендації щодо дози інсуліну?"
+ },
+ "start.153": {
+  "de": "Nein. Glycodex beschreibt Daten und gibt keine Therapie- oder Dosisempfehlungen. Fragen zur Einstellung formuliert die App nur als Fragen an das Diabetes-Team.",
+  "en": "No. Glycodex describes data and gives no therapy or dosing recommendations. The app only phrases questions about settings as questions for your diabetes care team.",
+  "fr": "Non. Glycodex décrit des données et ne donne aucune recommandation de traitement ni de dose. Les questions de réglage, l’application les formule uniquement comme des questions à poser à l’équipe soignante.",
+  "uk": "Ні. Glycodex описує дані й не дає рекомендацій щодо терапії чи доз. Питання про налаштування застосунок формулює лише як запитання до лікувальної команди."
+ },
+ "start.154": {
+  "de": "Mit welchen Geräten funktioniert Glycodex?",
+  "en": "Which devices does Glycodex work with?",
+  "fr": "Avec quels appareils Glycodex fonctionne-t-il ?",
+  "uk": "З якими пристроями працює Glycodex?"
+ },
+ "start.155": {
+  "de": "Getestet ist Glycodex mit YpsoPump, CamAPS FX und Dexcom G7. Die Daten kommen aus dem Export von Glooko. Andere Geräte habe ich bisher nicht getestet.",
+  "en": "Glycodex has been tested with YpsoPump, CamAPS FX and Dexcom G7. The data comes from the Glooko export. I have not tested other devices so far.",
+  "fr": "Glycodex a été testé avec YpsoPump, CamAPS FX et Dexcom G7. Les données proviennent de l’export Glooko. Je n’ai pas encore testé d’autres appareils.",
+  "uk": "Glycodex перевірено з YpsoPump, CamAPS FX і Dexcom G7. Дані надходять з експорту Glooko. Інші пристрої я поки не перевіряла."
+ },
+ "start.156": {
+  "de": "Wo liegen die Daten?",
+  "en": "Where is the data stored?",
+  "fr": "Où sont stockées les données ?",
+  "uk": "Де зберігаються дані?"
+ },
+ "start.157": {
+  "de": "Verschlüsselt auf meinem eigenen Server. Es gibt eine Anmeldung, Rollen und Lesezugänge. Wer Zugang bekommt, entscheide ich. Werbung gibt es nicht.",
+  "en": "Encrypted on my own server. There is a sign-in, roles and read-only access. I decide who gets access. There are no ads.",
+  "fr": "Chiffrées sur mon propre serveur. Il y a une connexion, des rôles et des accès en lecture. Je décide qui y a accès. Il n’y a pas de publicité.",
+  "uk": "Зашифровано на моєму власному сервері. Є вхід, ролі та доступ для перегляду. Хто отримає доступ, вирішую я. Реклами немає."
+ },
+ "start.158": {
+  "de": "Was ist Dextro?",
+  "en": "What is Dextro?",
+  "fr": "Qu’est-ce que Dextro ?",
+  "uk": "Що таке Dextro?"
+ },
+ "start.159": {
+  "de": "Dextro ist der KI-Begleiter in Glycodex. Er kennt die Daten und beantwortet Fragen in normaler Sprache, ohne Dosis- oder Therapieempfehlungen. Dextro nutzt ein Sprachmodell von Anthropic. Für eine Antwort werden die dafür nötigen Daten an diesen Dienst übermittelt.",
+  "en": "Dextro is the AI companion in Glycodex. It knows the data and answers questions in plain language, without dosing or therapy recommendations. Dextro uses a language model from Anthropic. To answer, the data needed for that answer is sent to this service.",
+  "fr": "Dextro est le compagnon IA de Glycodex. Il connaît les données et répond aux questions dans un langage simple, sans recommandation de dose ni de traitement. Dextro utilise un modèle de langage d’Anthropic. Pour une réponse, les données nécessaires sont transmises à ce service.",
+  "uk": "Dextro — ШІ-помічник у Glycodex. Він знає дані й відповідає на запитання звичайною мовою, без рекомендацій щодо доз чи терапії. Dextro використовує мовну модель від Anthropic. Для відповіді потрібні для неї дані передаються цьому сервісу."
+ },
+ "start.160": {
+  "de": "Wer steht hinter Glycodex?",
+  "en": "Who is behind Glycodex?",
+  "fr": "Qui est derrière Glycodex ?",
+  "uk": "Хто стоїть за Glycodex?"
+ },
+ "start.161": {
+  "de": "Ich, Lina Schröder, als Privatperson. Glycodex ist unabhängig und steht in keiner Verbindung zu den genannten Unternehmen.",
+  "en": "Me, Lina Schröder, as a private individual. Glycodex is independent and has no connection to the companies mentioned.",
+  "fr": "Moi, Lina Schröder, à titre privé. Glycodex est indépendant et n’a aucun lien avec les entreprises citées.",
+  "uk": "Я, Ліна Шрьодер, як приватна особа. Glycodex незалежний і не пов’язаний із названими компаніями."
+ },
+ "start.162": {
+  "de": "Wie kann ich helfen?",
+  "en": "How can I help?",
+  "fr": "Comment puis-je aider ?",
+  "uk": "Як я можу допомогти?"
+ },
+ "start.163": {
+  "de": "Erzähl mir, was dir an deinen Daten fehlt, und teile Glycodex mit Menschen, die es interessieren könnte. Wenn du in der Medizintechnik arbeitest, freue ich mich über ein erstes Gespräch.",
+  "en": "Tell me what you are missing in your data, and share Glycodex with people who might be interested. If you work in medical technology, I would be glad to have a first conversation.",
+  "fr": "Dites-moi ce qui vous manque dans vos données, et partagez Glycodex avec des personnes que cela pourrait intéresser. Si vous travaillez dans les technologies médicales, je serai ravie d’un premier échange.",
+  "uk": "Розкажіть, чого вам бракує у ваших даних, і поділіться Glycodex з людьми, яким це може бути цікаво. Якщо ви працюєте в медичних технологіях, я буду рада першій розмові."
+ },
+ "start.164": {
+  "de": "Kontakt",
+  "en": "Contact",
+  "fr": "Contact",
+  "uk": "Контакт"
+ },
+ "start.165": {
+  "de": "Lass uns sprechen.",
+  "en": "Let's talk.",
+  "fr": "Parlons-en.",
+  "uk": "Поговорімо."
+ },
+ "start.166": {
+  "de": "Community",
+  "en": "Community",
+  "fr": "Communauté",
+  "uk": "Спільнота"
+ },
+ "start.167": {
+  "de": "Erzähl mir, was dir an deinen Daten fehlt. Jede Rückmeldung macht Glycodex besser.",
+  "en": "Tell me what you are missing in your data. Every piece of feedback makes Glycodex better.",
+  "fr": "Dites-moi ce qui vous manque dans vos données. Chaque retour rend Glycodex meilleur.",
+  "uk": "Розкажіть, чого вам бракує у ваших даних. Кожен відгук робить Glycodex кращим."
+ },
+ "start.168": {
+  "de": "Schreib mir",
+  "en": "Write to me",
+  "fr": "Écrivez-moi",
+  "uk": "Напишіть мені"
+ },
+ "start.169": {
+  "de": "Unternehmen der Medizintechnik",
+  "en": "Medical technology companies",
+  "fr": "Entreprises de technologies médicales",
+  "uk": "Компанії медичних технологій"
+ },
+ "start.170": {
+  "de": "Konzept, Prototyp und die Sicht einer Patientin. Das Kurzprofil schicke ich dir gern.",
+  "en": "Concept, prototype and a patient's perspective. I am happy to send you the short profile.",
+  "fr": "Concept, prototype et le regard d’une patiente. Je vous envoie volontiers le profil synthétique.",
+  "uk": "Концепція, прототип і погляд пацієнтки. Я охоче надішлю вам короткий профіль."
+ },
+ "start.171": {
+  "de": "Kurzprofil anfragen",
+  "en": "Request short profile",
+  "fr": "Demander le profil synthétique",
+  "uk": "Запросити короткий профіль"
+ },
+ "start.172": {
+  "de": "Diabetes-Teams",
+  "en": "Diabetes care teams",
+  "fr": "Équipes soignantes",
+  "uk": "Лікувальні команди"
+ },
+ "start.173": {
+  "de": "Wie Glycodex rechnet und was der Report zeigt, steht in einer Kurzinformation.",
+  "en": "How Glycodex calculates and what the report shows is set out in a short information sheet.",
+  "fr": "Comment Glycodex calcule et ce que montre le rapport est décrit dans une fiche d’information.",
+  "uk": "Як рахує Glycodex і що показує звіт, описано в короткій довідці."
+ },
+ "start.174": {
+  "de": "Kurzinfo anfragen",
+  "en": "Request information sheet",
+  "fr": "Demander la fiche d’information",
+  "uk": "Запросити довідку"
+ },
+ "start.175": {
+  "de": "Oder direkt:",
+  "en": "Or directly:",
+  "fr": "Ou directement :",
+  "uk": "Або напряму:"
+ },
+ "start.176": {
+  "de": "Telefonnummer anzeigen",
+  "en": "Show phone number",
+  "fr": "Afficher le numéro de téléphone",
+  "uk": "Показати номер телефону"
+ },
+ "start.177": {
+  "de": "Gleich öffnet sich dein E-Mail-Programm",
+  "en": "Your email program is about to open",
+  "fr": "Votre messagerie va s’ouvrir",
+  "uk": "Зараз відкриється ваша поштова програма"
+ },
+ "start.178": {
+  "de": "{\"#text\": \"Die Nachricht an lina.schroeder@autarkflow.de ist mit dem Betreff „{{mailSubject}}“ vorbereitet. Kein E-Mail-Programm eingerichtet? Dann schreib einfach direkt an diese Adresse.\"}",
+  "en": "{\"#text\": \"The message to lina.schroeder@autarkflow.de is ready with the subject “{{mailSubject}}”. No email program set up? Then simply write directly to this address.\"}",
+  "fr": "{\"#text\": \"Le message à lina.schroeder@autarkflow.de est prêt avec l’objet « {{mailSubject}} ». Pas de messagerie configurée ? Écrivez simplement directement à cette adresse.\"}",
+  "uk": "{\"#text\": \"Повідомлення на lina.schroeder@autarkflow.de підготовлено з темою «{{mailSubject}}». Поштову програму не налаштовано? Тоді просто напишіть напряму на цю адресу.\"}"
+ },
+ "start.179": {
+  "de": "Die Nachricht an lina.schroeder@autarkflow.de ist mit dem Betreff „“ vorbereitet. Kein E-Mail-Programm eingerichtet? Dann schreib einfach direkt an diese Adresse.",
+  "en": "The message to lina.schroeder@autarkflow.de is ready with the subject “”. No email program set up? Then simply write directly to this address.",
+  "fr": "Le message à lina.schroeder@autarkflow.de est prêt avec l’objet «  ». Pas de messagerie configurée ? Écrivez simplement directement à cette adresse.",
+  "uk": "Повідомлення на lina.schroeder@autarkflow.de підготовлено з темою «». Поштову програму не налаштовано? Тоді просто напишіть напряму на цю адресу."
+ },
+ "start.180": {
+  "de": "Bitte schick mir keine Gesundheitsdaten wie Glukosewerte oder Befunde.",
+  "en": "Please do not send me any health data such as glucose readings or medical findings.",
+  "fr": "Merci de ne pas m’envoyer de données de santé comme des glycémies ou des résultats d’examens.",
+  "uk": "Будь ласка, не надсилайте мені медичні дані, як-от значення глюкози чи результати обстежень."
+ },
+ "start.181": {
+  "de": "E-Mail schreiben",
+  "en": "Write an email",
+  "fr": "Écrire un e-mail",
+  "uk": "Написати листа"
+ },
+ "start.182": {
+  "de": "Erst einmal weiter informieren",
+  "en": "Keep reading for now",
+  "fr": "Continuer à m’informer",
+  "uk": "Спершу дізнатися більше"
+ },
+ "start.183": {
+  "de": "Glycodex auf Instagram, öffnet in neuem Tab",
+  "en": "Glycodex on Instagram, opens in a new tab",
+  "fr": "Glycodex sur Instagram, s’ouvre dans un nouvel onglet",
+  "uk": "Glycodex в Instagram, відкривається в новій вкладці"
+ },
+ "start.184": {
+  "de": "/",
+  "en": "/en/",
+  "fr": "/fr/",
+  "uk": "/uk/"
+ },
+ "start.185": {
+  "de": "Weitere Seiten",
+  "en": "More pages",
+  "fr": "Autres pages",
+  "uk": "Інші сторінки"
+ },
+ "start.186": {
+  "de": "/",
+  "en": "/en/",
+  "fr": "/fr/",
+  "uk": "/uk/"
+ },
+ "start.187": {
+  "de": "Startseite",
+  "en": "Home",
+  "fr": "Accueil",
+  "uk": "Головна"
+ },
+ "start.188": {
+  "de": "/diabetes-teams/",
+  "en": "/en/diabetes-teams/",
+  "fr": "/fr/diabetes-teams/",
+  "uk": "/uk/diabetes-teams/"
+ },
+ "start.189": {
+  "de": "Für Diabetes-Teams",
+  "en": "For diabetes care teams",
+  "fr": "Pour les équipes soignantes",
+  "uk": "Для лікувальних команд"
+ },
+ "start.190": {
+  "de": "/partnerschaften/",
+  "en": "/en/partnerships/",
+  "fr": "/fr/partnerships/",
+  "uk": "/uk/partnerships/"
+ },
+ "start.191": {
+  "de": "Für Partnerschaften",
+  "en": "Partnerships",
+  "fr": "Partenariats",
+  "uk": "Партнерство"
+ },
+ "start.192": {
+  "de": "/impressum/",
+  "en": "/en/impressum/",
+  "fr": "/fr/impressum/",
+  "uk": "/uk/impressum/"
+ },
+ "start.193": {
+  "de": "Impressum",
+  "en": "Legal notice",
+  "fr": "Mentions légales",
+  "uk": "Вихідні дані"
+ },
+ "start.194": {
+  "de": "/datenschutz/",
+  "en": "/en/datenschutz/",
+  "fr": "/fr/datenschutz/",
+  "uk": "/uk/datenschutz/"
+ },
+ "start.195": {
+  "de": "Datenschutz",
+  "en": "Privacy",
+  "fr": "Confidentialité",
+  "uk": "Конфіденційність"
+ },
+ "start.196": {
+  "de": "Glycodex auf Instagram, öffnet in neuem Tab",
+  "en": "Glycodex on Instagram, opens in a new tab",
+  "fr": "Glycodex sur Instagram, s’ouvre dans un nouvel onglet",
+  "uk": "Glycodex в Instagram, відкривається в новій вкладці"
+ },
+ "start.197": {
+  "de": "© 2026 Lina Schröder · Delitzsch",
+  "en": "© 2026 Lina Schröder · Delitzsch, Germany",
+  "fr": "© 2026 Lina Schröder · Delitzsch, Allemagne",
+  "uk": "© 2026 Lina Schröder · Delitzsch, Німеччина"
+ },
+ "start.198": {
+  "de": "Glycodex beschreibt Daten und gibt keine Therapie- oder Dosisempfehlungen. Kein Medizinprodukt. Unabhängig von den genannten Unternehmen. Im Notfall: 112.",
+  "en": "Glycodex describes data and gives no therapy or dosing recommendations. Not a medical device. Independent of the companies mentioned. In an emergency: 112.",
+  "fr": "Glycodex décrit des données et ne donne aucune recommandation de traitement ni de dose. Pas un dispositif médical. Indépendant des entreprises citées. En cas d’urgence : 112.",
+  "uk": "Glycodex описує дані й не дає рекомендацій щодо терапії чи доз. Не медичний виріб. Незалежний від названих компаній. У невідкладному випадку: 112."
+ },
+ "start.199": {
+  "de": "{\"mailSuffix\": \"\", \"askRueck\": \"Rückmeldung\", \"askProfil\": \"Kurzprofil\", \"askInfo\": \"Kurzinformation\"}",
+  "en": "{\"mailSuffix\": \" (EN)\", \"askRueck\": \"Feedback\", \"askProfil\": \"Short profile\", \"askInfo\": \"Information sheet\"}",
+  "fr": "{\"mailSuffix\": \" (FR)\", \"askRueck\": \"Retour\", \"askProfil\": \"Profil synthétique\", \"askInfo\": \"Fiche d’information\"}",
+  "uk": "{\"mailSuffix\": \" (UK)\", \"askRueck\": \"Відгук\", \"askProfil\": \"Короткий профіль\", \"askInfo\": \"Довідка\"}"
+ }
+}

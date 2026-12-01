@@ -1,17 +1,14 @@
 # glycodex.de
 
-Statische Website von Glycodex. Wird aus den Entwürfen auf der Claude-Leinwand erzeugt.
+Statische Website von Glycodex in Deutsch, Englisch, Französisch und Ukrainisch.
 
-- `public/` – die ausgelieferten Seiten (Deutsch, Englisch, Französisch, Ukrainisch)
+- `src/` – Quellen: Seitenvorlagen, Texte in vier Sprachen, CSS, JavaScript
+- `werkzeuge/bauen.py` – baut `public/` aus `src/` (nur Python-Standardbibliothek)
+- `public/` – die ausgelieferten Seiten
 - `nginx/nginx.conf` – Webserver-Konfiguration
 - `docker-compose.yml` – Container auf dem VPS (lädt dieses Repo beim Start)
+- `archiv/quelle-alt/` – der frühere Generator, nur zum Nachschlagen
 
-Neu ausrollen: Änderungen hierher pushen und das Docker-Projekt `glycodex-web` neu starten.
+Ablauf: in `src/` ändern → `python3 werkzeuge/bauen.py` → prüfen → Pull Request. Neu ausrollen: nach dem Merge das Docker-Projekt `glycodex-web` neu starten.
 
-## Quellen
-
-- `quelle/seiten/` – Generator der Seiten (Python), Übersetzungen (`i18n/`), Körperkarte
-- `quelle/export/` – macht aus den Leinwand-Seiten die statische Website, setzt den ersten Seitenzustand fest ein und testet sie
-
-Ablauf: `python3 quelle/seiten/build.py` → `python3 quelle/export/static_build.py` → `node quelle/export/prerender.cjs` → Inhalt von `dist/` nach `public/`.
-Die Pfade in den Skripten zeigen noch auf die Arbeitsumgebung von Claude und müssen bei einem Umzug angepasst werden.
+Details in `CLAUDE.md`.
