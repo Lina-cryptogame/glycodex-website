@@ -1,3 +1,5 @@
+/* Glycodex – Unterseiten (Diabetes-Teams, Partnerschaften, Impressum, Datenschutz): Seitenlogik für Thema, Menüs und Kontakt-Hinweis.
+   Sprachabhängige Texte (Betreff) kommen aus <script id="gx-t"> (src/texte/<seite>.json), siehe GX.t(). */
 class Component extends DCLogic {
 componentDidMount() {
 let t = null;
@@ -45,7 +47,8 @@ try { el.focus({ preventScroll: true }); } catch (x) {}
 }
 const open = !!s.menuOpen;
 const mail = s.mail || null;
-const subject = mail ? (mail.subj ? 'Glycodex – ' + mail.subj + ' (FR)' : 'Glycodex (FR)') : '';
+const sfx = GX.t('mailSuffix');
+const subject = mail ? (mail.subj ? 'Glycodex – ' + mail.subj + sfx : 'Glycodex' + sfx) : '';
 const ask = (subj, at) => (e) => {
 this._trigger = e && e.currentTarget;
 this.setState({ mail: { subj: subj, at: at } });
@@ -81,6 +84,10 @@ phoneHidden: !s.phone,
 showPhone: () => this.setState({ phone: true }),
 telText: s.phone ? String.fromCharCode.apply(null, [43, 52, 57, 32, 49, 53, 54, 32, 51, 48, 48, 50, 54, 52, 53, 54]) : '',
 telHref: s.phone ? 'tel:' + String.fromCharCode.apply(null, [43, 52, 57, 49, 53, 54, 51, 48, 48, 50, 54, 52, 53, 54]) : '',
+askTop: ask(GX.t('askTop'), 'top'),
+askBottom: ask(GX.t('askBottom'), 'bottom'),
+mailAt_bottom: !!mail && mail.at === 'bottom',
+mailAt_top: !!mail && mail.at === 'top',
 panelRef: this._panelRef,
 panelKey: (e) => { if (e.key === 'Escape') closeMail(); },
 closeMail: closeMail,
@@ -88,4 +95,4 @@ sendMail: () => this.setState({ mail: null })
 };
 }
 }
-GX.mount(Component, { prerender: !!window.GX_PRERENDER });
+GX.mount(Component);

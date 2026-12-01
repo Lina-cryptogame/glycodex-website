@@ -35,16 +35,16 @@ Dieses Repo ist öffentlich. Keine Zugangsdaten, keine privaten Notizen und kein
 
 ### Generator (seit Dezember 2026)
 
-Seiten, die schon umgestellt sind, entstehen aus `src/`. **Nie die erzeugten Dateien in `public/` direkt ändern**, sondern die Quelle, dann bauen.
+Alle Seiten entstehen aus `src/`. **Nie die erzeugten Dateien in `public/` direkt ändern**, sondern die Quelle, dann bauen. Ausnahme: `public/404.html`, `robots.txt`, `sitemap.xml`, `site.webmanifest` und Bilder liegen direkt in `public/`.
 
-- `src/seiten.json`: welche Seite in welcher Sprache wohin geschrieben wird. Umgestellt: Startseite (`start`).
+- `src/seiten.json`: welche Seite in welcher Sprache wohin geschrieben wird: `start`, `teams` (Diabetes-Teams), `partner` (Partnerschaften), `impressum`, `datenschutz`.
 - `src/seiten/<seite>.html`: eine Vorlage für alle Sprachen. `[[start.012]]` ist ein Text, `[[@asset:css/start.css]]` eine Datei aus `src/`.
 - `src/texte/<seite>.json`: alle Texte der Seite, je Schlüssel in `de`, `en`, `fr`, `uk` nebeneinander. Textänderungen hier in allen vier Sprachen nachziehen.
-- `src/css/`, `src/js/`: Stylesheets und Skripte. Beim Bauen bekommen sie einen Hash im Namen.
-- `src/js/gx.js`: kleine Laufzeit. Die Seite ist fertiges HTML und ohne JavaScript lesbar. `gx.js` macht die markierten Stellen lebendig: `data-bind` (Attribute/Text aus `renderVals()`), `data-if` (ein-/ausblenden), `data-on` (Ereignisse), `data-ref`, `data-for`. Seitenlogik je Seite, z. B. `src/js/start.js`. Sprachabhängige Texte der Logik stehen in `<script id="gx-t">` und kommen über `GX.t()`.
+- `src/css/`, `src/js/`: Stylesheets (`start.css`, `unterseite.css` für Diabetes-Teams und Partnerschaften, `recht.css` für Impressum und Datenschutz) und Skripte. Beim Bauen bekommen sie einen Hash im Namen.
+- Impressum und Datenschutz sind inhaltlich deutsch. Der Rechtstext steht deshalb direkt in der Vorlage, nur Kopf, Fuß und der Hinweis „nur auf Deutsch“ sind übersetzt.
+- `src/js/gx.js`: kleine Laufzeit. Die Seite ist fertiges HTML und ohne JavaScript lesbar. `gx.js` macht die markierten Stellen lebendig: `data-bind` (Attribute/Text aus `renderVals()`), `data-if` (ein-/ausblenden), `data-on` (Ereignisse), `data-ref`, `data-for`. Seitenlogik: `src/js/start.js` (Startseite mit Körperkarte), `src/js/seite.js` (alle Unterseiten). Sprachabhängige Texte der Logik stehen in `<script id="gx-t">` und kommen über `GX.t()`.
 - Bauen: `python3 werkzeuge/bauen.py`. Prüfen ohne zu schreiben: `python3 werkzeuge/bauen.py --pruefen` (meldet Abweichungen zwischen `src/` und `public/`). Nicht mehr benutzte CSS/JS-Dateien entfernt das Bauen selbst.
-- Noch nicht umgestellt: Diabetes-Teams, Partnerschaften, Impressum, Datenschutz. Sie laufen weiter mit `public/assets/gx-runtime.js`. Kleine Änderungen dort wie bisher direkt in `public/`, in der Vorlage **und** in der vorgerenderten Fassung, in allen vier Sprachen.
-- Umstellen einer weiteren Seite: Eintrag in `SEITEN` in `werkzeuge/uebernehmen.py`, dann `python3 werkzeuge/uebernehmen_werte.py <seite>` (braucht Playwright) und `python3 werkzeuge/uebernehmen.py <seite>`, Seitenlogik nach `src/js/` übernehmen, bauen und mit der alten Seite per Screenshot vergleichen.
+- Neue Seite: Vorlage in `src/seiten/`, Texte in `src/texte/`, Eintrag in `src/seiten.json`, bauen. `werkzeuge/uebernehmen*.py` waren für die einmalige Umstellung aus dem alten Aufbau und werden nicht mehr gebraucht.
 - `archiv/quelle-alt/`: der frühere Generator. Läuft nicht mehr, nur zum Nachschlagen.
 
 ## Prüfen vor dem PR

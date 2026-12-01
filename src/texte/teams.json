@@ -1,0 +1,746 @@
+{
+ "teams.001": {
+  "de": "de",
+  "en": "en",
+  "fr": "fr",
+  "uk": "uk"
+ },
+ "teams.002": {
+  "de": "Glycodex für Diabetes-Teams",
+  "en": "Glycodex for diabetes care teams",
+  "fr": "Glycodex pour les équipes soignantes",
+  "uk": "Glycodex для лікувальних команд"
+ },
+ "teams.003": {
+  "de": "Was Glycodex zeigt, wie es rechnet und was es bewusst nicht tut. Informationen für Diabetes-Teams.",
+  "en": "What Glycodex shows, how it calculates and what it deliberately does not do. Information for diabetes care teams.",
+  "fr": "Ce que montre Glycodex, comment il calcule et ce qu’il ne fait volontairement pas. Informations pour les équipes soignantes.",
+  "uk": "Що показує Glycodex, як він рахує і чого свідомо не робить. Інформація для лікувальних команд."
+ },
+ "teams.004": {
+  "de": "https://glycodex.de/diabetes-teams/",
+  "en": "https://glycodex.de/en/diabetes-teams/",
+  "fr": "https://glycodex.de/fr/diabetes-teams/",
+  "uk": "https://glycodex.de/uk/diabetes-teams/"
+ },
+ "teams.005": {
+  "de": "Direkt zum Inhalt springen",
+  "en": "Skip to content",
+  "fr": "Aller au contenu",
+  "uk": "Перейти до вмісту"
+ },
+ "teams.006": {
+  "de": "/",
+  "en": "/en/",
+  "fr": "/fr/",
+  "uk": "/uk/"
+ },
+ "teams.007": {
+  "de": "Glycodex Startseite",
+  "en": "Glycodex home",
+  "fr": "Accueil Glycodex",
+  "uk": "Головна сторінка Glycodex"
+ },
+ "teams.008": {
+  "de": "Hauptnavigation",
+  "en": "Main navigation",
+  "fr": "Navigation principale",
+  "uk": "Головна навігація"
+ },
+ "teams.009": {
+  "de": "/#funktionen",
+  "en": "/en/#funktionen",
+  "fr": "/fr/#funktionen",
+  "uk": "/uk/#funktionen"
+ },
+ "teams.010": {
+  "de": "Funktionen",
+  "en": "Features",
+  "fr": "Fonctions",
+  "uk": "Можливості"
+ },
+ "teams.011": {
+  "de": "/#ablauf",
+  "en": "/en/#ablauf",
+  "fr": "/fr/#ablauf",
+  "uk": "/uk/#ablauf"
+ },
+ "teams.012": {
+  "de": "So funktioniert's",
+  "en": "How it works",
+  "fr": "Comment ça marche",
+  "uk": "Як це працює"
+ },
+ "teams.013": {
+  "de": "/diabetes-teams/",
+  "en": "/en/diabetes-teams/",
+  "fr": "/fr/diabetes-teams/",
+  "uk": "/uk/diabetes-teams/"
+ },
+ "teams.014": {
+  "de": "Für Diabetes-Teams",
+  "en": "For diabetes care teams",
+  "fr": "Pour les équipes soignantes",
+  "uk": "Для лікувальних команд"
+ },
+ "teams.015": {
+  "de": "/partnerschaften/",
+  "en": "/en/partnerships/",
+  "fr": "/fr/partnerships/",
+  "uk": "/uk/partnerships/"
+ },
+ "teams.016": {
+  "de": "Für Partnerschaften",
+  "en": "Partnerships",
+  "fr": "Partenariats",
+  "uk": "Партнерство"
+ },
+ "teams.017": {
+  "de": "Sprache wählen",
+  "en": "Choose language",
+  "fr": "Choisir la langue",
+  "uk": "Вибрати мову"
+ },
+ "teams.018": {
+  "de": "DE",
+  "en": "EN",
+  "fr": "FR",
+  "uk": "УКР"
+ },
+ "teams.019": {
+  "de": " aria-current=\"true\"",
+  "en": "",
+  "fr": "",
+  "uk": ""
+ },
+ "teams.020": {
+  "de": "",
+  "en": " aria-current=\"true\"",
+  "fr": "",
+  "uk": ""
+ },
+ "teams.021": {
+  "de": "",
+  "en": "",
+  "fr": " aria-current=\"true\"",
+  "uk": ""
+ },
+ "teams.022": {
+  "de": "",
+  "en": "",
+  "fr": "",
+  "uk": " aria-current=\"true\""
+ },
+ "teams.023": {
+  "de": "Farbschema wechseln",
+  "en": "Change colour scheme",
+  "fr": "Changer le thème de couleurs",
+  "uk": "Змінити колірну схему"
+ },
+ "teams.024": {
+  "de": "Farbschema wechseln",
+  "en": "Change colour scheme",
+  "fr": "Changer le thème de couleurs",
+  "uk": "Змінити колірну схему"
+ },
+ "teams.025": {
+  "de": "Kontakt",
+  "en": "Contact",
+  "fr": "Contact",
+  "uk": "Контакт"
+ },
+ "teams.026": {
+  "de": "Menü",
+  "en": "Menu",
+  "fr": "Menu",
+  "uk": "Меню"
+ },
+ "teams.027": {
+  "de": "Menü",
+  "en": "Menu",
+  "fr": "Menu",
+  "uk": "Меню"
+ },
+ "teams.028": {
+  "de": "/",
+  "en": "/en/",
+  "fr": "/fr/",
+  "uk": "/uk/"
+ },
+ "teams.029": {
+  "de": "Startseite",
+  "en": "Home",
+  "fr": "Accueil",
+  "uk": "Головна"
+ },
+ "teams.030": {
+  "de": "/#funktionen",
+  "en": "/en/#funktionen",
+  "fr": "/fr/#funktionen",
+  "uk": "/uk/#funktionen"
+ },
+ "teams.031": {
+  "de": "Funktionen",
+  "en": "Features",
+  "fr": "Fonctions",
+  "uk": "Можливості"
+ },
+ "teams.032": {
+  "de": "/#ablauf",
+  "en": "/en/#ablauf",
+  "fr": "/fr/#ablauf",
+  "uk": "/uk/#ablauf"
+ },
+ "teams.033": {
+  "de": "So funktioniert's",
+  "en": "How it works",
+  "fr": "Comment ça marche",
+  "uk": "Як це працює"
+ },
+ "teams.034": {
+  "de": "/diabetes-teams/",
+  "en": "/en/diabetes-teams/",
+  "fr": "/fr/diabetes-teams/",
+  "uk": "/uk/diabetes-teams/"
+ },
+ "teams.035": {
+  "de": "Für Diabetes-Teams",
+  "en": "For diabetes care teams",
+  "fr": "Pour les équipes soignantes",
+  "uk": "Для лікувальних команд"
+ },
+ "teams.036": {
+  "de": "/partnerschaften/",
+  "en": "/en/partnerships/",
+  "fr": "/fr/partnerships/",
+  "uk": "/uk/partnerships/"
+ },
+ "teams.037": {
+  "de": "Für Partnerschaften",
+  "en": "Partnerships",
+  "fr": "Partenariats",
+  "uk": "Партнерство"
+ },
+ "teams.038": {
+  "de": "Kontakt",
+  "en": "Contact",
+  "fr": "Contact",
+  "uk": "Контакт"
+ },
+ "teams.039": {
+  "de": "Für Diabetes-Teams",
+  "en": "For diabetes care teams",
+  "fr": "Pour les équipes soignantes",
+  "uk": "Для лікувальних команд"
+ },
+ "teams.040": {
+  "de": "Nachvollziehbar gerechnet. Ruhig dargestellt.",
+  "en": "Transparent calculations. Calm presentation.",
+  "fr": "Des calculs transparents. Une présentation apaisée.",
+  "uk": "Прозорі розрахунки. Спокійне подання."
+ },
+ "teams.041": {
+  "de": "Glycodex ist ein privates Diabetes-Tagebuch, das ich als Patientin mit Typ-1-Diabetes selbst konzipiert und umgesetzt habe. Hier steht, was die App zeigt, wie sie rechnet und was sie bewusst nicht tut.",
+  "en": "Glycodex is a private diabetes diary that I, a patient with type 1 diabetes, designed and built myself. Here you can see what the app shows, how it calculates and what it deliberately does not do.",
+  "fr": "Glycodex est un journal privé du diabète que j’ai conçu et réalisé moi-même, en tant que patiente atteinte de diabète de type 1. Vous trouverez ici ce que l’application montre, comment elle calcule et ce qu’elle ne fait volontairement pas.",
+  "uk": "Glycodex — приватний щоденник діабету, який я, пацієнтка з діабетом 1 типу, сама задумала й реалізувала. Тут описано, що показує застосунок, як він рахує і чого свідомо не робить."
+ },
+ "teams.042": {
+  "de": "Kurzinformation anfragen",
+  "en": "Request information sheet",
+  "fr": "Demander la fiche d’information",
+  "uk": "Запросити довідку"
+ },
+ "teams.043": {
+  "de": "Zur Methodik",
+  "en": "About the methodology",
+  "fr": "Voir la méthodologie",
+  "uk": "До методики"
+ },
+ "teams.044": {
+  "de": "Gleich öffnet sich dein E-Mail-Programm",
+  "en": "Your email program is about to open",
+  "fr": "Votre messagerie va s’ouvrir",
+  "uk": "Зараз відкриється ваша поштова програма"
+ },
+ "teams.045": {
+  "de": "{\"#text\": \"Die Nachricht an lina.schroeder@autarkflow.de ist mit dem Betreff „{{mailSubject}}“ vorbereitet. Kein E-Mail-Programm eingerichtet? Dann schreib einfach direkt an diese Adresse.\"}",
+  "en": "{\"#text\": \"The message to lina.schroeder@autarkflow.de is ready with the subject “{{mailSubject}}”. No email program set up? Then simply write directly to this address.\"}",
+  "fr": "{\"#text\": \"Le message à lina.schroeder@autarkflow.de est prêt avec l’objet « {{mailSubject}} ». Pas de messagerie configurée ? Écrivez simplement directement à cette adresse.\"}",
+  "uk": "{\"#text\": \"Повідомлення на lina.schroeder@autarkflow.de підготовлено з темою «{{mailSubject}}». Поштову програму не налаштовано? Тоді просто напишіть напряму на цю адресу.\"}"
+ },
+ "teams.046": {
+  "de": "Die Nachricht an lina.schroeder@autarkflow.de ist mit dem Betreff „“ vorbereitet. Kein E-Mail-Programm eingerichtet? Dann schreib einfach direkt an diese Adresse.",
+  "en": "The message to lina.schroeder@autarkflow.de is ready with the subject “”. No email program set up? Then simply write directly to this address.",
+  "fr": "Le message à lina.schroeder@autarkflow.de est prêt avec l’objet «  ». Pas de messagerie configurée ? Écrivez simplement directement à cette adresse.",
+  "uk": "Повідомлення на lina.schroeder@autarkflow.de підготовлено з темою «». Поштову програму не налаштовано? Тоді просто напишіть напряму на цю адресу."
+ },
+ "teams.047": {
+  "de": "Bitte schick mir keine Gesundheitsdaten wie Glukosewerte oder Befunde.",
+  "en": "Please do not send me any health data such as glucose readings or medical findings.",
+  "fr": "Merci de ne pas m’envoyer de données de santé comme des glycémies ou des résultats d’examens.",
+  "uk": "Будь ласка, не надсилайте мені медичні дані, як-от значення глюкози чи результати обстежень."
+ },
+ "teams.048": {
+  "de": "E-Mail schreiben",
+  "en": "Write an email",
+  "fr": "Écrire un e-mail",
+  "uk": "Написати листа"
+ },
+ "teams.049": {
+  "de": "Erst einmal weiter informieren",
+  "en": "Keep reading for now",
+  "fr": "Continuer à m’informer",
+  "uk": "Спершу дізнатися більше"
+ },
+ "teams.050": {
+  "de": "Wichtig:",
+  "en": "Important:",
+  "fr": "Important :",
+  "uk": "Важливо:"
+ },
+ "teams.051": {
+  "de": " Glycodex beschreibt Daten. Die App gibt keine Therapie- oder Dosisempfehlungen und ist kein Medizinprodukt. Fragen zur Einstellung formuliert sie nur als Fragen an das Diabetes-Team.",
+  "en": " Glycodex describes data. The app gives no therapy or dosing recommendations and is not a medical device. It only phrases questions about settings as questions for the diabetes care team.",
+  "fr": " Glycodex décrit des données. L’application ne donne aucune recommandation de traitement ni de dose et n’est pas un dispositif médical. Elle formule les questions de réglage uniquement comme des questions à poser à l’équipe soignante.",
+  "uk": " Glycodex описує дані. Застосунок не дає рекомендацій щодо терапії чи доз і не є медичним виробом. Питання про налаштування він формулює лише як запитання до лікувальної команди."
+ },
+ "teams.052": {
+  "de": "Zeit im Zielbereich mit Zielmarkern",
+  "en": "Time in range with target markers",
+  "fr": "Temps dans la cible avec repères de cible",
+  "uk": "Час у цільовому діапазоні з цільовими позначками"
+ },
+ "teams.053": {
+  "de": "Was Glycodex zeigt",
+  "en": "What Glycodex shows",
+  "fr": "Ce que montre Glycodex",
+  "uk": "Що показує Glycodex"
+ },
+ "teams.054": {
+  "de": "Vier Bereiche, eine Datengrundlage.",
+  "en": "Four areas, one data source.",
+  "fr": "Quatre domaines, une seule base de données.",
+  "uk": "Чотири розділи, одна база даних."
+ },
+ "teams.055": {
+  "de": "Grundlage sind die Exporte aus Glooko mit den Daten von YpsoPump, CamAPS FX und Dexcom G7. Dazu kommen eigene Einträge wie Stimmung, Notizen, Bewegung und Blutdruck.",
+  "en": "It is based on the Glooko exports with the data from YpsoPump, CamAPS FX and Dexcom G7, plus personal entries such as mood, notes, activity and blood pressure.",
+  "fr": "La base, ce sont les exports Glooko avec les données de YpsoPump, CamAPS FX et Dexcom G7. S’y ajoutent des saisies personnelles : humeur, notes, activité et tension artérielle.",
+  "uk": "Основа — експорти Glooko з даними YpsoPump, CamAPS FX і Dexcom G7. До них додаються власні записи: настрій, нотатки, рух і артеріальний тиск."
+ },
+ "teams.056": {
+  "de": "Übersicht",
+  "en": "Overview",
+  "fr": "Vue d’ensemble",
+  "uk": "Огляд"
+ },
+ "teams.057": {
+  "de": "Zeit in den Bereichen, wahlweise nach Konsens oder persönlichem Zielbereich, und Glukoseprofil (AGP).",
+  "en": "Time in ranges, based on consensus or a personal target range, and glucose profile (AGP).",
+  "fr": "Temps dans les plages, selon le consensus ou une plage cible personnelle, et profil glycémique (AGP).",
+  "uk": "Час у діапазонах — за консенсусом або за персональним цільовим діапазоном — і профіль глюкози (AGP)."
+ },
+ "teams.058": {
+  "de": "Tagebuch",
+  "en": "Diary",
+  "fr": "Journal",
+  "uk": "Щоденник"
+ },
+ "teams.059": {
+  "de": "Tagesverlauf mit Glukose, Bolus, Basal, Kohlenhydraten, Bewegung und eigenen Einträgen.",
+  "en": "Daily curve with glucose, bolus, basal, carbohydrates, activity and personal entries.",
+  "fr": "Courbe de la journée avec glucose, bolus, basal, glucides, activité et saisies personnelles.",
+  "uk": "Графік дня з глюкозою, болюсом, базалом, вуглеводами, рухом і власними записами."
+ },
+ "teams.060": {
+  "de": "Muster · Klinik",
+  "en": "Patterns · Clinical",
+  "fr": "Schémas · Clinique",
+  "uk": "Закономірності · Клініка"
+ },
+ "teams.061": {
+  "de": "Kennzahlen, Ereignisse, Hypo-Analyse, Nacht und Tagesprofile.",
+  "en": "Key metrics, events, hypo analysis, nights and daily profiles.",
+  "fr": "Indicateurs, événements, analyse des hypoglycémies, nuits et profils journaliers.",
+  "uk": "Ключові показники, події, аналіз гіпоглікемій, ніч і добові профілі."
+ },
+ "teams.062": {
+  "de": "Muster · Technik",
+  "en": "Patterns · Technical",
+  "fr": "Schémas · Technique",
+  "uk": "Закономірності · Техніка"
+ },
+ "teams.063": {
+  "de": "Auswertung des Auto-Modus. Die Ereignisse sind aus Basal und Glukose abgeleitet und stehen so nicht im Export.",
+  "en": "Auto mode analysis. The events are derived from basal and glucose and do not appear as such in the export.",
+  "fr": "Analyse du mode Auto. Les événements sont déduits du basal et du glucose et ne figurent pas tels quels dans l’export.",
+  "uk": "Аналіз автоматичного режиму. Події виведено з базалу та глюкози, в експорті їх у такому вигляді немає."
+ },
+ "teams.064": {
+  "de": "Methodik",
+  "en": "Methodology",
+  "fr": "Méthodologie",
+  "uk": "Методика"
+ },
+ "teams.065": {
+  "de": "So rechnet Glycodex.",
+  "en": "How Glycodex calculates.",
+  "fr": "Comment Glycodex calcule.",
+  "uk": "Як рахує Glycodex."
+ },
+ "teams.066": {
+  "de": "Die Kennzahlen habe ich gegen eine unabhängige Referenzrechnung geprüft.",
+  "en": "I checked the key metrics against an independent reference calculation.",
+  "fr": "J’ai vérifié les indicateurs à l’aide d’un calcul de référence indépendant.",
+  "uk": "Ключові показники я перевірила за незалежним контрольним розрахунком."
+ },
+ "teams.067": {
+  "de": "Grundlage",
+  "en": "Basis",
+  "fr": "Base",
+  "uk": "Основа"
+ },
+ "teams.068": {
+  "de": "Internationaler Konsens zur Zeit im Zielbereich (Battelino et al., Diabetes Care 2019) und Konsens zu CGM-Kennzahlen (Battelino et al., Lancet Diabetes Endocrinol 2023)",
+  "en": "International consensus on time in range (Battelino et al., Diabetes Care 2019) and consensus on CGM metrics (Battelino et al., Lancet Diabetes Endocrinol 2023)",
+  "fr": "Consensus international sur le temps dans la cible (Battelino et al., Diabetes Care 2019) et consensus sur les indicateurs CGM (Battelino et al., Lancet Diabetes Endocrinol 2023)",
+  "uk": "Міжнародний консенсус щодо часу в цільовому діапазоні (Battelino et al., Diabetes Care 2019) і консенсус щодо показників CGM (Battelino et al., Lancet Diabetes Endocrinol 2023)"
+ },
+ "teams.069": {
+  "de": "Datenbasis",
+  "en": "Data requirements",
+  "fr": "Données requises",
+  "uk": "Обсяг даних"
+ },
+ "teams.070": {
+  "de": "Mindestens 14 Tage und 70 % Sensorzeit. Sonst weist die App darauf hin.",
+  "en": "At least 14 days and 70 % sensor time. Otherwise the app points this out.",
+  "fr": "Au moins 14 jours et 70 % de temps capteur. Sinon, l’application le signale.",
+  "uk": "Щонайменше 14 днів і 70 % часу роботи сенсора. Інакше застосунок про це попереджає."
+ },
+ "teams.071": {
+  "de": "Ereignisse",
+  "en": "Events",
+  "fr": "Événements",
+  "uk": "Події"
+ },
+ "teams.072": {
+  "de": "Beginn und Ende nach 15 Minuten. Verlängerte Hypoglykämie über 120 Minuten. Verlängerte Hyperglykämie bei 90 von 120 Minuten über 13,9 mmol/L.",
+  "en": "Start and end after 15 minutes. Extended hypoglycaemia over 120 minutes. Extended hyperglycaemia at 90 out of 120 minutes above 13.9 mmol/L.",
+  "fr": "Début et fin après 15 minutes. Hypoglycémie prolongée au-delà de 120 minutes. Hyperglycémie prolongée pour 90 minutes sur 120 au-dessus de 13,9 mmol/L.",
+  "uk": "Початок і кінець через 15 хвилин. Тривала гіпоглікемія понад 120 хвилин. Тривала гіперглікемія — 90 зі 120 хвилин понад 13,9 ммоль/л."
+ },
+ "teams.073": {
+  "de": "Abgeleitete Werte",
+  "en": "Derived values",
+  "fr": "Valeurs dérivées",
+  "uk": "Похідні значення"
+ },
+ "teams.074": {
+  "de": "GMI nach Bergenstal et al. 2018, GRI nach Klonoff et al. 2023",
+  "en": "GMI according to Bergenstal et al. 2018, GRI according to Klonoff et al. 2023",
+  "fr": "GMI selon Bergenstal et al. 2018, GRI selon Klonoff et al. 2023",
+  "uk": "GMI за Bergenstal et al. 2018, GRI за Klonoff et al. 2023"
+ },
+ "teams.075": {
+  "de": "Datenbesonderheiten",
+  "en": "Data specifics",
+  "fr": "Particularités des données",
+  "uk": "Особливості даних"
+ },
+ "teams.076": {
+  "de": "Werte über dem Messbereich zählen als „sehr hoch“. Bei doppelter Aufzeichnung gilt der Wert aus CamAPS.",
+  "en": "Readings above the measuring range count as “very high”. If a value is recorded twice, the CamAPS value applies.",
+  "fr": "Les valeurs au-dessus de la plage de mesure comptent comme « très élevées ». En cas de double enregistrement, la valeur de CamAPS s’applique.",
+  "uk": "Значення понад межу вимірювання враховуються як «дуже високі». У разі подвійного запису діє значення з CamAPS."
+ },
+ "teams.077": {
+  "de": "Zielbereich",
+  "en": "Target range",
+  "fr": "Plage cible",
+  "uk": "Цільовий діапазон"
+ },
+ "teams.078": {
+  "de": "Konsens (3,9 bis 10,0 mmol/L) oder ein frei einstellbarer persönlicher Zielbereich. Im Report bleibt der Konsens der Standard.",
+  "en": "Consensus (3.9 to 10.0 mmol/L) or a freely adjustable personal target range. In the report, the consensus remains the default.",
+  "fr": "Consensus (3,9 à 10,0 mmol/L) ou une plage cible personnelle librement réglable. Dans le rapport, le consensus reste la référence.",
+  "uk": "Консенсус (від 3,9 до 10,0 ммоль/л) або персональний цільовий діапазон, який можна вільно налаштувати. У звіті стандартом лишається консенсус."
+ },
+ "teams.079": {
+  "de": "Für den Termin",
+  "en": "For the appointment",
+  "fr": "Pour le rendez-vous",
+  "uk": "Для прийому"
+ },
+ "teams.080": {
+  "de": "Ansehen statt Zettel.",
+  "en": "Look instead of paperwork.",
+  "fr": "Consulter plutôt que paperasser.",
+  "uk": "Дивитися, а не гортати папери."
+ },
+ "teams.081": {
+  "de": "Der Report als PDF",
+  "en": "The report as a PDF",
+  "fr": "Le rapport en PDF",
+  "uk": "Звіт у PDF"
+ },
+ "teams.082": {
+  "de": "Für Termine erstellt Glycodex einen Report, der die wichtigsten Seiten auf einen Blick zusammenfasst.",
+  "en": "For appointments, Glycodex creates a report that sums up the most important pages at a glance.",
+  "fr": "Pour les rendez-vous, Glycodex crée un rapport qui résume d’un coup d’œil les pages les plus importantes.",
+  "uk": "Для прийомів Glycodex створює звіт, що підсумовує найважливіші сторінки з першого погляду."
+ },
+ "teams.083": {
+  "de": "Kennzahlen nach Konsens",
+  "en": "Key metrics based on consensus",
+  "fr": "Indicateurs selon le consensus",
+  "uk": "Ключові показники за консенсусом"
+ },
+ "teams.084": {
+  "de": "Glukoseprofil und Tageszeiten",
+  "en": "Glucose profile and times of day",
+  "fr": "Profil glycémique et moments de la journée",
+  "uk": "Профіль глюкози й час доби"
+ },
+ "teams.085": {
+  "de": "Fragen an das Diabetes-Team",
+  "en": "Questions for the diabetes care team",
+  "fr": "Questions pour l’équipe soignante",
+  "uk": "Запитання до лікувальної команди"
+ },
+ "teams.086": {
+  "de": "Tagesprofile",
+  "en": "Daily profiles",
+  "fr": "Profils journaliers",
+  "uk": "Добові профілі"
+ },
+ "teams.087": {
+  "de": "Auswertung des Auto-Modus",
+  "en": "Auto mode analysis",
+  "fr": "Analyse du mode Auto",
+  "uk": "Аналіз автоматичного режиму"
+ },
+ "teams.088": {
+  "de": "Lesezugang",
+  "en": "Read-only access",
+  "fr": "Accès en lecture",
+  "uk": "Доступ для перегляду"
+ },
+ "teams.089": {
+  "de": "Eigener Zugang mit Passwort. Nur ansehen, keine Änderungen möglich.",
+  "en": "Your own login with a password. View only, no changes possible.",
+  "fr": "Identifiant personnel avec mot de passe. Consultation uniquement, aucune modification possible.",
+  "uk": "Власний обліковий запис із паролем. Лише перегляд, жодних змін."
+ },
+ "teams.090": {
+  "de": "Einmal-Link",
+  "en": "One-time link",
+  "fr": "Lien à usage unique",
+  "uk": "Одноразове посилання"
+ },
+ "teams.091": {
+  "de": "Für einen einzelnen Termin. Der Link funktioniert genau einmal und gibt danach für einige Stunden Zugriff.",
+  "en": "For a single appointment. The link works exactly once and then gives access for a few hours.",
+  "fr": "Pour un seul rendez-vous. Le lien fonctionne une seule fois et donne ensuite accès pendant quelques heures.",
+  "uk": "Для одного прийому. Посилання спрацьовує лише один раз і потім дає доступ на кілька годин."
+ },
+ "teams.092": {
+  "de": "Die Daten liegen verschlüsselt auf meinem eigenen Server. Wer Zugang hat, entscheide ich.",
+  "en": "The data is stored encrypted on my own server. I decide who has access.",
+  "fr": "Les données sont stockées chiffrées sur mon propre serveur. Je décide qui y a accès.",
+  "uk": "Дані зберігаються зашифрованими на моєму власному сервері. Хто має доступ, вирішую я."
+ },
+ "teams.093": {
+  "de": "Grenzen",
+  "en": "Limits",
+  "fr": "Limites",
+  "uk": "Межі"
+ },
+ "teams.094": {
+  "de": "Was Glycodex nicht ist.",
+  "en": "What Glycodex is not.",
+  "fr": "Ce que Glycodex n’est pas.",
+  "uk": "Чим Glycodex не є."
+ },
+ "teams.095": {
+  "de": "Kein Medizinprodukt und kein Ersatz für die Beurteilung durch das Diabetes-Team",
+  "en": "Not a medical device and no substitute for the assessment by the diabetes care team",
+  "fr": "Ni un dispositif médical ni un substitut à l’évaluation par l’équipe soignante",
+  "uk": "Не медичний виріб і не заміна оцінки лікувальною командою"
+ },
+ "teams.096": {
+  "de": "Abhängig vom manuellen Glooko-Export, keine Echtzeitdaten",
+  "en": "Depends on the manual Glooko export, no real-time data",
+  "fr": "Dépend de l’export manuel Glooko, pas de données en temps réel",
+  "uk": "Залежить від ручного експорту Glooko, без даних у реальному часі"
+ },
+ "teams.097": {
+  "de": "Die Auswertung des Auto-Modus ist eine abgeleitete Beobachtung, keine Angabe der Herstellerfirma",
+  "en": "The auto mode analysis is a derived observation, not information from the manufacturer",
+  "fr": "L’analyse du mode Auto est une observation déduite, pas une information du fabricant",
+  "uk": "Аналіз автоматичного режиму — це виведене спостереження, а не дані виробника"
+ },
+ "teams.098": {
+  "de": "Kontakt",
+  "en": "Contact",
+  "fr": "Contact",
+  "uk": "Контакт"
+ },
+ "teams.099": {
+  "de": "Rückmeldungen aus fachlicher Sicht nehme ich sehr gerne auf.",
+  "en": "I very much welcome feedback from a professional perspective.",
+  "fr": "Les retours d’un point de vue professionnel sont les bienvenus.",
+  "uk": "Я дуже вдячна за відгуки з фахової точки зору."
+ },
+ "teams.100": {
+  "de": "Die Kurzinformation für Diabetes-Teams schicke ich dir gern zu. Auf Wunsch zeige ich Glycodex auch in einer Live-Demo mit Testdaten.",
+  "en": "I am happy to send you the information sheet for diabetes care teams. On request, I can also show Glycodex in a live demo with test data.",
+  "fr": "Je vous envoie volontiers la fiche d’information pour les équipes soignantes. Sur demande, je présente aussi Glycodex lors d’une démonstration en direct avec des données de test.",
+  "uk": "Я охоче надішлю вам довідку для лікувальних команд. За бажанням покажу Glycodex у живій демонстрації з тестовими даними."
+ },
+ "teams.101": {
+  "de": "Kurzinformation anfragen",
+  "en": "Request information sheet",
+  "fr": "Demander la fiche d’information",
+  "uk": "Запросити довідку"
+ },
+ "teams.102": {
+  "de": "Telefonnummer anzeigen",
+  "en": "Show phone number",
+  "fr": "Afficher le numéro de téléphone",
+  "uk": "Показати номер телефону"
+ },
+ "teams.103": {
+  "de": "Gleich öffnet sich dein E-Mail-Programm",
+  "en": "Your email program is about to open",
+  "fr": "Votre messagerie va s’ouvrir",
+  "uk": "Зараз відкриється ваша поштова програма"
+ },
+ "teams.104": {
+  "de": "{\"#text\": \"Die Nachricht an lina.schroeder@autarkflow.de ist mit dem Betreff „{{mailSubject}}“ vorbereitet. Kein E-Mail-Programm eingerichtet? Dann schreib einfach direkt an diese Adresse.\"}",
+  "en": "{\"#text\": \"The message to lina.schroeder@autarkflow.de is ready with the subject “{{mailSubject}}”. No email program set up? Then simply write directly to this address.\"}",
+  "fr": "{\"#text\": \"Le message à lina.schroeder@autarkflow.de est prêt avec l’objet « {{mailSubject}} ». Pas de messagerie configurée ? Écrivez simplement directement à cette adresse.\"}",
+  "uk": "{\"#text\": \"Повідомлення на lina.schroeder@autarkflow.de підготовлено з темою «{{mailSubject}}». Поштову програму не налаштовано? Тоді просто напишіть напряму на цю адресу.\"}"
+ },
+ "teams.105": {
+  "de": "Die Nachricht an lina.schroeder@autarkflow.de ist mit dem Betreff „“ vorbereitet. Kein E-Mail-Programm eingerichtet? Dann schreib einfach direkt an diese Adresse.",
+  "en": "The message to lina.schroeder@autarkflow.de is ready with the subject “”. No email program set up? Then simply write directly to this address.",
+  "fr": "Le message à lina.schroeder@autarkflow.de est prêt avec l’objet «  ». Pas de messagerie configurée ? Écrivez simplement directement à cette adresse.",
+  "uk": "Повідомлення на lina.schroeder@autarkflow.de підготовлено з темою «». Поштову програму не налаштовано? Тоді просто напишіть напряму на цю адресу."
+ },
+ "teams.106": {
+  "de": "Bitte schick mir keine Gesundheitsdaten wie Glukosewerte oder Befunde.",
+  "en": "Please do not send me any health data such as glucose readings or medical findings.",
+  "fr": "Merci de ne pas m’envoyer de données de santé comme des glycémies ou des résultats d’examens.",
+  "uk": "Будь ласка, не надсилайте мені медичні дані, як-от значення глюкози чи результати обстежень."
+ },
+ "teams.107": {
+  "de": "E-Mail schreiben",
+  "en": "Write an email",
+  "fr": "Écrire un e-mail",
+  "uk": "Написати листа"
+ },
+ "teams.108": {
+  "de": "Erst einmal weiter informieren",
+  "en": "Keep reading for now",
+  "fr": "Continuer à m’informer",
+  "uk": "Спершу дізнатися більше"
+ },
+ "teams.109": {
+  "de": "/",
+  "en": "/en/",
+  "fr": "/fr/",
+  "uk": "/uk/"
+ },
+ "teams.110": {
+  "de": "Weitere Seiten",
+  "en": "More pages",
+  "fr": "Autres pages",
+  "uk": "Інші сторінки"
+ },
+ "teams.111": {
+  "de": "/",
+  "en": "/en/",
+  "fr": "/fr/",
+  "uk": "/uk/"
+ },
+ "teams.112": {
+  "de": "Startseite",
+  "en": "Home",
+  "fr": "Accueil",
+  "uk": "Головна"
+ },
+ "teams.113": {
+  "de": "/diabetes-teams/",
+  "en": "/en/diabetes-teams/",
+  "fr": "/fr/diabetes-teams/",
+  "uk": "/uk/diabetes-teams/"
+ },
+ "teams.114": {
+  "de": "Für Diabetes-Teams",
+  "en": "For diabetes care teams",
+  "fr": "Pour les équipes soignantes",
+  "uk": "Для лікувальних команд"
+ },
+ "teams.115": {
+  "de": "/partnerschaften/",
+  "en": "/en/partnerships/",
+  "fr": "/fr/partnerships/",
+  "uk": "/uk/partnerships/"
+ },
+ "teams.116": {
+  "de": "Für Partnerschaften",
+  "en": "Partnerships",
+  "fr": "Partenariats",
+  "uk": "Партнерство"
+ },
+ "teams.117": {
+  "de": "/impressum/",
+  "en": "/en/impressum/",
+  "fr": "/fr/impressum/",
+  "uk": "/uk/impressum/"
+ },
+ "teams.118": {
+  "de": "Impressum",
+  "en": "Legal notice",
+  "fr": "Mentions légales",
+  "uk": "Вихідні дані"
+ },
+ "teams.119": {
+  "de": "/datenschutz/",
+  "en": "/en/datenschutz/",
+  "fr": "/fr/datenschutz/",
+  "uk": "/uk/datenschutz/"
+ },
+ "teams.120": {
+  "de": "Datenschutz",
+  "en": "Privacy",
+  "fr": "Confidentialité",
+  "uk": "Конфіденційність"
+ },
+ "teams.121": {
+  "de": "Glycodex auf Instagram, öffnet in neuem Tab",
+  "en": "Glycodex on Instagram, opens in a new tab",
+  "fr": "Glycodex sur Instagram, s’ouvre dans un nouvel onglet",
+  "uk": "Glycodex в Instagram, відкривається в новій вкладці"
+ },
+ "teams.122": {
+  "de": "© 2026 Lina Schröder · Delitzsch",
+  "en": "© 2026 Lina Schröder · Delitzsch, Germany",
+  "fr": "© 2026 Lina Schröder · Delitzsch, Allemagne",
+  "uk": "© 2026 Lina Schröder · Delitzsch, Німеччина"
+ },
+ "teams.123": {
+  "de": "Glycodex beschreibt Daten und gibt keine Therapie- oder Dosisempfehlungen. Kein Medizinprodukt. Unabhängig von den genannten Unternehmen. Im Notfall: 112.",
+  "en": "Glycodex describes data and gives no therapy or dosing recommendations. Not a medical device. Independent of the companies mentioned. In an emergency: 112.",
+  "fr": "Glycodex décrit des données et ne donne aucune recommandation de traitement ni de dose. Pas un dispositif médical. Indépendant des entreprises citées. En cas d’urgence : 112.",
+  "uk": "Glycodex описує дані й не дає рекомендацій щодо терапії чи доз. Не медичний виріб. Незалежний від названих компаній. У невідкладному випадку: 112."
+ },
+ "teams.124": {
+  "de": "{\"mailSuffix\": \"\", \"askTop\": \"Kurzinformation\", \"askBottom\": \"Kurzinformation\"}",
+  "en": "{\"mailSuffix\": \" (EN)\", \"askTop\": \"Information sheet\", \"askBottom\": \"Information sheet\"}",
+  "fr": "{\"mailSuffix\": \" (FR)\", \"askTop\": \"Fiche d’information\", \"askBottom\": \"Fiche d’information\"}",
+  "uk": "{\"mailSuffix\": \" (UK)\", \"askTop\": \"Довідка\", \"askBottom\": \"Довідка\"}"
+ }
+}

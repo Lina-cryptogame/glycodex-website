@@ -1,3 +1,7 @@
 {
- "start": {"de": "index.html", "en": "en/index.html", "fr": "fr/index.html", "uk": "uk/index.html"}
+ "start": {"de": "index.html", "en": "en/index.html", "fr": "fr/index.html", "uk": "uk/index.html"},
+ "teams": {"de": "diabetes-teams/index.html", "en": "en/diabetes-teams/index.html", "fr": "fr/diabetes-teams/index.html", "uk": "uk/diabetes-teams/index.html"},
+ "partner": {"de": "partnerschaften/index.html", "en": "en/partnerships/index.html", "fr": "fr/partnerships/index.html", "uk": "uk/partnerships/index.html"},
+ "impressum": {"de": "impressum/index.html", "en": "en/impressum/index.html", "fr": "fr/impressum/index.html", "uk": "uk/impressum/index.html"},
+ "datenschutz": {"de": "datenschutz/index.html", "en": "en/datenschutz/index.html", "fr": "fr/datenschutz/index.html", "uk": "uk/datenschutz/index.html"}
 }

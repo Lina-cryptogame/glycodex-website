@@ -1,0 +1,356 @@
+{
+ "impressum.001": {
+  "de": "de",
+  "en": "en",
+  "fr": "fr",
+  "uk": "uk"
+ },
+ "impressum.002": {
+  "de": "Impressum – Glycodex",
+  "en": "Legal notice – Glycodex",
+  "fr": "Mentions légales – Glycodex",
+  "uk": "Вихідні дані – Glycodex"
+ },
+ "impressum.003": {
+  "de": "Impressum von Glycodex.",
+  "en": "Legal notice of Glycodex.",
+  "fr": "Mentions légales de Glycodex.",
+  "uk": "Вихідні дані Glycodex."
+ },
+ "impressum.004": {
+  "de": "https://glycodex.de/impressum/",
+  "en": "https://glycodex.de/en/impressum/",
+  "fr": "https://glycodex.de/fr/impressum/",
+  "uk": "https://glycodex.de/uk/impressum/"
+ },
+ "impressum.005": {
+  "de": "Direkt zum Inhalt springen",
+  "en": "Skip to content",
+  "fr": "Aller au contenu",
+  "uk": "Перейти до вмісту"
+ },
+ "impressum.006": {
+  "de": "/",
+  "en": "/en/",
+  "fr": "/fr/",
+  "uk": "/uk/"
+ },
+ "impressum.007": {
+  "de": "Glycodex Startseite",
+  "en": "Glycodex home",
+  "fr": "Accueil Glycodex",
+  "uk": "Головна сторінка Glycodex"
+ },
+ "impressum.008": {
+  "de": "Hauptnavigation",
+  "en": "Main navigation",
+  "fr": "Navigation principale",
+  "uk": "Головна навігація"
+ },
+ "impressum.009": {
+  "de": "/#funktionen",
+  "en": "/en/#funktionen",
+  "fr": "/fr/#funktionen",
+  "uk": "/uk/#funktionen"
+ },
+ "impressum.010": {
+  "de": "Funktionen",
+  "en": "Features",
+  "fr": "Fonctions",
+  "uk": "Можливості"
+ },
+ "impressum.011": {
+  "de": "/#ablauf",
+  "en": "/en/#ablauf",
+  "fr": "/fr/#ablauf",
+  "uk": "/uk/#ablauf"
+ },
+ "impressum.012": {
+  "de": "So funktioniert's",
+  "en": "How it works",
+  "fr": "Comment ça marche",
+  "uk": "Як це працює"
+ },
+ "impressum.013": {
+  "de": "/diabetes-teams/",
+  "en": "/en/diabetes-teams/",
+  "fr": "/fr/diabetes-teams/",
+  "uk": "/uk/diabetes-teams/"
+ },
+ "impressum.014": {
+  "de": "Für Diabetes-Teams",
+  "en": "For diabetes care teams",
+  "fr": "Pour les équipes soignantes",
+  "uk": "Для лікувальних команд"
+ },
+ "impressum.015": {
+  "de": "/partnerschaften/",
+  "en": "/en/partnerships/",
+  "fr": "/fr/partnerships/",
+  "uk": "/uk/partnerships/"
+ },
+ "impressum.016": {
+  "de": "Für Partnerschaften",
+  "en": "Partnerships",
+  "fr": "Partenariats",
+  "uk": "Партнерство"
+ },
+ "impressum.017": {
+  "de": "Sprache wählen",
+  "en": "Choose language",
+  "fr": "Choisir la langue",
+  "uk": "Вибрати мову"
+ },
+ "impressum.018": {
+  "de": "DE",
+  "en": "EN",
+  "fr": "FR",
+  "uk": "УКР"
+ },
+ "impressum.019": {
+  "de": " aria-current=\"true\"",
+  "en": "",
+  "fr": "",
+  "uk": ""
+ },
+ "impressum.020": {
+  "de": "",
+  "en": " aria-current=\"true\"",
+  "fr": "",
+  "uk": ""
+ },
+ "impressum.021": {
+  "de": "",
+  "en": "",
+  "fr": " aria-current=\"true\"",
+  "uk": ""
+ },
+ "impressum.022": {
+  "de": "",
+  "en": "",
+  "fr": "",
+  "uk": " aria-current=\"true\""
+ },
+ "impressum.023": {
+  "de": "Farbschema wechseln",
+  "en": "Change colour scheme",
+  "fr": "Changer le thème de couleurs",
+  "uk": "Змінити колірну схему"
+ },
+ "impressum.024": {
+  "de": "Farbschema wechseln",
+  "en": "Change colour scheme",
+  "fr": "Changer le thème de couleurs",
+  "uk": "Змінити колірну схему"
+ },
+ "impressum.025": {
+  "de": "/#kontakt",
+  "en": "/en/#kontakt",
+  "fr": "/fr/#kontakt",
+  "uk": "/uk/#kontakt"
+ },
+ "impressum.026": {
+  "de": "Kontakt",
+  "en": "Contact",
+  "fr": "Contact",
+  "uk": "Контакт"
+ },
+ "impressum.027": {
+  "de": "Menü",
+  "en": "Menu",
+  "fr": "Menu",
+  "uk": "Меню"
+ },
+ "impressum.028": {
+  "de": "Menü",
+  "en": "Menu",
+  "fr": "Menu",
+  "uk": "Меню"
+ },
+ "impressum.029": {
+  "de": "/",
+  "en": "/en/",
+  "fr": "/fr/",
+  "uk": "/uk/"
+ },
+ "impressum.030": {
+  "de": "Startseite",
+  "en": "Home",
+  "fr": "Accueil",
+  "uk": "Головна"
+ },
+ "impressum.031": {
+  "de": "/#funktionen",
+  "en": "/en/#funktionen",
+  "fr": "/fr/#funktionen",
+  "uk": "/uk/#funktionen"
+ },
+ "impressum.032": {
+  "de": "Funktionen",
+  "en": "Features",
+  "fr": "Fonctions",
+  "uk": "Можливості"
+ },
+ "impressum.033": {
+  "de": "/#ablauf",
+  "en": "/en/#ablauf",
+  "fr": "/fr/#ablauf",
+  "uk": "/uk/#ablauf"
+ },
+ "impressum.034": {
+  "de": "So funktioniert's",
+  "en": "How it works",
+  "fr": "Comment ça marche",
+  "uk": "Як це працює"
+ },
+ "impressum.035": {
+  "de": "/diabetes-teams/",
+  "en": "/en/diabetes-teams/",
+  "fr": "/fr/diabetes-teams/",
+  "uk": "/uk/diabetes-teams/"
+ },
+ "impressum.036": {
+  "de": "Für Diabetes-Teams",
+  "en": "For diabetes care teams",
+  "fr": "Pour les équipes soignantes",
+  "uk": "Для лікувальних команд"
+ },
+ "impressum.037": {
+  "de": "/partnerschaften/",
+  "en": "/en/partnerships/",
+  "fr": "/fr/partnerships/",
+  "uk": "/uk/partnerships/"
+ },
+ "impressum.038": {
+  "de": "Für Partnerschaften",
+  "en": "Partnerships",
+  "fr": "Partenariats",
+  "uk": "Партнерство"
+ },
+ "impressum.039": {
+  "de": "/#kontakt",
+  "en": "/en/#kontakt",
+  "fr": "/fr/#kontakt",
+  "uk": "/uk/#kontakt"
+ },
+ "impressum.040": {
+  "de": "Kontakt",
+  "en": "Contact",
+  "fr": "Contact",
+  "uk": "Контакт"
+ },
+ "impressum.041": {
+  "de": "",
+  "en": " lang=\"de\"",
+  "fr": " lang=\"de\"",
+  "uk": " lang=\"de\""
+ },
+ "impressum.042": {
+  "de": "",
+  "en": "\n<div class=\"wrap\" style=\"padding-top: 32px\"><p class=\"lnote\" lang=\"en\">This page is only available in German. The German version is the legally binding one.</p></div>",
+  "fr": "\n<div class=\"wrap\" style=\"padding-top: 32px\"><p class=\"lnote\" lang=\"fr\">Cette page n’est disponible qu’en allemand. Seule la version allemande fait foi.</p></div>",
+  "uk": "\n<div class=\"wrap\" style=\"padding-top: 32px\"><p class=\"lnote\" lang=\"uk\">Ця сторінка доступна лише німецькою мовою. Юридично чинною є німецька версія.</p></div>"
+ },
+ "impressum.043": {
+  "de": "\n",
+  "en": "\n\n",
+  "fr": "\n\n",
+  "uk": "\n\n"
+ },
+ "impressum.044": {
+  "de": "/",
+  "en": "/en/",
+  "fr": "/fr/",
+  "uk": "/uk/"
+ },
+ "impressum.045": {
+  "de": "Weitere Seiten",
+  "en": "More pages",
+  "fr": "Autres pages",
+  "uk": "Інші сторінки"
+ },
+ "impressum.046": {
+  "de": "/",
+  "en": "/en/",
+  "fr": "/fr/",
+  "uk": "/uk/"
+ },
+ "impressum.047": {
+  "de": "Startseite",
+  "en": "Home",
+  "fr": "Accueil",
+  "uk": "Головна"
+ },
+ "impressum.048": {
+  "de": "/diabetes-teams/",
+  "en": "/en/diabetes-teams/",
+  "fr": "/fr/diabetes-teams/",
+  "uk": "/uk/diabetes-teams/"
+ },
+ "impressum.049": {
+  "de": "Für Diabetes-Teams",
+  "en": "For diabetes care teams",
+  "fr": "Pour les équipes soignantes",
+  "uk": "Для лікувальних команд"
+ },
+ "impressum.050": {
+  "de": "/partnerschaften/",
+  "en": "/en/partnerships/",
+  "fr": "/fr/partnerships/",
+  "uk": "/uk/partnerships/"
+ },
+ "impressum.051": {
+  "de": "Für Partnerschaften",
+  "en": "Partnerships",
+  "fr": "Partenariats",
+  "uk": "Партнерство"
+ },
+ "impressum.052": {
+  "de": "/impressum/",
+  "en": "/en/impressum/",
+  "fr": "/fr/impressum/",
+  "uk": "/uk/impressum/"
+ },
+ "impressum.053": {
+  "de": "Impressum",
+  "en": "Legal notice",
+  "fr": "Mentions légales",
+  "uk": "Вихідні дані"
+ },
+ "impressum.054": {
+  "de": "/datenschutz/",
+  "en": "/en/datenschutz/",
+  "fr": "/fr/datenschutz/",
+  "uk": "/uk/datenschutz/"
+ },
+ "impressum.055": {
+  "de": "Datenschutz",
+  "en": "Privacy",
+  "fr": "Confidentialité",
+  "uk": "Конфіденційність"
+ },
+ "impressum.056": {
+  "de": "Glycodex auf Instagram, öffnet in neuem Tab",
+  "en": "Glycodex on Instagram, opens in a new tab",
+  "fr": "Glycodex sur Instagram, s’ouvre dans un nouvel onglet",
+  "uk": "Glycodex в Instagram, відкривається в новій вкладці"
+ },
+ "impressum.057": {
+  "de": "© 2026 Lina Schröder · Delitzsch",
+  "en": "© 2026 Lina Schröder · Delitzsch, Germany",
+  "fr": "© 2026 Lina Schröder · Delitzsch, Allemagne",
+  "uk": "© 2026 Lina Schröder · Delitzsch, Німеччина"
+ },
+ "impressum.058": {
+  "de": "Glycodex beschreibt Daten und gibt keine Therapie- oder Dosisempfehlungen. Kein Medizinprodukt. Unabhängig von den genannten Unternehmen. Im Notfall: 112.",
+  "en": "Glycodex describes data and gives no therapy or dosing recommendations. Not a medical device. Independent of the companies mentioned. In an emergency: 112.",
+  "fr": "Glycodex décrit des données et ne donne aucune recommandation de traitement ni de dose. Pas un dispositif médical. Indépendant des entreprises citées. En cas d’urgence : 112.",
+  "uk": "Glycodex описує дані й не дає рекомендацій щодо терапії чи доз. Не медичний виріб. Незалежний від названих компаній. У невідкладному випадку: 112."
+ },
+ "impressum.059": {
+  "de": "{\"mailSuffix\": \"\"}",
+  "en": "{\"mailSuffix\": \" (EN)\"}",
+  "fr": "{\"mailSuffix\": \" (FR)\"}",
+  "uk": "{\"mailSuffix\": \" (UK)\"}"
+ }
+}
