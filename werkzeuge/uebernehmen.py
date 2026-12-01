@@ -23,6 +23,10 @@ LANGS = ["de", "en", "fr", "uk"]
 SEITEN = {
     # Seite: (Pfad je Sprache, CSS-Quelle, Seitenlogik)
     "start": ({"de": "index.html", "en": "en/index.html", "fr": "fr/index.html", "uk": "uk/index.html"}, "start.css", "start.js"),
+    "teams": ({l: ("" if l == "de" else l + "/") + "diabetes-teams/index.html" for l in LANGS}, "unterseite.css", "seite.js"),
+    "partner": ({"de": "partnerschaften/index.html", "en": "en/partnerships/index.html", "fr": "fr/partnerships/index.html", "uk": "uk/partnerships/index.html"}, "unterseite.css", "seite.js"),
+    "impressum": ({l: ("" if l == "de" else l + "/") + "impressum/index.html" for l in LANGS}, "recht.css", "seite.js"),
+    "datenschutz": ({l: ("" if l == "de" else l + "/") + "datenschutz/index.html" for l in LANGS}, "recht.css", "seite.js"),
 }
 HOLE = re.compile(r"\{\{\s*([^}]+?)\s*\}\}")
 
@@ -197,9 +201,33 @@ class Align:
         return True
 
     def kids(self, lists):
-        if not all(len(x) == len(lists[0]) for x in lists) or not all(self.same_shape(list(t)) for t in zip(*lists)):
+        if all(len(x) == len(lists[0]) for x in lists) and all(self.same_shape(list(t)) for t in zip(*lists)):
+            return "".join(self.node(list(t)) for t in zip(*lists))
+        return self.kids_diff(lists)
+
+    @staticmethod
+    def sig(n):
+        if isinstance(n, El):  # mit erstem Kind-Element, damit gleichartige Hüllen richtig zugeordnet werden
+            first = next((k for k in n.kids if isinstance(k, El)), None)
+            return n.tag + "." + (dict(n.attrs).get("class") or "") + (">" + first.tag + "." + (dict(first.attrs).get("class") or "") if first else "")
+        return "T" if isinstance(n, Text) and n.raw.strip() else "t"
+
+    def kids_diff(self, lists):
+        """Einzelne Blöcke fehlen in manchen Sprachen (z. B. Hinweis „nur auf Deutsch“): gleiche Teile weiter
+        einzeln zuordnen, abweichende Teile als eigenen Text. Geht nur, wenn en/fr/uk unter sich gleich gebaut sind."""
+        import difflib
+        sigs = [[self.sig(k) for k in x] for x in lists]
+        if any(sg != sigs[1] for sg in sigs[2:]):
             return None
-        return "".join(self.node(list(t)) for t in zip(*lists))
+        out = ""
+        for op, i1, i2, j1, j2 in difflib.SequenceMatcher(a=sigs[0], b=sigs[1], autojunk=False).get_opcodes():
+            if op == "equal":
+                for d in range(i2 - i1):
+                    out += self.node([lists[0][i1 + d]] + [x[j1 + d] for x in lists[1:]])
+            else:
+                vals = ["".join(html(k) for k in lists[0][i1:i2])] + ["".join(html(k) for k in x[j1:j2]) for x in lists[1:]]
+                out += vals[0] if len(set(vals)) == 1 else self.key(vals)
+        return out
 
     def attrs(self, els):
         keys = []
@@ -237,8 +265,10 @@ class Align:
             return "<%s%s/>" % (t, at)
         if a.tag in VOID:
             return "<%s%s>" % (a.tag, at)
+        mark = (self.n, dict(self.texts))
         body = self.kids([n.kids for n in nodes])
-        if body is None:  # Aufbau weicht ab: ganzer Inhalt als ein Text
+        if body is None:
+            self.n, self.texts = mark  # Versuch verwerfen, keine verwaisten Texte  # Aufbau weicht ab: ganzer Inhalt als ein Text
             vals = [inner(n) for n in nodes]
             body = vals[0] if len(set(vals)) == 1 else self.key(vals)
         return "<%s%s>%s</%s>" % (t, at, body, t)
@@ -246,7 +276,7 @@ class Align:
 
 def page_strings(js):
     sfx = re.search(r"mail\.subj \+ '([^']*)'", js)
-    asks = dict(re.findall(r"(askRueck|askProfil|askInfo): ask\('([^']*)'", js))
+    asks = dict(re.findall(r"(ask[A-Z][A-Za-z]*): ask\('([^']*)'", js))
     return {"mailSuffix": sfx.group(1) if sfx else "", **asks}
 
 

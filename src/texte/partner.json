@@ -1,0 +1,854 @@
+{
+ "partner.001": {
+  "de": "de",
+  "en": "en",
+  "fr": "fr",
+  "uk": "uk"
+ },
+ "partner.002": {
+  "de": "Glycodex für Partnerschaften",
+  "en": "Glycodex partnerships",
+  "fr": "Glycodex – Partenariats",
+  "uk": "Glycodex – Партнерство"
+ },
+ "partner.003": {
+  "de": "Diabetesdaten aus Sicht einer Patientin, mit funktionierendem Prototyp. Informationen für Unternehmen der Medizintechnik.",
+  "en": "Diabetes data from a patient's perspective, with a working prototype. Information for medical technology companies.",
+  "fr": "Les données du diabète vues par une patiente, avec un prototype fonctionnel. Informations pour les entreprises de technologies médicales.",
+  "uk": "Дані про діабет очима пацієнтки, з робочим прототипом. Інформація для компаній медичних технологій."
+ },
+ "partner.004": {
+  "de": "https://glycodex.de/partnerschaften/",
+  "en": "https://glycodex.de/en/partnerships/",
+  "fr": "https://glycodex.de/fr/partnerships/",
+  "uk": "https://glycodex.de/uk/partnerships/"
+ },
+ "partner.005": {
+  "de": "Direkt zum Inhalt springen",
+  "en": "Skip to content",
+  "fr": "Aller au contenu",
+  "uk": "Перейти до вмісту"
+ },
+ "partner.006": {
+  "de": "/",
+  "en": "/en/",
+  "fr": "/fr/",
+  "uk": "/uk/"
+ },
+ "partner.007": {
+  "de": "Glycodex Startseite",
+  "en": "Glycodex home",
+  "fr": "Accueil Glycodex",
+  "uk": "Головна сторінка Glycodex"
+ },
+ "partner.008": {
+  "de": "Hauptnavigation",
+  "en": "Main navigation",
+  "fr": "Navigation principale",
+  "uk": "Головна навігація"
+ },
+ "partner.009": {
+  "de": "/#funktionen",
+  "en": "/en/#funktionen",
+  "fr": "/fr/#funktionen",
+  "uk": "/uk/#funktionen"
+ },
+ "partner.010": {
+  "de": "Funktionen",
+  "en": "Features",
+  "fr": "Fonctions",
+  "uk": "Можливості"
+ },
+ "partner.011": {
+  "de": "/#ablauf",
+  "en": "/en/#ablauf",
+  "fr": "/fr/#ablauf",
+  "uk": "/uk/#ablauf"
+ },
+ "partner.012": {
+  "de": "So funktioniert's",
+  "en": "How it works",
+  "fr": "Comment ça marche",
+  "uk": "Як це працює"
+ },
+ "partner.013": {
+  "de": "/diabetes-teams/",
+  "en": "/en/diabetes-teams/",
+  "fr": "/fr/diabetes-teams/",
+  "uk": "/uk/diabetes-teams/"
+ },
+ "partner.014": {
+  "de": "Für Diabetes-Teams",
+  "en": "For diabetes care teams",
+  "fr": "Pour les équipes soignantes",
+  "uk": "Для лікувальних команд"
+ },
+ "partner.015": {
+  "de": "/partnerschaften/",
+  "en": "/en/partnerships/",
+  "fr": "/fr/partnerships/",
+  "uk": "/uk/partnerships/"
+ },
+ "partner.016": {
+  "de": "Für Partnerschaften",
+  "en": "Partnerships",
+  "fr": "Partenariats",
+  "uk": "Партнерство"
+ },
+ "partner.017": {
+  "de": "Sprache wählen",
+  "en": "Choose language",
+  "fr": "Choisir la langue",
+  "uk": "Вибрати мову"
+ },
+ "partner.018": {
+  "de": "DE",
+  "en": "EN",
+  "fr": "FR",
+  "uk": "УКР"
+ },
+ "partner.019": {
+  "de": " aria-current=\"true\"",
+  "en": "",
+  "fr": "",
+  "uk": ""
+ },
+ "partner.020": {
+  "de": "",
+  "en": " aria-current=\"true\"",
+  "fr": "",
+  "uk": ""
+ },
+ "partner.021": {
+  "de": "",
+  "en": "",
+  "fr": " aria-current=\"true\"",
+  "uk": ""
+ },
+ "partner.022": {
+  "de": "",
+  "en": "",
+  "fr": "",
+  "uk": " aria-current=\"true\""
+ },
+ "partner.023": {
+  "de": "Farbschema wechseln",
+  "en": "Change colour scheme",
+  "fr": "Changer le thème de couleurs",
+  "uk": "Змінити колірну схему"
+ },
+ "partner.024": {
+  "de": "Farbschema wechseln",
+  "en": "Change colour scheme",
+  "fr": "Changer le thème de couleurs",
+  "uk": "Змінити колірну схему"
+ },
+ "partner.025": {
+  "de": "Kontakt",
+  "en": "Contact",
+  "fr": "Contact",
+  "uk": "Контакт"
+ },
+ "partner.026": {
+  "de": "Menü",
+  "en": "Menu",
+  "fr": "Menu",
+  "uk": "Меню"
+ },
+ "partner.027": {
+  "de": "Menü",
+  "en": "Menu",
+  "fr": "Menu",
+  "uk": "Меню"
+ },
+ "partner.028": {
+  "de": "/",
+  "en": "/en/",
+  "fr": "/fr/",
+  "uk": "/uk/"
+ },
+ "partner.029": {
+  "de": "Startseite",
+  "en": "Home",
+  "fr": "Accueil",
+  "uk": "Головна"
+ },
+ "partner.030": {
+  "de": "/#funktionen",
+  "en": "/en/#funktionen",
+  "fr": "/fr/#funktionen",
+  "uk": "/uk/#funktionen"
+ },
+ "partner.031": {
+  "de": "Funktionen",
+  "en": "Features",
+  "fr": "Fonctions",
+  "uk": "Можливості"
+ },
+ "partner.032": {
+  "de": "/#ablauf",
+  "en": "/en/#ablauf",
+  "fr": "/fr/#ablauf",
+  "uk": "/uk/#ablauf"
+ },
+ "partner.033": {
+  "de": "So funktioniert's",
+  "en": "How it works",
+  "fr": "Comment ça marche",
+  "uk": "Як це працює"
+ },
+ "partner.034": {
+  "de": "/diabetes-teams/",
+  "en": "/en/diabetes-teams/",
+  "fr": "/fr/diabetes-teams/",
+  "uk": "/uk/diabetes-teams/"
+ },
+ "partner.035": {
+  "de": "Für Diabetes-Teams",
+  "en": "For diabetes care teams",
+  "fr": "Pour les équipes soignantes",
+  "uk": "Для лікувальних команд"
+ },
+ "partner.036": {
+  "de": "/partnerschaften/",
+  "en": "/en/partnerships/",
+  "fr": "/fr/partnerships/",
+  "uk": "/uk/partnerships/"
+ },
+ "partner.037": {
+  "de": "Für Partnerschaften",
+  "en": "Partnerships",
+  "fr": "Partenariats",
+  "uk": "Партнерство"
+ },
+ "partner.038": {
+  "de": "Kontakt",
+  "en": "Contact",
+  "fr": "Contact",
+  "uk": "Контакт"
+ },
+ "partner.039": {
+  "de": "Für Unternehmen der Medizintechnik",
+  "en": "For medical technology companies",
+  "fr": "Pour les entreprises de technologies médicales",
+  "uk": "Для компаній медичних технологій"
+ },
+ "partner.040": {
+  "de": "Diabetesdaten aus Sicht einer Patientin. Mit funktionierendem Prototyp.",
+  "en": "Diabetes data from a patient's perspective. With a working prototype.",
+  "fr": "Les données du diabète vues par une patiente. Avec un prototype fonctionnel.",
+  "uk": "Дані про діабет очима пацієнтки. З робочим прототипом."
+ },
+ "partner.041": {
+  "de": "Glycodex liest die Exporte aus Glooko ein und macht aus Pumpen- und Sensordaten eine ruhige, verständliche Übersicht. Ich nutze die App jeden Tag. Damit sie vielen helfen kann, suche ich Partnerschaften.",
+  "en": "Glycodex reads the exports from Glooko and turns pump and sensor data into a calm, clear overview. I use the app every day. So that it can help many people, I am looking for partnerships.",
+  "fr": "Glycodex lit les exports Glooko et transforme les données de la pompe et du capteur en une vue d’ensemble apaisée et claire. J’utilise l’application chaque jour. Pour qu’elle puisse aider beaucoup de monde, je cherche des partenariats.",
+  "uk": "Glycodex зчитує експорти Glooko й перетворює дані помпи та сенсора на спокійний, зрозумілий огляд. Я користуюся застосунком щодня. Щоб він міг допомогти багатьом, я шукаю партнерства."
+ },
+ "partner.042": {
+  "de": "Kurzprofil anfragen",
+  "en": "Request short profile",
+  "fr": "Demander le profil synthétique",
+  "uk": "Запросити короткий профіль"
+ },
+ "partner.043": {
+  "de": "Was ich suche",
+  "en": "What I am looking for",
+  "fr": "Ce que je recherche",
+  "uk": "Що я шукаю"
+ },
+ "partner.044": {
+  "de": "Gleich öffnet sich dein E-Mail-Programm",
+  "en": "Your email program is about to open",
+  "fr": "Votre messagerie va s’ouvrir",
+  "uk": "Зараз відкриється ваша поштова програма"
+ },
+ "partner.045": {
+  "de": "{\"#text\": \"Die Nachricht an lina.schroeder@autarkflow.de ist mit dem Betreff „{{mailSubject}}“ vorbereitet. Kein E-Mail-Programm eingerichtet? Dann schreib einfach direkt an diese Adresse.\"}",
+  "en": "{\"#text\": \"The message to lina.schroeder@autarkflow.de is ready with the subject “{{mailSubject}}”. No email program set up? Then simply write directly to this address.\"}",
+  "fr": "{\"#text\": \"Le message à lina.schroeder@autarkflow.de est prêt avec l’objet « {{mailSubject}} ». Pas de messagerie configurée ? Écrivez simplement directement à cette adresse.\"}",
+  "uk": "{\"#text\": \"Повідомлення на lina.schroeder@autarkflow.de підготовлено з темою «{{mailSubject}}». Поштову програму не налаштовано? Тоді просто напишіть напряму на цю адресу.\"}"
+ },
+ "partner.046": {
+  "de": "Die Nachricht an lina.schroeder@autarkflow.de ist mit dem Betreff „“ vorbereitet. Kein E-Mail-Programm eingerichtet? Dann schreib einfach direkt an diese Adresse.",
+  "en": "The message to lina.schroeder@autarkflow.de is ready with the subject “”. No email program set up? Then simply write directly to this address.",
+  "fr": "Le message à lina.schroeder@autarkflow.de est prêt avec l’objet «  ». Pas de messagerie configurée ? Écrivez simplement directement à cette adresse.",
+  "uk": "Повідомлення на lina.schroeder@autarkflow.de підготовлено з темою «». Поштову програму не налаштовано? Тоді просто напишіть напряму на цю адресу."
+ },
+ "partner.047": {
+  "de": "Bitte schick mir keine Gesundheitsdaten wie Glukosewerte oder Befunde.",
+  "en": "Please do not send me any health data such as glucose readings or medical findings.",
+  "fr": "Merci de ne pas m’envoyer de données de santé comme des glycémies ou des résultats d’examens.",
+  "uk": "Будь ласка, не надсилайте мені медичні дані, як-от значення глюкози чи результати обстежень."
+ },
+ "partner.048": {
+  "de": "E-Mail schreiben",
+  "en": "Write an email",
+  "fr": "Écrire un e-mail",
+  "uk": "Написати листа"
+ },
+ "partner.049": {
+  "de": "Erst einmal weiter informieren",
+  "en": "Keep reading for now",
+  "fr": "Continuer à m’informer",
+  "uk": "Спершу дізнатися більше"
+ },
+ "partner.050": {
+  "de": "Übersicht von Glycodex mit Zeit im Zielbereich",
+  "en": "Glycodex overview with time in range",
+  "fr": "Vue d’ensemble de Glycodex avec le temps dans la cible",
+  "uk": "Огляд Glycodex із часом у цільовому діапазоні"
+ },
+ "partner.051": {
+  "de": "Dextro mit Vorschlägen für Fragen",
+  "en": "Dextro with suggested questions",
+  "fr": "Dextro avec des suggestions de questions",
+  "uk": "Dextro із запропонованими запитаннями"
+ },
+ "partner.052": {
+  "de": "Ausgangslage",
+  "en": "Starting point",
+  "fr": "Point de départ",
+  "uk": "Вихідна ситуація"
+ },
+ "partner.053": {
+  "de": "288 Werte am Tag. Gezeigt, aber kaum erklärt.",
+  "en": "288 readings a day. Shown, but hardly explained.",
+  "fr": "288 valeurs par jour. Affichées, mais à peine expliquées.",
+  "uk": "288 значень на день. Показано, але майже не пояснено."
+ },
+ "partner.054": {
+  "de": "Viele Daten, wenig Verständnis",
+  "en": "Lots of data, little understanding",
+  "fr": "Beaucoup de données, peu de compréhension",
+  "uk": "Багато даних, мало розуміння"
+ },
+ "partner.055": {
+  "de": "Die vorhandenen Portale zeigen die Werte, erklären sie aber kaum aus Sicht der Menschen, die damit leben.",
+  "en": "Existing portals show the numbers but hardly explain them from the perspective of the people who live with them.",
+  "fr": "Les portails existants affichent les valeurs, mais les expliquent à peine du point de vue des personnes qui vivent avec.",
+  "uk": "Наявні портали показують значення, але майже не пояснюють їх з погляду людей, які з цим живуть."
+ },
+ "partner.056": {
+  "de": "Der Closed Loop bleibt unsichtbar",
+  "en": "The closed loop stays invisible",
+  "fr": "La boucle fermée reste invisible",
+  "uk": "Замкнений цикл лишається невидимим"
+ },
+ "partner.057": {
+  "de": "Wann und wie der Algorithmus eingreift, ist im Alltag schwer nachzuvollziehen.",
+  "en": "When and how the algorithm steps in is hard to follow in everyday life.",
+  "fr": "Quand et comment l’algorithme intervient est difficile à suivre au quotidien.",
+  "uk": "Коли й як втручається алгоритм, у повсякденні важко простежити."
+ },
+ "partner.058": {
+  "de": "Befinden und Werte getrennt",
+  "en": "Wellbeing and data kept apart",
+  "fr": "Bien-être et valeurs séparés",
+  "uk": "Самопочуття і показники окремо"
+ },
+ "partner.059": {
+  "de": "In meiner Recherche fand ich keine App, die Stimmung, Notizen und Alltag so mit den gemessenen Werten verbindet.",
+  "en": "In my research I found no app that connects mood, notes and everyday life with the measured values in this way.",
+  "fr": "Lors de mes recherches, je n’ai trouvé aucune application qui relie ainsi l’humeur, les notes et le quotidien aux valeurs mesurées.",
+  "uk": "Під час дослідження я не знайшла застосунку, який так поєднує настрій, нотатки й повсякдення з виміряними значеннями."
+ },
+ "partner.060": {
+  "de": "Datenweg",
+  "en": "Data path",
+  "fr": "Circuit des données",
+  "uk": "Шлях даних"
+ },
+ "partner.061": {
+  "de": "Bei CamAPS laufen die Daten über Glooko. Für Privatpersonen gibt es dort keine öffentliche Schnittstelle, nur den manuellen Export.",
+  "en": "With CamAPS, the data runs through Glooko. There is no public interface for private individuals there, only the manual export.",
+  "fr": "Avec CamAPS, les données passent par Glooko. Il n’y existe pas d’interface publique pour les particuliers, seulement l’export manuel.",
+  "uk": "У CamAPS дані проходять через Glooko. Публічного інтерфейсу для приватних осіб там немає, лише ручний експорт."
+ },
+ "partner.062": {
+  "de": "Stand heute",
+  "en": "Status today",
+  "fr": "Où en est le projet",
+  "uk": "Стан на сьогодні"
+ },
+ "partner.063": {
+  "de": "Täglich genutzt",
+  "en": "Used daily",
+  "fr": "Utilisé chaque jour",
+  "uk": "Щоденне використання"
+ },
+ "partner.064": {
+  "de": "Ein Prototyp im echten Alltag.",
+  "en": "A prototype in real everyday life.",
+  "fr": "Un prototype dans la vraie vie.",
+  "uk": "Прототип у реальному повсякденні."
+ },
+ "partner.065": {
+  "de": "Technik",
+  "en": "Technology",
+  "fr": "Technique",
+  "uk": "Техніка"
+ },
+ "partner.066": {
+  "de": "Web-App auf eigenem Server, verschlüsselte Speicherung, Rollen, Lesezugänge und Einmal-Links",
+  "en": "Web app on a private server, encrypted storage, roles, read-only access and one-time links",
+  "fr": "Application web sur un serveur privé, stockage chiffré, rôles, accès en lecture et liens à usage unique",
+  "uk": "Вебзастосунок на власному сервері, зашифроване зберігання, ролі, доступ для перегляду й одноразові посилання"
+ },
+ "partner.067": {
+  "de": "Daten",
+  "en": "Data",
+  "fr": "Données",
+  "uk": "Дані"
+ },
+ "partner.068": {
+  "de": "Glooko-Export, manuell hochgeladen, dazu eigene Einträge",
+  "en": "Glooko export, uploaded manually, plus personal entries",
+  "fr": "Export Glooko importé manuellement, complété par des saisies personnelles",
+  "uk": "Експорт Glooko, завантажений вручну, плюс власні записи"
+ },
+ "partner.069": {
+  "de": "Geräte",
+  "en": "Devices",
+  "fr": "Appareils",
+  "uk": "Пристрої"
+ },
+ "partner.070": {
+  "de": "Getestet mit YpsoPump, CamAPS FX und Dexcom G7",
+  "en": "Tested with YpsoPump, CamAPS FX and Dexcom G7",
+  "fr": "Testé avec YpsoPump, CamAPS FX et Dexcom G7",
+  "uk": "Перевірено з YpsoPump, CamAPS FX і Dexcom G7"
+ },
+ "partner.071": {
+  "de": "Prüfung",
+  "en": "Testing",
+  "fr": "Vérification",
+  "uk": "Перевірка"
+ },
+ "partner.072": {
+  "de": "Kennzahlen gegen eine unabhängige Referenzrechnung geprüft. Safari noch nicht systematisch getestet.",
+  "en": "Key metrics checked against an independent reference calculation. Safari not yet systematically tested.",
+  "fr": "Indicateurs vérifiés à l’aide d’un calcul de référence indépendant. Safari pas encore testé de manière systématique.",
+  "uk": "Ключові показники перевірено за незалежним контрольним розрахунком. Safari ще не тестувався систематично."
+ },
+ "partner.073": {
+  "de": "Rechtlicher Status",
+  "en": "Legal status",
+  "fr": "Statut juridique",
+  "uk": "Правовий статус"
+ },
+ "partner.074": {
+  "de": "Kein Medizinprodukt, reine Eigennutzung",
+  "en": "Not a medical device, purely for personal use",
+  "fr": "Pas un dispositif médical, usage strictement personnel",
+  "uk": "Не медичний виріб, лише для власного користування"
+ },
+ "partner.075": {
+  "de": "/#funktionen",
+  "en": "/en/#funktionen",
+  "fr": "/fr/#funktionen",
+  "uk": "/uk/#funktionen"
+ },
+ "partner.076": {
+  "de": "Alle Funktionen auf der Startseite",
+  "en": "All features on the home page",
+  "fr": "Toutes les fonctions sur la page d’accueil",
+  "uk": "Усі можливості на головній сторінці"
+ },
+ "partner.077": {
+  "de": "Warum Partnerschaften",
+  "en": "Why partnerships",
+  "fr": "Pourquoi des partenariats",
+  "uk": "Чому партнерство"
+ },
+ "partner.078": {
+  "de": "Für viele braucht es mehr als eine Idee.",
+  "en": "Reaching many takes more than an idea.",
+  "fr": "Pour aider beaucoup de monde, il faut plus qu’une idée.",
+  "uk": "Щоб допомогти багатьом, потрібно більше, ніж ідея."
+ },
+ "partner.079": {
+  "de": "Würde ich Glycodex an andere weitergeben, wäre es sehr wahrscheinlich ein Medizinprodukt. Dafür braucht es ein Unternehmen mit Qualitätsmanagement, Zulassung und direktem Zugang zu den Gerätedaten.",
+  "en": "If I passed Glycodex on to others, it would very likely be a medical device. That requires a company with quality management, regulatory approval and direct access to the device data.",
+  "fr": "Si je diffusais Glycodex, il s’agirait très probablement d’un dispositif médical. Cela nécessite une entreprise disposant d’un système de management de la qualité, d’une certification et d’un accès direct aux données des appareils.",
+  "uk": "Якби я передала Glycodex іншим, він дуже ймовірно був би медичним виробом. Для цього потрібна компанія із системою управління якістю, сертифікацією та прямим доступом до даних пристроїв."
+ },
+ "partner.080": {
+  "de": "Was ich mitbringe",
+  "en": "What I bring",
+  "fr": "Ce que j’apporte",
+  "uk": "Що я пропоную"
+ },
+ "partner.081": {
+  "de": "Die Sicht von innen. Und die Arbeit dahinter.",
+  "en": "The inside view. And the work behind it.",
+  "fr": "Le regard de l’intérieur. Et le travail derrière.",
+  "uk": "Погляд зсередини. І робота за ним."
+ },
+ "partner.082": {
+  "de": "Patientinnensicht",
+  "en": "Patient's perspective",
+  "fr": "Le regard d’une patiente",
+  "uk": "Погляд пацієнтки"
+ },
+ "partner.083": {
+  "de": "Die Sicht einer Patientin mit Closed Loop, die ihre Daten verstehen will",
+  "en": "The view of a patient with a closed loop who wants to understand her data",
+  "fr": "Le regard d’une patiente en boucle fermée qui veut comprendre ses données",
+  "uk": "Погляд пацієнтки із замкненим циклом, яка хоче розуміти свої дані"
+ },
+ "partner.084": {
+  "de": "Durchdachtes Konzept",
+  "en": "Well-thought-out concept",
+  "fr": "Un concept réfléchi",
+  "uk": "Продумана концепція"
+ },
+ "partner.085": {
+  "de": "Mit Leitlinien, Markensystem und einer einheitlichen Sprache",
+  "en": "With principles, a brand system and a consistent voice",
+  "fr": "Avec des principes, un système de marque et un langage cohérent",
+  "uk": "З принципами, системою бренду та єдиною мовою"
+ },
+ "partner.086": {
+  "de": "Funktionierender Prototyp",
+  "en": "Working prototype",
+  "fr": "Un prototype fonctionnel",
+  "uk": "Робочий прототип"
+ },
+ "partner.087": {
+  "de": "Täglich genutzt und laufend weiterentwickelt",
+  "en": "Used daily and continuously developed",
+  "fr": "Utilisé chaque jour et développé en continu",
+  "uk": "Щодня у використанні й постійно розвивається"
+ },
+ "partner.088": {
+  "de": "KI-gestützte Umsetzung",
+  "en": "AI-assisted development",
+  "fr": "Réalisation assistée par IA",
+  "uk": "Реалізація за допомогою ШІ"
+ },
+ "partner.089": {
+  "de": "Erfahrung in Konzeption und Gestaltung, beruflich in einem angemeldeten Nebengewerbe",
+  "en": "Experience in concept and design, professionally through a registered side business",
+  "fr": "Expérience en conception et en design, à titre professionnel dans le cadre d’une activité indépendante déclarée",
+  "uk": "Досвід у концепції та дизайні, професійно — у зареєстрованій додатковій підприємницькій діяльності"
+ },
+ "partner.090": {
+  "de": "Nähe zur Community",
+  "en": "Close to the community",
+  "fr": "Proche de la communauté",
+  "uk": "Близькість до спільноти"
+ },
+ "partner.091": {
+  "de": "Der Plan, die Diabetes-Community auf Social Media zu erreichen",
+  "en": "The plan to reach the diabetes community on social media",
+  "fr": "Le projet d’aller à la rencontre de la communauté diabète sur les réseaux sociaux",
+  "uk": "План охопити спільноту людей із діабетом у соцмережах"
+ },
+ "partner.092": {
+  "de": "Dokumentiert",
+  "en": "Documented",
+  "fr": "Documenté",
+  "uk": "Задокументовано"
+ },
+ "partner.093": {
+  "de": "Das ausführliche Handbuch zur Entstehung sende ich auf Anfrage gern zu.",
+  "en": "I am happy to send the detailed handbook on how it was built on request.",
+  "fr": "J’envoie volontiers sur demande le manuel détaillé retraçant la création.",
+  "uk": "Детальний посібник про створення я охоче надішлю на запит."
+ },
+ "partner.094": {
+  "de": "Wie Glycodex entstanden ist",
+  "en": "How Glycodex came about",
+  "fr": "Comment Glycodex est né",
+  "uk": "Як з’явився Glycodex"
+ },
+ "partner.095": {
+  "de": "In Eigenregie, Schritt für Schritt.",
+  "en": "Self-directed, step by step.",
+  "fr": "En autonomie, pas à pas.",
+  "uk": "Самостійно, крок за кроком."
+ },
+ "partner.096": {
+  "de": "Umgesetzt mit Claude von Anthropic. Idee, Anforderungen, Gestaltung, Prüfung und Abnahme jeder Version lagen bei mir.",
+  "en": "Built with Claude by Anthropic. The idea, requirements, design, testing and sign-off of every version were my responsibility.",
+  "fr": "Réalisé avec Claude d’Anthropic. L’idée, les exigences, le design, les tests et la validation de chaque version relevaient de moi.",
+  "uk": "Реалізовано з Claude від Anthropic. Ідея, вимоги, дизайн, перевірка й приймання кожної версії були на мені."
+ },
+ "partner.097": {
+  "de": "Recherche vor dem Bau",
+  "en": "Research before building",
+  "fr": "Recherche avant la réalisation",
+  "uk": "Дослідження до розробки"
+ },
+ "partner.098": {
+  "de": "Schmerzpunkte von Menschen mit Diabetes, vorhandene Apps, Medizinprodukterecht, KI-Verordnung und Datenschutz",
+  "en": "Pain points of people with diabetes, existing apps, medical device law, the EU AI Act and data protection",
+  "fr": "Difficultés des personnes diabétiques, applications existantes, réglementation des dispositifs médicaux, règlement européen sur l’IA et protection des données",
+  "uk": "Проблеми людей із діабетом, наявні застосунки, законодавство про медичні вироби, Регламент ЄС про ШІ та захист даних"
+ },
+ "partner.099": {
+  "de": "Leitlinien festlegen",
+  "en": "Setting principles",
+  "fr": "Définir des principes",
+  "uk": "Визначити принципи"
+ },
+ "partner.100": {
+  "de": "Datenschutz zuerst, beschreiben statt bewerten, keine Dosisempfehlungen, ruhige Gestaltung",
+  "en": "Privacy first, describe instead of judge, no dosing recommendations, calm design",
+  "fr": "Protection des données d’abord, décrire plutôt que juger, aucune recommandation de dose, design apaisé",
+  "uk": "Насамперед захист даних, описувати, а не оцінювати, жодних рекомендацій щодо доз, спокійний дизайн"
+ },
+ "partner.101": {
+  "de": "Marke entwickeln",
+  "en": "Developing the brand",
+  "fr": "Développer la marque",
+  "uk": "Розробити бренд"
+ },
+ "partner.102": {
+  "de": "Name, Logo und ein eigenes Markensystem mit Farben, Schrift und Sprache",
+  "en": "Name, logo and a brand system with colours, typography and voice",
+  "fr": "Nom, logo et un système de marque propre avec couleurs, typographie et langage",
+  "uk": "Назва, логотип і власна система бренду з кольорами, шрифтом і мовою"
+ },
+ "partner.103": {
+  "de": "In kurzen Zyklen umsetzen",
+  "en": "Building in short cycles",
+  "fr": "Réaliser par cycles courts",
+  "uk": "Реалізовувати короткими циклами"
+ },
+ "partner.104": {
+  "de": "Notizen aus dem Alltag, Vorschläge und Rückfragen, Umsetzung, Prüfung, Freigabe",
+  "en": "Notes from everyday life, suggestions and questions, implementation, testing, approval",
+  "fr": "Notes du quotidien, propositions et questions, réalisation, vérification, validation",
+  "uk": "Нотатки з повсякдення, пропозиції й запитання, реалізація, перевірка, затвердження"
+ },
+ "partner.105": {
+  "de": "Sicher betreiben",
+  "en": "Running it securely",
+  "fr": "Exploiter en toute sécurité",
+  "uk": "Безпечна робота"
+ },
+ "partner.106": {
+  "de": "Eigener Server und eigene Domain, Anmeldung, Rollen, Einmal-Links und Verschlüsselung",
+  "en": "Private server and domain, sign-in, roles, one-time links and encryption",
+  "fr": "Serveur et domaine privés, connexion, rôles, liens à usage unique et chiffrement",
+  "uk": "Власний сервер і домен, вхід, ролі, одноразові посилання та шифрування"
+ },
+ "partner.107": {
+  "de": "Feinschliff",
+  "en": "Fine-tuning",
+  "fr": "Peaufinage",
+  "uk": "Шліфування"
+ },
+ "partner.108": {
+  "de": "Drei Design-Runden. Vor und nach jeder Änderung wurden alle angezeigten Zahlen verglichen.",
+  "en": "Three design rounds. Before and after every change, all displayed figures were compared.",
+  "fr": "Trois cycles de design. Avant et après chaque modification, tous les chiffres affichés ont été comparés.",
+  "uk": "Три раунди дизайну. До і після кожної зміни всі показані цифри порівнювалися."
+ },
+ "partner.109": {
+  "de": "Was ich suche",
+  "en": "What I am looking for",
+  "fr": "Ce que je recherche",
+  "uk": "Що я шукаю"
+ },
+ "partner.110": {
+  "de": "Ein erstes Gespräch.",
+  "en": "A first conversation.",
+  "fr": "Un premier échange.",
+  "uk": "Перша розмова."
+ },
+ "partner.111": {
+  "de": "Gern zeige ich Glycodex in einer Live-Demo mit Testdaten. Denkbar ist vieles, zum Beispiel:",
+  "en": "I would be glad to show Glycodex in a live demo with test data. Many things are possible, for example:",
+  "fr": "Je présente volontiers Glycodex lors d’une démonstration en direct avec des données de test. Beaucoup de choses sont envisageables, par exemple :",
+  "uk": "Я охоче покажу Glycodex у живій демонстрації з тестовими даними. Можливо багато що, наприклад:"
+ },
+ "partner.112": {
+  "de": "ein fachlicher Austausch",
+  "en": "a professional exchange",
+  "fr": "un échange professionnel",
+  "uk": "фаховий обмін думками"
+ },
+ "partner.113": {
+  "de": "die Mitarbeit an einer Oberfläche für Menschen mit Diabetes",
+  "en": "working together on an interface for people with diabetes",
+  "fr": "une collaboration sur une interface pour les personnes diabétiques",
+  "uk": "співпраця над інтерфейсом для людей із діабетом"
+ },
+ "partner.114": {
+  "de": "eine Lizenz",
+  "en": "a licence",
+  "fr": "une licence",
+  "uk": "ліцензія"
+ },
+ "partner.115": {
+  "de": "eine Partnerschaft zur Weiterentwicklung",
+  "en": "a partnership for further development",
+  "fr": "un partenariat pour poursuivre le développement",
+  "uk": "партнерство для подальшого розвитку"
+ },
+ "partner.116": {
+  "de": "Kontakt",
+  "en": "Contact",
+  "fr": "Contact",
+  "uk": "Контакт"
+ },
+ "partner.117": {
+  "de": "Lass uns über Glycodex sprechen.",
+  "en": "Let's talk about Glycodex.",
+  "fr": "Parlons de Glycodex.",
+  "uk": "Поговорімо про Glycodex."
+ },
+ "partner.118": {
+  "de": "Das Kurzprofil für Unternehmen der Medizintechnik schicke ich dir gern zu.",
+  "en": "I am happy to send you the short profile for medical technology companies.",
+  "fr": "Je vous envoie volontiers le profil synthétique pour les entreprises de technologies médicales.",
+  "uk": "Я охоче надішлю вам короткий профіль для компаній медичних технологій."
+ },
+ "partner.119": {
+  "de": "Kurzprofil anfragen",
+  "en": "Request short profile",
+  "fr": "Demander le profil synthétique",
+  "uk": "Запросити короткий профіль"
+ },
+ "partner.120": {
+  "de": "Telefonnummer anzeigen",
+  "en": "Show phone number",
+  "fr": "Afficher le numéro de téléphone",
+  "uk": "Показати номер телефону"
+ },
+ "partner.121": {
+  "de": "Gleich öffnet sich dein E-Mail-Programm",
+  "en": "Your email program is about to open",
+  "fr": "Votre messagerie va s’ouvrir",
+  "uk": "Зараз відкриється ваша поштова програма"
+ },
+ "partner.122": {
+  "de": "{\"#text\": \"Die Nachricht an lina.schroeder@autarkflow.de ist mit dem Betreff „{{mailSubject}}“ vorbereitet. Kein E-Mail-Programm eingerichtet? Dann schreib einfach direkt an diese Adresse.\"}",
+  "en": "{\"#text\": \"The message to lina.schroeder@autarkflow.de is ready with the subject “{{mailSubject}}”. No email program set up? Then simply write directly to this address.\"}",
+  "fr": "{\"#text\": \"Le message à lina.schroeder@autarkflow.de est prêt avec l’objet « {{mailSubject}} ». Pas de messagerie configurée ? Écrivez simplement directement à cette adresse.\"}",
+  "uk": "{\"#text\": \"Повідомлення на lina.schroeder@autarkflow.de підготовлено з темою «{{mailSubject}}». Поштову програму не налаштовано? Тоді просто напишіть напряму на цю адресу.\"}"
+ },
+ "partner.123": {
+  "de": "Die Nachricht an lina.schroeder@autarkflow.de ist mit dem Betreff „“ vorbereitet. Kein E-Mail-Programm eingerichtet? Dann schreib einfach direkt an diese Adresse.",
+  "en": "The message to lina.schroeder@autarkflow.de is ready with the subject “”. No email program set up? Then simply write directly to this address.",
+  "fr": "Le message à lina.schroeder@autarkflow.de est prêt avec l’objet «  ». Pas de messagerie configurée ? Écrivez simplement directement à cette adresse.",
+  "uk": "Повідомлення на lina.schroeder@autarkflow.de підготовлено з темою «». Поштову програму не налаштовано? Тоді просто напишіть напряму на цю адресу."
+ },
+ "partner.124": {
+  "de": "Bitte schick mir keine Gesundheitsdaten wie Glukosewerte oder Befunde.",
+  "en": "Please do not send me any health data such as glucose readings or medical findings.",
+  "fr": "Merci de ne pas m’envoyer de données de santé comme des glycémies ou des résultats d’examens.",
+  "uk": "Будь ласка, не надсилайте мені медичні дані, як-от значення глюкози чи результати обстежень."
+ },
+ "partner.125": {
+  "de": "E-Mail schreiben",
+  "en": "Write an email",
+  "fr": "Écrire un e-mail",
+  "uk": "Написати листа"
+ },
+ "partner.126": {
+  "de": "Erst einmal weiter informieren",
+  "en": "Keep reading for now",
+  "fr": "Continuer à m’informer",
+  "uk": "Спершу дізнатися більше"
+ },
+ "partner.127": {
+  "de": "/",
+  "en": "/en/",
+  "fr": "/fr/",
+  "uk": "/uk/"
+ },
+ "partner.128": {
+  "de": "Weitere Seiten",
+  "en": "More pages",
+  "fr": "Autres pages",
+  "uk": "Інші сторінки"
+ },
+ "partner.129": {
+  "de": "/",
+  "en": "/en/",
+  "fr": "/fr/",
+  "uk": "/uk/"
+ },
+ "partner.130": {
+  "de": "Startseite",
+  "en": "Home",
+  "fr": "Accueil",
+  "uk": "Головна"
+ },
+ "partner.131": {
+  "de": "/diabetes-teams/",
+  "en": "/en/diabetes-teams/",
+  "fr": "/fr/diabetes-teams/",
+  "uk": "/uk/diabetes-teams/"
+ },
+ "partner.132": {
+  "de": "Für Diabetes-Teams",
+  "en": "For diabetes care teams",
+  "fr": "Pour les équipes soignantes",
+  "uk": "Для лікувальних команд"
+ },
+ "partner.133": {
+  "de": "/partnerschaften/",
+  "en": "/en/partnerships/",
+  "fr": "/fr/partnerships/",
+  "uk": "/uk/partnerships/"
+ },
+ "partner.134": {
+  "de": "Für Partnerschaften",
+  "en": "Partnerships",
+  "fr": "Partenariats",
+  "uk": "Партнерство"
+ },
+ "partner.135": {
+  "de": "/impressum/",
+  "en": "/en/impressum/",
+  "fr": "/fr/impressum/",
+  "uk": "/uk/impressum/"
+ },
+ "partner.136": {
+  "de": "Impressum",
+  "en": "Legal notice",
+  "fr": "Mentions légales",
+  "uk": "Вихідні дані"
+ },
+ "partner.137": {
+  "de": "/datenschutz/",
+  "en": "/en/datenschutz/",
+  "fr": "/fr/datenschutz/",
+  "uk": "/uk/datenschutz/"
+ },
+ "partner.138": {
+  "de": "Datenschutz",
+  "en": "Privacy",
+  "fr": "Confidentialité",
+  "uk": "Конфіденційність"
+ },
+ "partner.139": {
+  "de": "Glycodex auf Instagram, öffnet in neuem Tab",
+  "en": "Glycodex on Instagram, opens in a new tab",
+  "fr": "Glycodex sur Instagram, s’ouvre dans un nouvel onglet",
+  "uk": "Glycodex в Instagram, відкривається в новій вкладці"
+ },
+ "partner.140": {
+  "de": "© 2026 Lina Schröder · Delitzsch",
+  "en": "© 2026 Lina Schröder · Delitzsch, Germany",
+  "fr": "© 2026 Lina Schröder · Delitzsch, Allemagne",
+  "uk": "© 2026 Lina Schröder · Delitzsch, Німеччина"
+ },
+ "partner.141": {
+  "de": "Glycodex beschreibt Daten und gibt keine Therapie- oder Dosisempfehlungen. Kein Medizinprodukt. Unabhängig von den genannten Unternehmen. Im Notfall: 112.",
+  "en": "Glycodex describes data and gives no therapy or dosing recommendations. Not a medical device. Independent of the companies mentioned. In an emergency: 112.",
+  "fr": "Glycodex décrit des données et ne donne aucune recommandation de traitement ni de dose. Pas un dispositif médical. Indépendant des entreprises citées. En cas d’urgence : 112.",
+  "uk": "Glycodex описує дані й не дає рекомендацій щодо терапії чи доз. Не медичний виріб. Незалежний від названих компаній. У невідкладному випадку: 112."
+ },
+ "partner.142": {
+  "de": "{\"mailSuffix\": \"\", \"askTop\": \"Kurzprofil\", \"askBottom\": \"Kurzprofil\"}",
+  "en": "{\"mailSuffix\": \" (EN)\", \"askTop\": \"Short profile\", \"askBottom\": \"Short profile\"}",
+  "fr": "{\"mailSuffix\": \" (FR)\", \"askTop\": \"Profil synthétique\", \"askBottom\": \"Profil synthétique\"}",
+  "uk": "{\"mailSuffix\": \" (UK)\", \"askTop\": \"Короткий профіль\", \"askBottom\": \"Короткий профіль\"}"
+ }
+}

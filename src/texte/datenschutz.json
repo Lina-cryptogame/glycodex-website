@@ -1,0 +1,356 @@
+{
+ "datenschutz.001": {
+  "de": "de",
+  "en": "en",
+  "fr": "fr",
+  "uk": "uk"
+ },
+ "datenschutz.002": {
+  "de": "Datenschutz – Glycodex",
+  "en": "Privacy – Glycodex",
+  "fr": "Confidentialité – Glycodex",
+  "uk": "Конфіденційність – Glycodex"
+ },
+ "datenschutz.003": {
+  "de": "Datenschutzerklärung von Glycodex.",
+  "en": "Privacy policy of Glycodex.",
+  "fr": "Politique de confidentialité de Glycodex.",
+  "uk": "Політика конфіденційності Glycodex."
+ },
+ "datenschutz.004": {
+  "de": "https://glycodex.de/datenschutz/",
+  "en": "https://glycodex.de/en/datenschutz/",
+  "fr": "https://glycodex.de/fr/datenschutz/",
+  "uk": "https://glycodex.de/uk/datenschutz/"
+ },
+ "datenschutz.005": {
+  "de": "Direkt zum Inhalt springen",
+  "en": "Skip to content",
+  "fr": "Aller au contenu",
+  "uk": "Перейти до вмісту"
+ },
+ "datenschutz.006": {
+  "de": "/",
+  "en": "/en/",
+  "fr": "/fr/",
+  "uk": "/uk/"
+ },
+ "datenschutz.007": {
+  "de": "Glycodex Startseite",
+  "en": "Glycodex home",
+  "fr": "Accueil Glycodex",
+  "uk": "Головна сторінка Glycodex"
+ },
+ "datenschutz.008": {
+  "de": "Hauptnavigation",
+  "en": "Main navigation",
+  "fr": "Navigation principale",
+  "uk": "Головна навігація"
+ },
+ "datenschutz.009": {
+  "de": "/#funktionen",
+  "en": "/en/#funktionen",
+  "fr": "/fr/#funktionen",
+  "uk": "/uk/#funktionen"
+ },
+ "datenschutz.010": {
+  "de": "Funktionen",
+  "en": "Features",
+  "fr": "Fonctions",
+  "uk": "Можливості"
+ },
+ "datenschutz.011": {
+  "de": "/#ablauf",
+  "en": "/en/#ablauf",
+  "fr": "/fr/#ablauf",
+  "uk": "/uk/#ablauf"
+ },
+ "datenschutz.012": {
+  "de": "So funktioniert's",
+  "en": "How it works",
+  "fr": "Comment ça marche",
+  "uk": "Як це працює"
+ },
+ "datenschutz.013": {
+  "de": "/diabetes-teams/",
+  "en": "/en/diabetes-teams/",
+  "fr": "/fr/diabetes-teams/",
+  "uk": "/uk/diabetes-teams/"
+ },
+ "datenschutz.014": {
+  "de": "Für Diabetes-Teams",
+  "en": "For diabetes care teams",
+  "fr": "Pour les équipes soignantes",
+  "uk": "Для лікувальних команд"
+ },
+ "datenschutz.015": {
+  "de": "/partnerschaften/",
+  "en": "/en/partnerships/",
+  "fr": "/fr/partnerships/",
+  "uk": "/uk/partnerships/"
+ },
+ "datenschutz.016": {
+  "de": "Für Partnerschaften",
+  "en": "Partnerships",
+  "fr": "Partenariats",
+  "uk": "Партнерство"
+ },
+ "datenschutz.017": {
+  "de": "Sprache wählen",
+  "en": "Choose language",
+  "fr": "Choisir la langue",
+  "uk": "Вибрати мову"
+ },
+ "datenschutz.018": {
+  "de": "DE",
+  "en": "EN",
+  "fr": "FR",
+  "uk": "УКР"
+ },
+ "datenschutz.019": {
+  "de": " aria-current=\"true\"",
+  "en": "",
+  "fr": "",
+  "uk": ""
+ },
+ "datenschutz.020": {
+  "de": "",
+  "en": " aria-current=\"true\"",
+  "fr": "",
+  "uk": ""
+ },
+ "datenschutz.021": {
+  "de": "",
+  "en": "",
+  "fr": " aria-current=\"true\"",
+  "uk": ""
+ },
+ "datenschutz.022": {
+  "de": "",
+  "en": "",
+  "fr": "",
+  "uk": " aria-current=\"true\""
+ },
+ "datenschutz.023": {
+  "de": "Farbschema wechseln",
+  "en": "Change colour scheme",
+  "fr": "Changer le thème de couleurs",
+  "uk": "Змінити колірну схему"
+ },
+ "datenschutz.024": {
+  "de": "Farbschema wechseln",
+  "en": "Change colour scheme",
+  "fr": "Changer le thème de couleurs",
+  "uk": "Змінити колірну схему"
+ },
+ "datenschutz.025": {
+  "de": "/#kontakt",
+  "en": "/en/#kontakt",
+  "fr": "/fr/#kontakt",
+  "uk": "/uk/#kontakt"
+ },
+ "datenschutz.026": {
+  "de": "Kontakt",
+  "en": "Contact",
+  "fr": "Contact",
+  "uk": "Контакт"
+ },
+ "datenschutz.027": {
+  "de": "Menü",
+  "en": "Menu",
+  "fr": "Menu",
+  "uk": "Меню"
+ },
+ "datenschutz.028": {
+  "de": "Menü",
+  "en": "Menu",
+  "fr": "Menu",
+  "uk": "Меню"
+ },
+ "datenschutz.029": {
+  "de": "/",
+  "en": "/en/",
+  "fr": "/fr/",
+  "uk": "/uk/"
+ },
+ "datenschutz.030": {
+  "de": "Startseite",
+  "en": "Home",
+  "fr": "Accueil",
+  "uk": "Головна"
+ },
+ "datenschutz.031": {
+  "de": "/#funktionen",
+  "en": "/en/#funktionen",
+  "fr": "/fr/#funktionen",
+  "uk": "/uk/#funktionen"
+ },
+ "datenschutz.032": {
+  "de": "Funktionen",
+  "en": "Features",
+  "fr": "Fonctions",
+  "uk": "Можливості"
+ },
+ "datenschutz.033": {
+  "de": "/#ablauf",
+  "en": "/en/#ablauf",
+  "fr": "/fr/#ablauf",
+  "uk": "/uk/#ablauf"
+ },
+ "datenschutz.034": {
+  "de": "So funktioniert's",
+  "en": "How it works",
+  "fr": "Comment ça marche",
+  "uk": "Як це працює"
+ },
+ "datenschutz.035": {
+  "de": "/diabetes-teams/",
+  "en": "/en/diabetes-teams/",
+  "fr": "/fr/diabetes-teams/",
+  "uk": "/uk/diabetes-teams/"
+ },
+ "datenschutz.036": {
+  "de": "Für Diabetes-Teams",
+  "en": "For diabetes care teams",
+  "fr": "Pour les équipes soignantes",
+  "uk": "Для лікувальних команд"
+ },
+ "datenschutz.037": {
+  "de": "/partnerschaften/",
+  "en": "/en/partnerships/",
+  "fr": "/fr/partnerships/",
+  "uk": "/uk/partnerships/"
+ },
+ "datenschutz.038": {
+  "de": "Für Partnerschaften",
+  "en": "Partnerships",
+  "fr": "Partenariats",
+  "uk": "Партнерство"
+ },
+ "datenschutz.039": {
+  "de": "/#kontakt",
+  "en": "/en/#kontakt",
+  "fr": "/fr/#kontakt",
+  "uk": "/uk/#kontakt"
+ },
+ "datenschutz.040": {
+  "de": "Kontakt",
+  "en": "Contact",
+  "fr": "Contact",
+  "uk": "Контакт"
+ },
+ "datenschutz.041": {
+  "de": "",
+  "en": " lang=\"de\"",
+  "fr": " lang=\"de\"",
+  "uk": " lang=\"de\""
+ },
+ "datenschutz.042": {
+  "de": "",
+  "en": "\n<div class=\"wrap\" style=\"padding-top: 32px\"><p class=\"lnote\" lang=\"en\">This page is only available in German. The German version is the legally binding one.</p></div>",
+  "fr": "\n<div class=\"wrap\" style=\"padding-top: 32px\"><p class=\"lnote\" lang=\"fr\">Cette page n’est disponible qu’en allemand. Seule la version allemande fait foi.</p></div>",
+  "uk": "\n<div class=\"wrap\" style=\"padding-top: 32px\"><p class=\"lnote\" lang=\"uk\">Ця сторінка доступна лише німецькою мовою. Юридично чинною є німецька версія.</p></div>"
+ },
+ "datenschutz.043": {
+  "de": "\n",
+  "en": "\n\n",
+  "fr": "\n\n",
+  "uk": "\n\n"
+ },
+ "datenschutz.044": {
+  "de": "/",
+  "en": "/en/",
+  "fr": "/fr/",
+  "uk": "/uk/"
+ },
+ "datenschutz.045": {
+  "de": "Weitere Seiten",
+  "en": "More pages",
+  "fr": "Autres pages",
+  "uk": "Інші сторінки"
+ },
+ "datenschutz.046": {
+  "de": "/",
+  "en": "/en/",
+  "fr": "/fr/",
+  "uk": "/uk/"
+ },
+ "datenschutz.047": {
+  "de": "Startseite",
+  "en": "Home",
+  "fr": "Accueil",
+  "uk": "Головна"
+ },
+ "datenschutz.048": {
+  "de": "/diabetes-teams/",
+  "en": "/en/diabetes-teams/",
+  "fr": "/fr/diabetes-teams/",
+  "uk": "/uk/diabetes-teams/"
+ },
+ "datenschutz.049": {
+  "de": "Für Diabetes-Teams",
+  "en": "For diabetes care teams",
+  "fr": "Pour les équipes soignantes",
+  "uk": "Для лікувальних команд"
+ },
+ "datenschutz.050": {
+  "de": "/partnerschaften/",
+  "en": "/en/partnerships/",
+  "fr": "/fr/partnerships/",
+  "uk": "/uk/partnerships/"
+ },
+ "datenschutz.051": {
+  "de": "Für Partnerschaften",
+  "en": "Partnerships",
+  "fr": "Partenariats",
+  "uk": "Партнерство"
+ },
+ "datenschutz.052": {
+  "de": "/impressum/",
+  "en": "/en/impressum/",
+  "fr": "/fr/impressum/",
+  "uk": "/uk/impressum/"
+ },
+ "datenschutz.053": {
+  "de": "Impressum",
+  "en": "Legal notice",
+  "fr": "Mentions légales",
+  "uk": "Вихідні дані"
+ },
+ "datenschutz.054": {
+  "de": "/datenschutz/",
+  "en": "/en/datenschutz/",
+  "fr": "/fr/datenschutz/",
+  "uk": "/uk/datenschutz/"
+ },
+ "datenschutz.055": {
+  "de": "Datenschutz",
+  "en": "Privacy",
+  "fr": "Confidentialité",
+  "uk": "Конфіденційність"
+ },
+ "datenschutz.056": {
+  "de": "Glycodex auf Instagram, öffnet in neuem Tab",
+  "en": "Glycodex on Instagram, opens in a new tab",
+  "fr": "Glycodex sur Instagram, s’ouvre dans un nouvel onglet",
+  "uk": "Glycodex в Instagram, відкривається в новій вкладці"
+ },
+ "datenschutz.057": {
+  "de": "© 2026 Lina Schröder · Delitzsch",
+  "en": "© 2026 Lina Schröder · Delitzsch, Germany",
+  "fr": "© 2026 Lina Schröder · Delitzsch, Allemagne",
+  "uk": "© 2026 Lina Schröder · Delitzsch, Німеччина"
+ },
+ "datenschutz.058": {
+  "de": "Glycodex beschreibt Daten und gibt keine Therapie- oder Dosisempfehlungen. Kein Medizinprodukt. Unabhängig von den genannten Unternehmen. Im Notfall: 112.",
+  "en": "Glycodex describes data and gives no therapy or dosing recommendations. Not a medical device. Independent of the companies mentioned. In an emergency: 112.",
+  "fr": "Glycodex décrit des données et ne donne aucune recommandation de traitement ni de dose. Pas un dispositif médical. Indépendant des entreprises citées. En cas d’urgence : 112.",
+  "uk": "Glycodex описує дані й не дає рекомендацій щодо терапії чи доз. Не медичний виріб. Незалежний від названих компаній. У невідкладному випадку: 112."
+ },
+ "datenschutz.059": {
+  "de": "{\"mailSuffix\": \"\"}",
+  "en": "{\"mailSuffix\": \" (EN)\"}",
+  "fr": "{\"mailSuffix\": \" (FR)\"}",
+  "uk": "{\"mailSuffix\": \" (UK)\"}"
+ }
+}

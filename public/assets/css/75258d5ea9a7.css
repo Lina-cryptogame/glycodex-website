@@ -224,3 +224,6 @@ body:has(.gx[data-theme="dark"]){background:#000000}
 .lcard h2{font-size:19px}
 .lcard p,.lcard ul{font-size:15px}
 }
+
+/* Laufzeit gx.js: ausgeblendete Bereiche (data-if) immer verbergen, auch bei eigener display-Regel */
+[hidden]{display:none!important}
