@@ -522,10 +522,10 @@
   "uk": "Час у цільовому діапазоні"
  },
  "start.088": {
-  "de": "Nach Konsens, mit deinem persönlichen Zielbereich daneben.",
-  "en": "Based on consensus, with your personal target range alongside.",
-  "fr": "Selon le consensus, avec votre plage cible personnelle à côté.",
-  "uk": "За консенсусом, поруч — ваш персональний цільовий діапазон."
+  "de": "Jeder Wert neben seinem Ziel, nach internationalem Konsens.",
+  "en": "Every value next to its target, based on international consensus.",
+  "fr": "Chaque valeur à côté de sa cible, selon le consensus international.",
+  "uk": "Кожне значення поруч зі своєю ціллю, за міжнародним консенсусом."
  },
  "start.089": {
   "de": "Tagesverlauf mit Glukose, Insulin und Bewegung",
