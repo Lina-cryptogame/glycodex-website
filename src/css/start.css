@@ -216,7 +216,7 @@ body:has(.gx[data-theme="dark"]){background:#000000}
 .co-hr{right:0;top:299px}
 .note{margin:28px 0 0;font-size:14px;color:var(--ink-2)}
 .feat-wide{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:28px;align-items:start;overflow:hidden}
-.zoom{position:relative;width:220px;height:300px;overflow:hidden;border-radius:22px;border:1px solid var(--line);background:#f2f2f7;box-shadow:var(--shadow);-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}
+.zoom{position:relative;width:220px;height:300px;overflow:hidden;border-radius:22px;border:1px solid var(--line);background:var(--bg);box-shadow:var(--shadow);-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}
 .zoom img{position:absolute;left:0;width:100%;max-width:none}
 .steps3{position:relative;margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
 .steps3::before{content:"";position:absolute;top:18px;left:18px;right:calc((100% - 72px) / 3 - 18px);height:1px;background:var(--line)}
@@ -333,3 +333,20 @@ body:has(.gx[data-theme="dark"]){background:#000000}
 
 /* Laufzeit gx.js: ausgeblendete Bereiche (data-if) immer verbergen, auch bei eigener display-Regel */
 [hidden]{display:none!important}
+
+/* App-Bilder: helle und dunkle Fassung, folgt dem Thema der Seite */
+.gx[data-theme="light"] .shot-d,.gx[data-theme="dark"] .shot-h{display:none!important}
+@media not (prefers-color-scheme:dark){.gx[data-theme="auto"] .shot-d{display:none!important}}
+@media (prefers-color-scheme:dark){.gx[data-theme="auto"] .shot-h{display:none!important}}
+
+/* Körperkarte im Handy: so wie die App heute aussieht (Neumorphism, Werte aus app.html) */
+.phone-live{--bg:#dfe4ec;--card:#e6eaf1;--fill:rgba(70,80,105,0.15);--line:rgba(70,80,105,0.16);--ink:#161a22;--ink-2:#444b5c;--ink-3:#5c6375;--accent:#4a46c4;--accent-dark:#4a46c4;--accent-fill:#4a46c4;--accent-soft:rgba(74,70,196,0.14);--accent-glow:rgba(74,70,196,0.35);--on-accent:#ffffff;--nl:rgba(255,255,255,0.9);--nd:rgba(150,160,182,0.55);--nedge:rgba(70,80,105,0.10);--hi:rgba(255,255,255,0.7);--body-c:#f6f8fa;--body-m:#d0d4dd;--body-e:#afb4bf;--body-bg:#b7bcc7;--body-line:var(--ink-2);--body-ao:rgba(0,0,0,0.14)}
+.gx[data-theme="dark"] .phone-live{--bg:#1e222a;--card:#242933;--fill:rgba(200,210,235,0.12);--line:rgba(200,210,235,0.12);--ink:#eef0f5;--ink-2:#b6bccb;--ink-3:#9aa1b2;--accent:#a9a6ff;--accent-dark:#a9a6ff;--accent-fill:#5753d6;--accent-soft:rgba(169,166,255,0.14);--accent-glow:rgba(0,0,0,0.5);--on-accent:#ffffff;--nl:rgba(255,255,255,0.045);--nd:rgba(0,0,0,0.55);--nedge:rgba(255,255,255,0.07);--hi:rgba(255,255,255,0.06);--body-c:#565b68;--body-m:#454b57;--body-e:#323742;--body-bg:#1e222a;--body-line:var(--ink-3);--body-ao:rgba(0,0,0,0.3)}
+@media (prefers-color-scheme:dark){.gx[data-theme="auto"] .phone-live{--bg:#1e222a;--card:#242933;--fill:rgba(200,210,235,0.12);--line:rgba(200,210,235,0.12);--ink:#eef0f5;--ink-2:#b6bccb;--ink-3:#9aa1b2;--accent:#a9a6ff;--accent-dark:#a9a6ff;--accent-fill:#5753d6;--accent-soft:rgba(169,166,255,0.14);--accent-glow:rgba(0,0,0,0.5);--on-accent:#ffffff;--nl:rgba(255,255,255,0.045);--nd:rgba(0,0,0,0.55);--nedge:rgba(255,255,255,0.07);--hi:rgba(255,255,255,0.06);--body-c:#565b68;--body-m:#454b57;--body-e:#323742;--body-bg:#1e222a;--body-line:var(--ink-3);--body-ao:rgba(0,0,0,0.3)}}
+.phone-live .ap{background:var(--bg)}
+.phone-live .ap-seg{gap:4px;padding:4px;border-radius:14px;background:var(--bg);box-shadow:inset 3px 3px 7px var(--nd),inset -3px -3px 7px var(--nl),inset 0 0 0 1px var(--nedge)}
+.phone-live .ap-segb{border-radius:10px;color:var(--ink-2)}
+.phone-live .ap-segb.on{background:var(--accent-fill);color:var(--on-accent);box-shadow:3px 3px 8px var(--accent-glow),-3px -3px 7px var(--nl)}
+.phone-live .ap-sug,.phone-live .ap-btn{background:var(--card);border:1px solid var(--hi);box-shadow:0 0 0 1px var(--nedge),4px 4px 10px var(--nd),-4px -4px 10px var(--nl)}
+.phone-live .ap-btn{border-radius:999px}
+.phone-live .ap-wrap{box-shadow:inset 3px 3px 8px var(--nd),inset -3px -3px 8px var(--nl)}

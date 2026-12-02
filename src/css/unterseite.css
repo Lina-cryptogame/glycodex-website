@@ -235,3 +235,8 @@ body:has(.gx[data-theme="dark"]){background:#000000}
 
 /* Laufzeit gx.js: ausgeblendete Bereiche (data-if) immer verbergen, auch bei eigener display-Regel */
 [hidden]{display:none!important}
+
+/* App-Bilder: helle und dunkle Fassung, folgt dem Thema der Seite */
+.gx[data-theme="light"] .shot-d,.gx[data-theme="dark"] .shot-h{display:none!important}
+@media not (prefers-color-scheme:dark){.gx[data-theme="auto"] .shot-d{display:none!important}}
+@media (prefers-color-scheme:dark){.gx[data-theme="auto"] .shot-h{display:none!important}}
