@@ -5,6 +5,8 @@
   src/texte/<seite>.json    Alle Texte der Seite, je Schlüssel in de, en, fr, uk.
   src/seiten.json           Wohin jede Seite in jeder Sprache geschrieben wird.
   src/css, src/js           Stylesheets und Skripte. Im Ergebnis mit Hash im Namen (Cache).
+  public/assets/img         Bilder. Verweise darauf bekommen beim Bauen ?v=<Hash> angehängt,
+                            damit ein ausgetauschtes Bild nicht aus dem Browser-Cache kommt.
 
 Aufruf:  python3 werkzeuge/bauen.py          baut alles
          python3 werkzeuge/bauen.py --pruefen  baut nicht, meldet nur, ob public/ zum Stand in src/ passt
@@ -22,6 +24,7 @@ PUB = os.path.join(ROOT, "public")
 LANGS = ["de", "en", "fr", "uk"]
 KEY = re.compile(r"\[\[([a-z0-9_-]+\.\d{3})\]\]")
 ASSET = re.compile(r"\[\[@asset:(css|js)/([A-Za-z0-9_.-]+)\]\]")
+IMG = re.compile(r"/assets/img/([A-Za-z0-9_.-]+)(?:\?v=[0-9a-f]+)?")
 
 
 def read(p):
@@ -37,6 +40,16 @@ def asset(kind, name, plan):
     return "/" + rel
 
 
+def img_version(m, cache={}):
+    name = m.group(1)
+    p = os.path.join(PUB, "assets", "img", name)
+    if not os.path.isfile(p):
+        return m.group(0)
+    if name not in cache:
+        cache[name] = hashlib.sha256(open(p, "rb").read()).hexdigest()[:8]
+    return "/assets/img/%s?v=%s" % (name, cache[name])
+
+
 def build():
     pages = json.load(open(os.path.join(SRC, "seiten.json"), encoding="utf-8"))
     plan, problems = {}, []
@@ -44,6 +57,7 @@ def build():
         tpl = read(os.path.join(SRC, "seiten", seite + ".html"))
         texte = json.load(open(os.path.join(SRC, "texte", seite + ".json"), encoding="utf-8"))
         tpl = ASSET.sub(lambda m: asset(m.group(1), m.group(2), plan), tpl)
+        tpl = IMG.sub(img_version, tpl)
         used = set(KEY.findall(tpl))
         for k in sorted(set(texte) - used):
             problems.append("%s: Text %s wird in der Vorlage nicht benutzt" % (seite, k))
