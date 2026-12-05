@@ -522,10 +522,10 @@
   "uk": "Час у цільовому діапазоні"
  },
  "start.088": {
-  "de": "Nach Konsens, mit deinem persönlichen Zielbereich daneben.",
-  "en": "Based on consensus, with your personal target range alongside.",
-  "fr": "Selon le consensus, avec votre plage cible personnelle à côté.",
-  "uk": "За консенсусом, поруч — ваш персональний цільовий діапазон."
+  "de": "Jeder Wert neben seinem Ziel, nach internationalem Konsens.",
+  "en": "Every value next to its target, based on international consensus.",
+  "fr": "Chaque valeur à côté de sa cible, selon le consensus international.",
+  "uk": "Кожне значення поруч зі своєю ціллю, за міжнародним консенсусом."
  },
  "start.089": {
   "de": "Tagesverlauf mit Glukose, Insulin und Bewegung",
@@ -1188,9 +1188,171 @@
   "uk": "Glycodex описує дані й не дає рекомендацій щодо терапії чи доз. Не медичний виріб. Незалежний від названих компаній. У невідкладному випадку: 112."
  },
  "start.199": {
-  "de": "{\"mailSuffix\": \"\", \"askRueck\": \"Rückmeldung\", \"askProfil\": \"Kurzprofil\", \"askInfo\": \"Kurzinformation\"}",
-  "en": "{\"mailSuffix\": \" (EN)\", \"askRueck\": \"Feedback\", \"askProfil\": \"Short profile\", \"askInfo\": \"Information sheet\"}",
-  "fr": "{\"mailSuffix\": \" (FR)\", \"askRueck\": \"Retour\", \"askProfil\": \"Profil synthétique\", \"askInfo\": \"Fiche d’information\"}",
-  "uk": "{\"mailSuffix\": \" (UK)\", \"askRueck\": \"Відгук\", \"askProfil\": \"Короткий профіль\", \"askInfo\": \"Довідка\"}"
+  "de": "{\"mailSuffix\":\"\",\"askRueck\":\"Rückmeldung\",\"askProfil\":\"Kurzprofil\",\"askInfo\":\"Kurzinformation\",\"bm\":{\"dec\":\",\",\"lbl\":{\"cath\":\"Setzstelle\",\"sensor\":\"Tragestelle\"},\"kind\":{\"cath\":\"Katheter\",\"sensor\":\"Sensor\"},\"modes\":[\"Bauch\",\"Arm links\",\"Arm rechts\"],\"turns\":[\"Vorne\",\"Links\",\"Hinten\",\"Rechts\"],\"views\":{\"front\":\"Vorne\",\"back\":\"Hinten\",\"left\":\"Linke Seite\",\"right\":\"Rechte Seite\"},\"area\":{\"belly\":\"Bauchbereich\",\"arm\":\"Oberarm\"},\"aria\":\"{area}, Ansicht {view}\",\"ariaSel\":\", gewählt: {name}\",\"ariaCard\":\"Körperkarte aus der App, mit erfundenen Testdaten\",\"ariaModes\":\"Körperbereich\",\"ariaTurns\":\"Ansicht drehen\",\"hint\":{\"belly\":\"Wischen dreht den Bauch. Tippe auf die Stelle, an der du den Katheter gesetzt hast.\",\"arm\":\"Wischen dreht den Arm. Tippe auf die Stelle des Sensors. Gestrichelt: Rückseite des Oberarms.\"},\"sugHead\":\"Vorschläge: länger nicht genutzt, nah an deinen üblichen Stellen\",\"take\":\"Übernehmen\",\"clear\":\"Entfernen\",\"free\":\"{n} Tage frei\",\"last\":\"zuletzt {ago}\",\"today\":\"heute\",\"yesterday\":\"gestern\",\"ago\":\"vor {n} Tagen\",\"nearest\":\"{d} cm zur nächsten Stelle\",\"selDist\":\" · {d} cm zur nächsten Stelle der letzten 30 Tage\",\"w\":{\"near\":\"{d} cm zur Stelle von {ago}.\",\"dev\":\"{d} cm zu deinem aktuellen {other}. Dexcom nennt mindestens {gap} cm Abstand zwischen Sensor und Katheter.\",\"navel\":\"{d} cm zum Bauchnabel.\",\"spine\":\"Direkt an der Wirbelsäule.\",\"armBack\":\"Dexcom nennt die Rückseite des Oberarms als Tragestelle.\"},\"leg\":[\"bis 3 Tage\",\"4–13 Tage\",\"14–30 Tage\"],\"names\":{\"lvl\":[\"oben\",\"Mitte\",\"unten\"],\"lvlFmt\":\" {l}\",\"side\":{\"l\":\"links\",\"r\":\"rechts\"},\"belly\":{\"mid\":\"Bauchmitte\",\"side\":\"Bauch {s}\",\"waist\":\"Taille {s}\",\"back\":\"Rücken {s}\",\"butt\":\"Po oben {s}\",\"spine\":\"Rückenmitte\"},\"arm\":\"Oberarm {s} {face}\",\"face\":{\"back\":\"hinten\",\"front\":\"vorne\",\"out\":\"außen\",\"in\":\"innen\"}},\"legOther\":{\"cath\":\"Katheter\",\"sensor\":\"Sensor\"}}}",
+  "en": "{\"mailSuffix\":\" (EN)\",\"askRueck\":\"Feedback\",\"askProfil\":\"Short profile\",\"askInfo\":\"Information sheet\",\"bm\":{\"dec\":\".\",\"lbl\":{\"cath\":\"Insertion site\",\"sensor\":\"Wear site\"},\"kind\":{\"cath\":\"infusion set\",\"sensor\":\"sensor\"},\"modes\":[\"Belly\",\"Left arm\",\"Right arm\"],\"turns\":[\"Front\",\"Left\",\"Back\",\"Right\"],\"views\":{\"front\":\"Front\",\"back\":\"Back\",\"left\":\"Left side\",\"right\":\"Right side\"},\"area\":{\"belly\":\"Belly area\",\"arm\":\"Upper arm\"},\"aria\":\"{area}, {view} view\",\"ariaSel\":\", selected: {name}\",\"ariaCard\":\"Body map from the app, with invented test data\",\"ariaModes\":\"Body area\",\"ariaTurns\":\"Turn view\",\"hint\":{\"belly\":\"Swipe to turn the belly. Tap the spot where you inserted the infusion set.\",\"arm\":\"Swipe to turn the arm. Tap the spot of the sensor. Dashed: back of the upper arm.\"},\"sugHead\":\"Suggestions: not used for a while, close to your usual sites\",\"take\":\"Use\",\"clear\":\"Remove\",\"free\":\"free for {n} days\",\"last\":\"last used {ago}\",\"today\":\"today\",\"yesterday\":\"yesterday\",\"ago\":\"{n} days ago\",\"nearest\":\"{d} cm to the nearest site\",\"selDist\":\" · {d} cm to the nearest site of the last 30 days\",\"w\":{\"near\":\"{d} cm from the site used {ago}.\",\"dev\":\"{d} cm from your current {other}. Dexcom states at least {gap} cm between sensor and infusion set.\",\"navel\":\"{d} cm from the navel.\",\"spine\":\"Directly on the spine.\",\"armBack\":\"Dexcom names the back of the upper arm as the wear site.\"},\"leg\":[\"up to 3 days\",\"4–13 days\",\"14–30 days\"],\"names\":{\"lvl\":[\"upper\",\"middle\",\"lower\"],\"lvlFmt\":\", {l}\",\"side\":{\"l\":\"left\",\"r\":\"right\"},\"armSide\":{\"l\":\"Left\",\"r\":\"Right\"},\"belly\":{\"mid\":\"Belly centre\",\"side\":\"Belly {s}\",\"waist\":\"Waist {s}\",\"back\":\"Back {s}\",\"butt\":\"Upper buttock {s}\",\"spine\":\"Centre of back\"},\"arm\":\"{s} upper arm, {face}\",\"face\":{\"back\":\"back\",\"front\":\"front\",\"out\":\"outer side\",\"in\":\"inner side\"}},\"legOther\":{\"cath\":\"Infusion set\",\"sensor\":\"Sensor\"}}}",
+  "fr": "{\"mailSuffix\":\" (FR)\",\"askRueck\":\"Retour\",\"askProfil\":\"Profil synthétique\",\"askInfo\":\"Fiche d’information\",\"bm\":{\"dec\":\",\",\"lbl\":{\"cath\":\"Site d’insertion\",\"sensor\":\"Site de pose\"},\"kind\":{\"cath\":\"cathéter\",\"sensor\":\"capteur\"},\"modes\":[\"Ventre\",\"Bras gauche\",\"Bras droit\"],\"turns\":[\"Avant\",\"Gauche\",\"Arrière\",\"Droite\"],\"views\":{\"front\":\"Avant\",\"back\":\"Arrière\",\"left\":\"Côté gauche\",\"right\":\"Côté droit\"},\"area\":{\"belly\":\"Zone du ventre\",\"arm\":\"Haut du bras\"},\"aria\":\"{area}, vue {view}\",\"ariaSel\":\", choisi : {name}\",\"ariaCard\":\"Carte du corps de l’app, avec des données de test inventées\",\"ariaModes\":\"Zone du corps\",\"ariaTurns\":\"Tourner la vue\",\"hint\":{\"belly\":\"Glisse pour tourner le ventre. Touche l’endroit où tu as posé le cathéter.\",\"arm\":\"Glisse pour tourner le bras. Touche l’endroit du capteur. En pointillés : l’arrière du bras.\"},\"sugHead\":\"Suggestions : pas utilisées depuis un moment, proches de tes sites habituels\",\"take\":\"Choisir\",\"clear\":\"Retirer\",\"free\":\"libre depuis {n} jours\",\"last\":\"dernière fois {ago}\",\"today\":\"aujourd’hui\",\"yesterday\":\"hier\",\"ago\":\"il y a {n} jours\",\"nearest\":\"{d} cm du site le plus proche\",\"selDist\":\" · {d} cm du site le plus proche des 30 derniers jours\",\"w\":{\"near\":\"{d} cm du site utilisé {ago}.\",\"dev\":\"{d} cm de ton {other} actuel. Dexcom indique au moins {gap} cm entre capteur et cathéter.\",\"navel\":\"{d} cm du nombril.\",\"spine\":\"Directement sur la colonne vertébrale.\",\"armBack\":\"Dexcom indique l’arrière du bras comme site de pose.\"},\"leg\":[\"jusqu’à 3 jours\",\"4–13 jours\",\"14–30 jours\"],\"names\":{\"lvl\":[\"haut\",\"milieu\",\"bas\"],\"lvlFmt\":\", {l}\",\"side\":{\"l\":\"à gauche\",\"r\":\"à droite\"},\"armSide\":{\"l\":\"gauche\",\"r\":\"droit\"},\"belly\":{\"mid\":\"Milieu du ventre\",\"side\":\"Ventre {s}\",\"waist\":\"Taille {s}\",\"back\":\"Dos {s}\",\"butt\":\"Haut de la fesse {s}\",\"spine\":\"Milieu du dos\"},\"arm\":\"Bras {s}, {face}\",\"face\":{\"back\":\"arrière\",\"front\":\"avant\",\"out\":\"extérieur\",\"in\":\"intérieur\"}},\"legOther\":{\"cath\":\"Cathéter\",\"sensor\":\"Capteur\"}}}",
+  "uk": "{\"mailSuffix\":\" (UK)\",\"askRueck\":\"Відгук\",\"askProfil\":\"Короткий профіль\",\"askInfo\":\"Довідка\",\"bm\":{\"dec\":\",\",\"lbl\":{\"cath\":\"Місце введення\",\"sensor\":\"Місце сенсора\"},\"kind\":{\"cath\":\"катетера\",\"sensor\":\"сенсора\"},\"modes\":[\"Живіт\",\"Ліва рука\",\"Права рука\"],\"turns\":[\"Спереду\",\"Ліворуч\",\"Ззаду\",\"Праворуч\"],\"views\":{\"front\":\"Спереду\",\"back\":\"Ззаду\",\"left\":\"Лівий бік\",\"right\":\"Правий бік\"},\"area\":{\"belly\":\"Ділянка живота\",\"arm\":\"Плече\"},\"aria\":\"{area}, вигляд: {view}\",\"ariaSel\":\", вибрано: {name}\",\"ariaCard\":\"Карта тіла із застосунку, з вигаданими тестовими даними\",\"ariaModes\":\"Ділянка тіла\",\"ariaTurns\":\"Повернути вигляд\",\"hint\":{\"belly\":\"Проведи, щоб повернути живіт. Торкнися місця введення катетера.\",\"arm\":\"Проведи, щоб повернути руку. Торкнися місця сенсора. Пунктиром: задня сторона плеча.\"},\"sugHead\":\"Пропозиції: давно не використовувались, близько до твоїх звичних місць\",\"take\":\"Вибрати\",\"clear\":\"Прибрати\",\"free\":\"вільне {n} днів\",\"last\":\"востаннє {ago}\",\"today\":\"сьогодні\",\"yesterday\":\"вчора\",\"ago\":\"{n} днів тому\",\"agoForms\":[\"{n} день тому\",\"{n} дні тому\",\"{n} днів тому\"],\"nearest\":\"{d} см до найближчого місця\",\"selDist\":\" · {d} см до найближчого місця за останні 30 днів\",\"w\":{\"near\":\"{d} см до місця, використаного {ago}.\",\"dev\":\"{d} см до твого поточного {other}. Dexcom вказує щонайменше {gap} см між сенсором і катетером.\",\"navel\":\"{d} см до пупка.\",\"spine\":\"Прямо на хребті.\",\"armBack\":\"Dexcom називає задню сторону плеча місцем для сенсора.\"},\"leg\":[\"до 3 днів\",\"4–13 днів\",\"14–30 днів\"],\"names\":{\"lvl\":[\"вгорі\",\"посередині\",\"внизу\"],\"lvlFmt\":\", {l}\",\"side\":{\"l\":\"ліворуч\",\"r\":\"праворуч\"},\"armSide\":{\"l\":\"Ліве\",\"r\":\"Праве\"},\"belly\":{\"mid\":\"Центр живота\",\"side\":\"Живіт {s}\",\"waist\":\"Талія {s}\",\"back\":\"Спина {s}\",\"butt\":\"Верх сідниці {s}\",\"spine\":\"Центр спини\"},\"arm\":\"{s} плече, {face}\",\"face\":{\"back\":\"ззаду\",\"front\":\"спереду\",\"out\":\"зовні\",\"in\":\"всередині\"}},\"legOther\":{\"cath\":\"Катетер\",\"sensor\":\"Сенсор\"}}}"
+ },
+ "start.200": {
+  "de": "Körperkarte aus der App, mit erfundenen Testdaten",
+  "en": "Body map from the app, with invented test data",
+  "fr": "Carte du corps de l’app, avec des données de test inventées",
+  "uk": "Карта тіла із застосунку, з вигаданими тестовими даними"
+ },
+ "start.201": {
+  "de": "Setzstelle",
+  "en": "Insertion site",
+  "fr": "Site d’insertion",
+  "uk": "Місце введення"
+ },
+ "start.202": {
+  "de": "Vorne",
+  "en": "Front",
+  "fr": "Avant",
+  "uk": "Спереду"
+ },
+ "start.203": {
+  "de": "Körperbereich",
+  "en": "Body area",
+  "fr": "Zone du corps",
+  "uk": "Ділянка тіла"
+ },
+ "start.204": {
+  "de": "Bauch",
+  "en": "Belly",
+  "fr": "Ventre",
+  "uk": "Живіт"
+ },
+ "start.205": {
+  "de": "Arm links",
+  "en": "Left arm",
+  "fr": "Bras gauche",
+  "uk": "Ліва рука"
+ },
+ "start.206": {
+  "de": "Arm rechts",
+  "en": "Right arm",
+  "fr": "Bras droit",
+  "uk": "Права рука"
+ },
+ "start.207": {
+  "de": "Bauchbereich, Ansicht Vorne",
+  "en": "Belly area, Front view",
+  "fr": "Zone du ventre, vue Avant",
+  "uk": "Ділянка живота, вигляд: Спереду"
+ },
+ "start.208": {
+  "de": "Ansicht drehen",
+  "en": "Turn view",
+  "fr": "Tourner la vue",
+  "uk": "Повернути вигляд"
+ },
+ "start.209": {
+  "de": "Vorne",
+  "en": "Front",
+  "fr": "Avant",
+  "uk": "Спереду"
+ },
+ "start.210": {
+  "de": "Links",
+  "en": "Left",
+  "fr": "Gauche",
+  "uk": "Ліворуч"
+ },
+ "start.211": {
+  "de": "Hinten",
+  "en": "Back",
+  "fr": "Arrière",
+  "uk": "Ззаду"
+ },
+ "start.212": {
+  "de": "Rechts",
+  "en": "Right",
+  "fr": "Droite",
+  "uk": "Праворуч"
+ },
+ "start.213": {
+  "de": "Wischen dreht den Bauch. Tippe auf die Stelle, an der du den Katheter gesetzt hast.",
+  "en": "Swipe to turn the belly. Tap the spot where you inserted the infusion set.",
+  "fr": "Glisse pour tourner le ventre. Touche l’endroit où tu as posé le cathéter.",
+  "uk": "Проведи, щоб повернути живіт. Торкнися місця введення катетера."
+ },
+ "start.214": {
+  "de": "Vorschläge: länger nicht genutzt, nah an deinen üblichen Stellen",
+  "en": "Suggestions: not used for a while, close to your usual sites",
+  "fr": "Suggestions : pas utilisées depuis un moment, proches de tes sites habituels",
+  "uk": "Пропозиції: давно не використовувались, близько до твоїх звичних місць"
+ },
+ "start.215": {
+  "de": "Übernehmen",
+  "en": "Use",
+  "fr": "Choisir",
+  "uk": "Вибрати"
+ },
+ "start.216": {
+  "de": "Bauch rechts oben",
+  "en": "Belly right, upper",
+  "fr": "Ventre à droite, haut",
+  "uk": "Живіт праворуч, вгорі"
+ },
+ "start.217": {
+  "de": "30 Tage frei · 5,0 cm zur nächsten Stelle",
+  "en": "free for 30 days · 5.0 cm to the nearest site",
+  "fr": "libre depuis 30 jours · 5,0 cm du site le plus proche",
+  "uk": "вільне 30 днів · 5,0 см до найближчого місця"
+ },
+ "start.218": {
+  "de": "Bauch links oben",
+  "en": "Belly left, upper",
+  "fr": "Ventre à gauche, haut",
+  "uk": "Живіт ліворуч, вгорі"
+ },
+ "start.219": {
+  "de": "30 Tage frei · 6,0 cm zur nächsten Stelle",
+  "en": "free for 30 days · 6.0 cm to the nearest site",
+  "fr": "libre depuis 30 jours · 6,0 cm du site le plus proche",
+  "uk": "вільне 30 днів · 6,0 см до найближчого місця"
+ },
+ "start.220": {
+  "de": "Taille links",
+  "en": "Waist left",
+  "fr": "Taille à gauche",
+  "uk": "Талія ліворуч"
+ },
+ "start.221": {
+  "de": "30 Tage frei · 6,4 cm zur nächsten Stelle",
+  "en": "free for 30 days · 6.4 cm to the nearest site",
+  "fr": "libre depuis 30 jours · 6,4 cm du site le plus proche",
+  "uk": "вільне 30 днів · 6,4 см до найближчого місця"
+ },
+ "start.222": {
+  "de": "Entfernen",
+  "en": "Remove",
+  "fr": "Retirer",
+  "uk": "Прибрати"
+ },
+ "start.223": {
+  "de": "bis 3 Tage",
+  "en": "up to 3 days",
+  "fr": "jusqu’à 3 jours",
+  "uk": "до 3 днів"
+ },
+ "start.224": {
+  "de": "4–13 Tage",
+  "en": "4–13 days",
+  "fr": "4–13 jours",
+  "uk": "4–13 днів"
+ },
+ "start.225": {
+  "de": "14–30 Tage",
+  "en": "14–30 days",
+  "fr": "14–30 jours",
+  "uk": "14–30 днів"
+ },
+ "start.226": {
+  "de": "Sensor",
+  "en": "Sensor",
+  "fr": "Capteur",
+  "uk": "Сенсор"
  }
 }
